@@ -1,0 +1,142 @@
+[
+  {
+    "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+    "link": "https://arxiv.org/abs/2609.37693",
+    "description": "Article URL: https://arxiv.org/abs/2609.37693 Comments URL: https://news.ycombinator.com/item?id=50685643 Points: 21 # Comments: 4",
+    "published": "Sun, 29 Nov 2026 06:58:25 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+    "link": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+    "description": "Article URL: http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf Comments URL: https://news.ycombinator.com/item?id=50685334 Points: 38 # Comments: 6",
+    "published": "Sun, 29 Nov 2026 05:43:28 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "An Update from Lapham's Quarterly",
+    "link": "https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next",
+    "description": "Article URL: https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next Comments URL: https://news.ycombinator.com/item?id=50685172 Points: 33 # Comments: 0",
+    "published": "Sun, 29 Nov 2026 05:08:56 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
+    "link": "https://github.com/petabyt/clanker-rkqemu",
+    "description": "Article URL: https://github.com/petabyt/clanker-rkqemu Comments URL: https://news.ycombinator.com/item?id=50685105 Points: 24 # Comments: 6",
+    "published": "Sun, 29 Nov 2026 04:52:21 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Hacker Laws",
+    "link": "https://github.com/dwmkerr/hacker-laws",
+    "description": "Article URL: https://github.com/dwmkerr/hacker-laws Comments URL: https://news.ycombinator.com/item?id=50684792 Points: 28 # Comments: 3",
+    "published": "Sun, 29 Nov 2026 03:42:13 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Attention Kmart shoppers – music played over the store PA",
+    "link": "https://www.attentionshoppers.net/",
+    "description": "Article URL: https://www.attentionshoppers.net/ Comments URL: https://news.ycombinator.com/item?id=50684400 Points: 234 # Comments: 65",
+    "published": "Sun, 29 Nov 2026 02:24:23 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+    "link": "https://adamgreenough.net/blog/wordpress-php-versions/",
+    "description": "Article URL: https://adamgreenough.net/blog/wordpress-php-versions/ Comments URL: https://news.ycombinator.com/item?id=50683972 Points: 85 # Comments: 32",
+    "published": "Sun, 29 Nov 2026 01:14:32 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Cryptography Incident Review Group",
+    "link": "https://cirg.org/",
+    "description": "Article URL: https://cirg.org/ Comments URL: https://news.ycombinator.com/item?id=50683945 Points: 63 # Comments: 28",
+    "published": "Sun, 29 Nov 2026 01:10:45 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Lua as a Query Language",
+    "link": "https://remy.wang/blog/lua-ql.html",
+    "description": "Article URL: https://remy.wang/blog/lua-ql.html Comments URL: https://news.ycombinator.com/item?id=50683565 Points: 67 # Comments: 17",
+    "published": "Sun, 29 Nov 2026 00:09:06 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+    "link": "https://github.com/Zabaca/peat",
+    "description": "Article URL: https://github.com/Zabaca/peat Comments URL: https://news.ycombinator.com/item?id=50682897 Points: 76 # Comments: 13",
+    "published": "Sat, 28 Nov 2026 22:39:20 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "PocketBase has moved off GitHub",
+    "link": "https://github.com/pocketbase/pocketbase/issues/7872",
+    "description": "Article URL: https://github.com/pocketbase/pocketbase/issues/7872 Comments URL: https://news.ycombinator.com/item?id=50682659 Points: 299 # Comments: 131",
+    "published": "Sat, 28 Nov 2026 22:12:15 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "The importance of understanding what the fuck is going on",
+    "link": "https://blog.jsbarretto.com/post/understanding",
+    "description": "Article URL: https://blog.jsbarretto.com/post/understanding Comments URL: https://news.ycombinator.com/item?id=50682381 Points: 344 # Comments: 198",
+    "published": "Sat, 28 Nov 2026 21:41:36 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Show HN: Archive95, an independent archive of the early web",
+    "link": "https://archive95.net/",
+    "description": "Hi, my name is Ian and I'm the creator and sole developer of Archive95, a web archive which has so far preserved nearly 270,000 pages and files from the early web. While the Wayback Machine primarily derives its archive from automated crawls, Archive95 is an aggregation of painstakingly-restored data originally discovered in CD-ROMs, browser caches, and other obscure places. These alternative sources often provide fascinating glimpses into the web's formative years that were either overlooked by",
+    "published": "Sat, 28 Nov 2026 21:17:51 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Show HN: I made a tiny live replica of SFO",
+    "link": "https://tinysfo.com/",
+    "description": "Hey all! For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so it felt like a good way to pay omage to a place that almost feels like a second home. I welcome feedback, and hope you have fun exploring!! Comments URL: https://news.ycombinator.com/item?id=50681616 Points: 449 # Comments: 130",
+    "published": "Sat, 28 Nov 2026 20:19:37 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Gmail \"Send as\" ends January 2027",
+    "link": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+    "description": "Article URL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing Comments URL: https://news.ycombinator.com/item?id=50681509 Points: 406 # Comments: 223",
+    "published": "Sat, 28 Nov 2026 20:07:37 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
+    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+    "description": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive Comments URL: https://news.ycombinator.com/item?id=50680175 Points: 192 # Comments: 121",
+    "published": "Sat, 28 Nov 2026 17:53:53 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Computer Disease (2020)",
+    "link": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+    "description": "Article URL: https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/ Comments URL: https://news.ycombinator.com/item?id=50679708 Points: 237 # Comments: 91",
+    "published": "Sat, 28 Nov 2026 17:12:25 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Silently degrading the model's capabilities is sabotage",
+    "link": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+    "description": "Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063 Comments URL: https://news.ycombinator.com/item?id=50678901 Points: 808 # Comments: 328",
+    "published": "Sat, 28 Nov 2026 15:55:54 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Audible removes download option for purchased audiobooks",
+    "link": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+    "description": "Article URL: https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks Comments URL: https://news.ycombinator.com/item?id=50676723 Points: 1308 # Comments: 482",
+    "published": "Sat, 28 Nov 2026 11:51:27 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+    "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+    "description": "Article URL: https://xinyadu.github.io/blog/claude-code-sabotage.html Comments URL: https://news.ycombinator.com/item?id=50676390 Points: 963 # Comments: 375",
+    "published": "Sat, 28 Nov 2026 10:37:40 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  }
+]

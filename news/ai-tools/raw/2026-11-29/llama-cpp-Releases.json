@@ -1,0 +1,72 @@
+[
+  {
+    "title": "b12843",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b12843",
+    "description": "Honor --chunks when using llama-perplexity with --kl-divergence ( #32257 ) Honour --chunks when using --kl-divergence Fix formatting Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/73549744 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan)",
+    "published": "2026-11-28T22:35:15Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b12842",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b12842",
+    "description": "unicode : speed up tokenization ( #33164 ) unicode : speed up tokenization unicode : remove always-true asserts, pass byte_encode explicitly in test unicode : remove always-true asserts, pass byte_encode explicitly in test Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/73543756 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubunt",
+    "published": "2026-11-28T22:02:57Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b12840",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b12840",
+    "description": "metal : keep ADD chain fusion independent of batch size ( #33217 ) The ADD chain fusion packs the addends only when they share a layout and a backend buffer. A bias add and a residual add share a layout only for single-token batches, and live in different buffers, so the packing and the following node reorder depend on the ubatch size. The scheduler reserves one graph and aborts on an unexpected reallocation when the node order changes, for example with nemotron_h. Require all addends in a chain",
+    "published": "2026-11-28T21:43:29Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b12839",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b12839",
+    "description": "HIP: implement a ddp path for sum reduction operator ( #32215 ) HIP: implement a ddp path for sum reduction operator Support wdiths 4,8,16 Might as well support width 2 also Fix width 8 case hip: change from ddp move to dpp update hip: static assert hip: change width == 32 to ds_swizzle hip: when lane0 only is used, handle fast warp_reduce_sum hip: ds swizzle static assert hip: typo hip: extend to warp_reduce_sum(float2 a) hip: small comment mmvf.cu to avoid concurrent shared memory writes in MM",
+    "published": "2026-11-28T20:33:31Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b12836: HIP: few-row MMQ with WMMA for RDNA3.5 (#32224)",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b12836",
+    "description": "HIP: few-row MMQ with WMMA for RDNA3.5 Port of the few-row MMQ kernel to RDNA3 with 16x16x16 int8 WMMA, for up to 16 src1 columns. src1 is the A operand and src0 the B operand so the row scales stay lane-local. src1 gets its own quantizer layout. Covers Q4_K, Q5_K, Q6_K and IQ4_NL. Enabled on RDNA3.5, where it was tuned. Switch to mma.h and support rdna4 HIP/CUDA: ensure that the wmma mmq_few kernel is only selected when ne0 is a multiple of the superblock size Co-authored-by: Carl Philipp Klemm",
+    "published": "2026-11-28T12:27:36Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b12835",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b12835",
+    "description": "TP: can assign data to single device ( #32983 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/73491336 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13",
+    "published": "2026-11-28T17:11:24Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b12833",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b12833",
+    "description": "webgpu : add CONV_TRANSPOSE_1D support ( #32719 ) webgpu : add CONV_TRANSPOSE_1D support webgpu : remove redundant CONV_TRANSPOSE_1D checks Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/73457868 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (",
+    "published": "2026-11-28T14:08:02Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b12832",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b12832",
+    "description": "ggml : add CONCAT backward pass ( #32151 ) Each input's gradient is a view of the output gradient at its offset along dim, made contiguous. Mark a and b as params so grad mode checks the op, with grad_nmax raised to 40000 to keep the default shapes. The output is weighted by random values in [1, 2], since with a plain sum every gradient is 1 and a wrong offset would still pass. Transposed-b cases are not grad checked, they only cover the forward. Signed-off-by: gianni-cor gianfranco.cordella@tet",
+    "published": "2026-11-28T13:54:44Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b12831",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b12831",
+    "description": "ggml-cpu: optimize s390x vector intrinsic ( #32253 ) Signed-off-by: Aaron Teo aaron.teo1@ibm.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/73452895 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (C",
+    "published": "2026-11-28T13:36:27Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b12830",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b12830",
+    "description": "chat : Allow K2 Horizon tool call during thought ( #32993 ) Allow tool calls that would otherwise appear inside reasoning/thinking blocks for K2 Horizon. K2 Horizon models can emit tool calls without closing the thinking block. Without this fix the parser would only stop on explicit end tag, and the tool call was lost without executing. With this PR we now end reasoning before the tool call starts. In short, when reasoning mentions <ifm|tool_calls> , we end reasoning there. My tests cover this c",
+    "published": "2026-11-28T13:03:46Z",
+    "source": "llama.cpp Releases"
+  }
+]
