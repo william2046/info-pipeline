@@ -1,0 +1,72 @@
+[
+  {
+    "title": "b12859: ggml : clean up FA bias API (#33178)",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b12859",
+    "description": "ggml : validate indexed bias at op construction only The indexed-bias check already runs in ggml_flash_attn_ext_add_indexed_bias(), so the backend checks were redundant. Make the validator static in ggml.c, drop the ggml-impl.h declaration, and remove the CPU supports_op case, the CPU compute assert, and the CUDA kernel-selection check. Assisted-by: dsh:llama.cpp/ggml-org/DeepSeek-V4.1-Flash-1017-GGUF (Mac Studio, M5 Ultra, 256GB) ggml : rename FA indexed bias to bias_indexed Add internal ggml_f",
+    "published": "2026-11-30T07:39:56Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b12858",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b12858",
+    "description": "sycl: convert f32 to f8_e4m3 without frexpf in device code ( #33035 ) Co-authored-by: cwriter cwriter@localhost Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/73952209 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan",
+    "published": "2026-11-30T08:30:53Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b12857",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b12857",
+    "description": "vulkan: fold verify tokens and GQA heads into one flash-attention row tile ( #30190 ) vulkan: fold verify tokens and GQA heads into one flash-attention row tile vulkan: enable shape-gated query-token folding vulkan: port folding to CM2 fa shader Update scaling of accumulator in flash_attn.comp Enhance ggml_vk_flash_attn function with scalar shared memory support and add new VARS_TO_STR macros for extended variable representation in tests tests : remove .DS_Store Update test cases in test-backend",
+    "published": "2026-11-30T07:54:01Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b12856",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b12856",
+    "description": "metal : avoid a second pipeline cache lookup ( #32977 ) Assisted-by: Claude Opus 5.5 Assisted-by: Codex Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/73926856 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu",
+    "published": "2026-11-30T07:25:00Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b12855",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b12855",
+    "description": "server : include timings in Anthropic /v1/messages responses ( #30244 ) Add the timings object to the non-streaming response and to the final message_delta event of the stream, as the OpenAI chat and Responses paths already do. Clients such as llama-swap read prompt and generation speed from it and otherwise report -1 for /v1/messages requests. Update test_compat_anthropic.py to expect timings there; message_stop still carries none. Website: https://llama.app Attestations: https://github.com/ggm",
+    "published": "2026-11-30T02:07:00Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b12854",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b12854",
+    "description": "common : share the kv arg parser with llama-bench ( #32831 ) Assisted-by: Codex Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/73831536 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12",
+    "published": "2026-11-30T01:04:47Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b12853",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b12853",
+    "description": "server : pass in --json-schema to chat parsing ( #31862 ) server : apply --json-schema through the chat template server : update comment cont : move field Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/73822449 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDN",
+    "published": "2026-11-30T00:24:57Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b12852",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b12852",
+    "description": "ggml-cuda: Add GCN HIP sparse fattn ( #30370 ) Assisted-by: ChatGPT Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/73817435 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries",
+    "published": "2026-11-30T00:04:43Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b12851: mtmd: fix qwen3omni deepstack allow audio and video (#33041)",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b12851",
+    "description": "fix: qwen3omni deepstack allow audio and video fix: mmproj audio broken/zero-width audio gets its own error line",
+    "published": "2026-11-29T18:54:32Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b12849",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b12849",
+    "description": "hip: fix CU_CHECK macro shadowing causing infinite loop with VMM ( #33227 ) hip: fix CU_CHECK macro shadowing causing infinite loop with VMM hip: fix CU_CHECK macro to prevent infinite loop Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/73781385 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 ",
+    "published": "2026-11-29T21:11:37Z",
+    "source": "llama.cpp Releases"
+  }
+]
