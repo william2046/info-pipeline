@@ -1,0 +1,72 @@
+[
+  {
+    "title": "b12932: ggml : rename the mul_mat scale arguments after their operands (#33431)",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b12932",
+    "description": "ggml_mul_mat_ext and ggml_mul_mat_id_ext take the scale side-cars as scale_weight and scale_activations, which describes them by how LLM models happen to use the operands. Name them after the operands they scale instead: scale_a and scale_b, scale_as and scale_b. This matches the internal ggml_get_src_scale(op, i) helper, which already indexes the side-cars by operand. Rename-only, no behavior change: the two GGML_LOG_ERROR messages and the CPU scale-epilogue comments are reworded to drop the sa",
+    "published": "2026-12-02T08:55:34Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b12931",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b12931",
+    "description": "rpc : add SUPPORTS_OP command ( #32532 ) rpc : add SUPPORTS_OP command The RPC device used to report every op as supported, so the scheduler and llama's fused-op probes could pick ops the remote backend cannot run. One case is flash attention over K/V rows on Vulkan. Add RPC_CMD_SUPPORTS_OP, which takes a serialized graph in the same format as GRAPH_COMPUTE and returns one support flag per node. On the client, answers are cached per device under two keys: exact: op, op params, types and the ne/n",
+    "published": "2026-12-02T21:26:40Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b12930",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b12930",
+    "description": "vulkan: update topk_moe to handle bias rather than clamp ( #32957 ) vulkan: update topk_moe to handle bias rather than clamp use log1p in topk_moe Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/75355194 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubunt",
+    "published": "2026-12-02T18:35:50Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b12929",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b12929",
+    "description": "CUDA: reject non-contiguous src in XIELU and LEAKY_RELU supports_op ( #33383 ) ggml_cuda_op_xielu and ggml_cuda_op_leaky_relu assert a contiguous src0, but supports_op accepted strided views and the process aborted instead of falling back to another backend. Add test-backend-ops cases with a non-contiguous src for both ops. Fixes #33200 Assisted-by: Claude Opus 5.5 Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/75348590 macOS/iOS: macOS Apple Silicon ",
+    "published": "2026-12-02T18:14:38Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b12928",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b12928",
+    "description": "CUDA: do not use restrict in FA vec helpers with PDL ( #33384 ) ggml_cuda_memcpy_1 and the vec FA dot product / dequantize helpers take restrict pointers. Once inlined, nvcc emits the Q loads of flash_attn_ext_vec as read-only (ld.global.nc) loads and hoists them above ggml_cuda_pdl_sync() (griddepcontrol.wait). With PDL the vec kernel calls ggml_cuda_pdl_lc() at its start, so it can then read Q before the producing kernel has finished. On GB10 this shows up as a Gemma-4 MTP draft acceptance dro",
+    "published": "2026-12-02T17:52:02Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b12927",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b12927",
+    "description": "CUDA: fix grid-stride loop step in k_get_rows ( #33140 ) Each thread in k_get_rows processes 2 elements per iteration (i00 starts at 2*(blockIdx.y blockDim.x + threadIdx.x)), so the loop stride must be 2 gridDim.y blockDim.x instead of gridDim.y blockDim.x to avoid redundant iterations and overlapping writes when ne00 > 256. Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/75239852 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, Kleid",
+    "published": "2026-12-02T14:11:25Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b12926",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b12926",
+    "description": "server : avoid re-verifying tokens on checkpoint replay at temp 0 ( #33373 ) server : re-accept replayed draft tokens at temp 0 ( #23268 ) Assisted-by: Claude Opus 5.5 Update tools/server/server-context.cpp cont : remove comment Co-authored-by: Ruixiang Wang wangruixiang07@outlook.com Co-authored-by: Georgi Gerganov ggerganov@gmail.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/75219357 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (a",
+    "published": "2026-12-02T13:25:51Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b12925",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b12925",
+    "description": "hexagon : fix F8_E4M3 INF scale handling in matmul epilogue ( #33497 ) Move F8_E4M3 HMX-FP16 scaling from weight dequant to the F32 epilogue, add hvx_vec_mul_f32_f32_ieee for pre-v79 to properly handle INF in scales. Also move shared qf32 vector helpers into hvx-base.h. Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/75203448 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework ",
+    "published": "2026-12-02T12:47:54Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b12924",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b12924",
+    "description": "sycl: extend K-type validation to V-types for flash attention ( #32703 ) sycl: extend K-type validation to V-types for flash attention Same fix as the one done for CUDA in #24403 Assisted-by: Claude Opus 5.5 sycl: moved KV-type support check before MKL path. Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/75179337 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubunt",
+    "published": "2026-12-02T11:52:18Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b12923",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b12923",
+    "description": "app : set distinct PDB_NAME for llama-app ( #33156 ) Overview On Windows shared builds ( BUILD_SHARED_LIBS=ON and LLAMA_BUILD_APP=ON ), both llama ( llama.dll ) and llama-app ( OUTPUT_NAME llama , producing llama.exe ) write to CMAKE_RUNTIME_OUTPUT_DIRECTORY ( bin/<Config> ) with the default linker PDB name llama.pdb . When llama.exe links after llama.dll , MSVC link.exe updates llama.pdb in place (bumping its PDB age from 1 to 2 and overwriting llama.dll 's DBI/symbol streams), which breaks sym",
+    "published": "2026-12-02T11:14:35Z",
+    "source": "llama.cpp Releases"
+  }
+]
