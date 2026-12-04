@@ -1,0 +1,72 @@
+[
+  {
+    "title": "b12973",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b12973",
+    "description": "hexagon: move conv2d_dw kernels to a separate file ( #32982 ) hexagon: move conv2d-dw kernels to conv2d-dw-ops.c hexagon: split conv2d-dw headers as well hexagon: add support for f16/f32 mixed types in conv2d Co-authored-by: Max Krasnyansky maxk@qti.qualcomm.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/76089972 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: U",
+    "published": "2026-12-03T23:50:43Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b12972",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b12972",
+    "description": "vulkan: add subgroup shader for pool1d ( #33221 ) vulkan: add subgroup shader for pool1d Assisted-by: Google AI Search Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/76080638 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 ",
+    "published": "2026-12-03T23:29:00Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b12971",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b12971",
+    "description": "rpc : fix stale alloc_size cache entry reused for larger src tensor ( #33611 ) The RPC client's alloc-size cache key for ggml_backend_rpc_buffer_type_get_alloc_size() omits the src tensors. For ops in ggml_op_alloc_size_may_expand() the server-side allocation size can depend on a src, e.g. TOP_K on Metal with nelements(src0) or FLASH_ATTN_EXT on CUDA/Metal with the KV length. A size cached for a small src could be reused for a larger one, overrunning the server-side compute buffer. Key the cache",
+    "published": "2026-12-03T23:12:15Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b12969",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b12969",
+    "description": "model: qwen4 ( #33626 ) Co-authored-by: Sigbjørn Skjæret sigbjorn.skjaeret@huggingface.co Co-authored-by: Pedro Cuenca pedro@huggingface.co Co-authored-by: Pascal admin@serveurperso.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/75976137 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390",
+    "published": "2026-12-03T19:31:23Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b12966",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b12966",
+    "description": "hexagon: conv2d_dw 5x5 performance improvement ( #32979 ) hexagon: conv2d-dw 5x5 kernel dbl buf DMA Co-authored-by: Todor Boinovski todorb@qti.qualcomm.com hexagon: update conv2d to support f16/f32 mixed types, proper f16 lowering, use generic dma_pipeline Co-authored-by: Todor Boinovski todorb@qti.qualcomm.com Co-authored-by: Max Krasnyansky maxk@qti.qualcomm.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/75912126 macOS/iOS: macOS Apple Silicon (",
+    "published": "2026-12-03T17:22:51Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b12963",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b12963",
+    "description": "ui: answer a list of CORS origins with the origin that asked ( #33602 ) server: answer a list of CORS origins with the one that asked With more than one origin in --cors-origins, Access-Control-Allow-Origin carried the whole comma-separated list, which browsers reject. The request's own origin is now sent back when it is in the list, with Vary: Origin, and none otherwise. Assisted-by: Claude (Opus 5.5 Medium) server: keep \"*\" in --cors-origins working without credentials The wildcard fell throug",
+    "published": "2026-12-03T16:37:39Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b12962",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b12962",
+    "description": "models: laguna/afmoe: move inp_out_ids crop before attn_o_proj in last layer ( #33557 ) models: laguna/afmoe: move inp_out_ids crop before attn_o_proj in last layer Advance the ggml_get_rows(..., inp_out_ids) crop of the last layer (il == n_layer - 1) to run before the attention output projection wo (attn_o_proj) in laguna.cpp and afmoe.cpp, and before attn_post_norm in afmoe.cpp. Since build_lora_mm (wo) and build_norm operate strictly row-wise without mixing positions or touching the KV cache,",
+    "published": "2026-12-03T16:20:00Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b12957",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b12957",
+    "description": "CUDA: add internal ops ( #33600 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/75846169 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 ",
+    "published": "2026-12-03T15:16:16Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b12952",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b12952",
+    "description": "deepseek41 : cut the indexer candidate mask memory ( #33495 ) Assisted-by: Claude Opus 5.5 Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/75837336 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12",
+    "published": "2026-12-03T14:57:42Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b12951",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b12951",
+    "description": "metal : remove the quantized FA kernels for head sizes that are not multiples of 32 ( #33534 ) The quantized K/V branches address the cache in whole quantization blocks relative to the first element of the head, so a quantized KV cache requires the head size to be divisible by the block size (32 for q4_0/q4_1/q5_0/q5_1/q8_0) Assisted-by: dsh:llama.cpp/ggml-org/Qwen3.8-Flash-Next-GGUF (MacBook, M5 Max, 128GB) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestati",
+    "published": "2026-12-03T14:44:58Z",
+    "source": "llama.cpp Releases"
+  }
+]
