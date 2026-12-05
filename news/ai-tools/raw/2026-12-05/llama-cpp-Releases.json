@@ -1,0 +1,72 @@
+[
+  {
+    "title": "b13004",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13004",
+    "description": "qwen4exp : MTP eh_proj as one matmul over all streams and tokens ( #33702 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/76737636 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 l",
+    "published": "2026-12-05T05:02:50Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13003",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13003",
+    "description": "opencl: add f16 fill ( #33678 )",
+    "published": "2026-12-05T01:28:38Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "v1.1.1",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1",
+    "description": "Overview llama.cpp v1.1.1 adds Qwen4-35B-A3B, Amazon-FMR/Ergo (1.1T MoE), clef-omni, Apertus v1.5 text support and MiniCPM5 MoE, reworks the decision-model batch API into pool spans and attention scopes, and brings background tasks for the built-in shell tool in llama-server together with the matching task list in Llama Chat. It also fixes a long list of core and server issues (shared SWA cell reuse, the KV cache rotation node budget, checkpoint replay at temp 0, CORS with multiple origins), ext",
+    "published": "2026-12-04T08:27:51Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13002",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13002",
+    "description": "hexagon: add support for DSV4_HC_COMB ( #33565 ) hexagon: add DSV4_HC_COMB op hexagon: speed up DSV4_HC_PRE gated sigmoid and fix COMB mdev split hexagon: fix DSV4_HC_COMB DMA-only data path and zero in-loop spills hexagon: convert new DSV4 ops to use dma_pipeline hexagon: dsv4 support for mixed f16/f32 and f16 lowering hexagon: dsv4 minor fixes for sigmoid accuracy Co-authored-by: Max Krasnyansky maxk@qti.qualcomm.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cp",
+    "published": "2026-12-04T23:39:55Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13001",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13001",
+    "description": "hexagon: FlashAttention optimizations and a quick MatMul quant-scales follow-up ( #33741 ) docs : document Hexagon worker stack budget, ddr_spad, and vextract Add developer guidelines for avoiding HVX-to-scalar vextract in hot loops and using ddr_spad_base to stay within the 16 KB worker stack budget. Assisted-by: Gemini hexagon : add strip-chunked FA mask scan and tile cmask skipping Chunk fa_scan_active_blocks over VTCM strips so large Br/n_kv masks no longer bail out to full-square attention,",
+    "published": "2026-12-04T23:10:12Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13000",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13000",
+    "description": "server, chat: mark media using jinja bitmask ( #33555 ) server, chat: mark media using jinja bitmask refactor: get_media_marker(use_global: true|false) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/76609597 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) ",
+    "published": "2026-12-04T21:58:20Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b12999",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b12999",
+    "description": "chat : apply named tool_choice in the qwen3-coder parser ( #33701 ) chat : apply named tool_choice in the qwen3-coder parser Assisted-by: Claude Opus 5.5 Assisted-by: Gemini 4 Neon chat : drop the qwen3-coder named tool_choice test Assisted-by: Claude Opus 5.5 Assisted-by: Gemini 4 Neon Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/76603489 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64)",
+    "published": "2026-12-04T21:43:14Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b12997",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b12997",
+    "description": "hexagon: optimize fused GLU and rescale W8A8 matmul ( #33581 ) hexagon : optimize W8A8 signed-m rescale and FP16 GLU epilogue Use hmx_qf32_to_i32_zp128 + xor 0x80 for signed-m rescale, stage 32x64 W8A8 1g/2g GLU tiles in L1D with direct Wqf32->Vhf pack. SW-pipeline 1-vec FP16 GLU strips (2-loop scratch split for GEGLU). hexagon : move GLU strip scratch to ddr_spad and unify F16 path Stage per-worker GLU strip intermediates in ctx->ddr_spad_base instead of worker stack, unify FP16 HMX and W8A8 ng",
+    "published": "2026-12-04T21:26:14Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b12995",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b12995",
+    "description": "models : avoid using explicit inplace ops ( #33721 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/76563778 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CU",
+    "published": "2026-12-04T20:17:06Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b12994",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b12994",
+    "description": "vulkan: tune Flash Attention flip shader for RDNA3/4 large ubatch ( #33683 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/76528802 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 ",
+    "published": "2026-12-04T18:53:10Z",
+    "source": "llama.cpp Releases"
+  }
+]

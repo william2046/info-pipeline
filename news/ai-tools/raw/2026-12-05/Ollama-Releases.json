@@ -1,0 +1,72 @@
+[
+  {
+    "title": "v0.40.22-rc0",
+    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0",
+    "description": "llm: give EmbeddingGemma 2 images the reference 280-token budget ( #20 …",
+    "published": "2026-12-04T23:15:13Z",
+    "source": "Ollama Releases"
+  },
+  {
+    "title": "v0.40.21",
+    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
+    "description": "Qwen4-35B-A3B Alibaba's new Qwen4-35B-A3B is now available. What's Changed build: add sm120 to cuda woa preset by @sarahwu185 in #20138 llama.cpp: version bump b12973 by @dhiltgen in #20145 docs: document licenses field in show api by @mintlify [bot] in #20125 New Contributors @mintlify [bot] made their first contribution in #20125 @sarahwu185 made their first contribution in #20138 Full Changelog : v0.40.20...v0.40.21-rc0",
+    "published": "2026-12-04T05:22:25Z",
+    "source": "Ollama Releases"
+  },
+  {
+    "title": "v0.40.21-rc0",
+    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.21-rc0",
+    "description": "llama.cpp: version bump b12973 ( #20145 )",
+    "published": "2026-12-04T00:29:06Z",
+    "source": "Ollama Releases"
+  },
+  {
+    "title": "v0.40.20",
+    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.20",
+    "description": "Medgemma 2 Medgemma 2 is Google's most advanced open model for health AI, built for real-world clinical workflows. ollama run medgemma2 Molmo 3 Molmo 3 is Ai2's open vision-language model family, available in 4B and 8B sizes. It adds stronger multi-image, 3D and spatial understanding, with support for pointing and segmentation. By @pdevine in #20126 and #20131 . ollama run molmo3 Note: Molmo 3 is supported on Apple silicon in this release. Support for other platforms is coming. What's Changed Ch",
+    "published": "2026-12-04T01:22:45Z",
+    "source": "Ollama Releases"
+  },
+  {
+    "title": "v0.40.20-rc3",
+    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc3",
+    "description": "server: add molmo3 grounding support ( #20131 )",
+    "published": "2026-12-03T19:31:14Z",
+    "source": "Ollama Releases"
+  },
+  {
+    "title": "v0.40.20-rc2",
+    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc2",
+    "description": "Add molmo3 model to MLX ( #20126 )",
+    "published": "2026-12-03T16:46:00Z",
+    "source": "Ollama Releases"
+  },
+  {
+    "title": "v0.40.20-rc1",
+    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc1",
+    "description": "MLX: version bump ( #20088 )",
+    "published": "2026-12-02T02:51:56Z",
+    "source": "Ollama Releases"
+  },
+  {
+    "title": "v0.40.20-rc0",
+    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0",
+    "description": "bump llama-server ( #19953 )",
+    "published": "2026-11-27T21:06:59Z",
+    "source": "Ollama Releases"
+  },
+  {
+    "title": "v0.40.19",
+    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.19",
+    "description": "What's Changed inkling2: faster short histories, draft proposals and conv snapshots by @dhiltgen in #19881 mlxrunner: compact Engram history buffers by @pdevine in #19913 bump llama-server by @pdevine in #19917 Full Changelog : v0.40.18...v0.40.19-rc0",
+    "published": "2026-11-27T21:47:32Z",
+    "source": "Ollama Releases"
+  },
+  {
+    "title": "v0.40.19-rc0",
+    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.19-rc0",
+    "description": "bump llama-server ( #19917 )",
+    "published": "2026-11-26T06:20:48Z",
+    "source": "Ollama Releases"
+  }
+]
