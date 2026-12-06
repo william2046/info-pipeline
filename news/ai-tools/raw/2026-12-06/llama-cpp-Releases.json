@@ -1,0 +1,72 @@
+[
+  {
+    "title": "b13024",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13024",
+    "description": "moe-cache : pipelined direct I/O reads of the uploaded experts ( #33698 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/76994157 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 lib",
+    "published": "2026-12-06T03:57:25Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13023",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13023",
+    "description": "hexagon: optimized Gated Delta Net and improved fusion ( #33831 ) hexagon : optimize chunked HMX GATED_DELTA_NET prefill Eliminate vscatter/vextract, add 2-group HMX/HVX ping-pong, odd-stride VTCM bank padding, Wave 4 HVX micro-kernels, deep HMX GEMMs, dual_hvx, and ddr_spad_base staging. Assisted-by: Gemini hexagon: cleanup gated-delta kparams and solver hexagon: fix missed ssm_conv fusion cases hexagon: another pass at fusion refactoring hexagon: optimize RMS_NORM F16 hexagon: optimize RMS_NOR",
+    "published": "2026-12-05T22:54:47Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13019",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13019",
+    "description": "ggml-et : fix inline-asm clobbers and constraints in softmax and ssm_scan ( #33689 ) Declare written accumulator registers in the loop inline-asm clobber lists (f20/f21 in softmax_f32.c, f23 in ssm_scan_f32.c), and move the mask-save operand [ms] in softmax_pass1_range from input-only \"r\" to early-clobber output \"=&r\" to match the other mova.x.m blocks. Assisted-by: Antigravity Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/76888544 macOS/iOS: macOS A",
+    "published": "2026-12-05T18:31:01Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13018",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13018",
+    "description": "ggml-cpu: add SVE implementation of ggml_gemv_q5_K_8x8_q8_K ( #31736 ) ggml-cpu: add SVE implementation of ggml_gemv_q5_K_8x8_q8_K Add a 256-bit SVE path for the Q5_Kx8 repacked gemv, used when ggml_cpu_get_sve_cnt() == QK8_0 and SVE I8MM is available (the repacked Q5_K dispatch already requires i8mm); other vector lengths fall through to the existing NEON code. One 32-byte vector covers 4 interleaved columns; low and high nibbles are dotted with svdot against the q8 chunk broadcast 8 bytes at a",
+    "published": "2026-12-05T18:12:52Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13017",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13017",
+    "description": "vulkan: optimize vision encoder performance on AMD RDNA3/4 ( #33800 ) vulkan: extend FA flip shader to handle head widths divisible by eight and partial KV tiles optimize fp16 matmul for vision decoder shapes Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/76879234 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x ",
+    "published": "2026-12-05T17:46:40Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13016",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13016",
+    "description": "ggml-cpu : move f8_e4m3 dot product locals inside arch guard ( #33810 ) Fixes -Werror=unused-variable on non-AVX x86 targets introduced by #33714 . Assisted-by: dsh:llama.cpp/ggml-org/Qwen4-35B-A3B-GGUF (RTX 5090 32GB, DDR5 128GB) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/76862420 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CP",
+    "published": "2026-12-05T16:24:00Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13015: model : apply control vectors in qwen4exp (#33786)",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13015",
+    "description": "Assisted-by: Claude Opus 5.5 Co-authored-by: eltkey 221709055+eltkeyyy@users.noreply.github.com",
+    "published": "2026-12-05T15:04:09Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13014",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13014",
+    "description": "HIP: tune Vega20 MMVQ-to-MMQ batch crossover for speculative verify (…",
+    "published": "2026-12-05T14:43:26Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13013: mtmd: enforce no_realloc (#33377)",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13013",
+    "description": "no relloc init mtmd: enforce no_realloc lift TAG_MTMD_NO_REALLOC show warn if default is less than max supported by model fix ci better default value (better ux) mtmd: build zero padding and the img_break rows without uninitialized tensors A ggml_new_tensor scaled by 0 is not zero: the buffer is never written, so a NaN left by a previous graph comes out as NaN. Use ggml_pad_ext for the paddings and ggml_repeat_4d for img_break. tests: pin the tiny_voca F0 in test-mtmd-model The pulse train turns",
+    "published": "2026-12-05T13:06:40Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13012",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13012",
+    "description": "llama : place Gemma 4 assistant attention heads with the shared targe…",
+    "published": "2026-12-05T11:06:10Z",
+    "source": "llama.cpp Releases"
+  }
+]
