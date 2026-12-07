@@ -1,0 +1,72 @@
+[
+  {
+    "title": "b13044: chat : fix empty string parameter in qwen3-coder parser (#33772)",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13044",
+    "description": "chat : fix empty string parameter in qwen3-coder parser Assisted-by: Claude Opus 5.5 chat : end qwen3-coder string value at the first closing tag Co-authored-by: Alde Rojas hello@alde.dev",
+    "published": "2026-12-07T06:53:01Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13043",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13043",
+    "description": "common : preserve properties when oneOf or anyOf share schema root ( #33897 ) ( #33927 ) Co-authored-by: Marko Kranjcic marko.kranjcic@ericssonnikolatesla.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/77309344 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x ",
+    "published": "2026-12-07T04:47:41Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13042",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13042",
+    "description": "Pin host experts when MOE cache is enabled with -lm auto ( #33612 ) Pin host experts when MOE cache is enabled Address review comments Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/77284638 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulka",
+    "published": "2026-12-07T03:17:09Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13041",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13041",
+    "description": "server: fix for templates dropping media marker ( #33933 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/77232235 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x",
+    "published": "2026-12-07T00:14:40Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13040",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13040",
+    "description": "server : add named tool support for anthropic ( #33931 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/77227483 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64",
+    "published": "2026-12-06T23:56:13Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13039",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13039",
+    "description": "sycl: XMX enablement 1/4 - XMX Compat layer ( #32728 ) Co-authored-by: cwriter cwriter@localhost Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/77221998 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (C",
+    "published": "2026-12-06T23:37:16Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13037",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13037",
+    "description": "CUDA: speed up im2col when IC KH KW is small ( #33791 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/77212740 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 ",
+    "published": "2026-12-06T22:51:47Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13036",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13036",
+    "description": "cuda : fuse 3-op SIGMOID -> SCALE -> DSV4_HC_POST for qwen4exp ( #33707 ) Assisted-by: Antigravity Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/77209690 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 ",
+    "published": "2026-12-06T22:38:01Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13035",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13035",
+    "description": "HIP: implement a dpp path for warp_prefix_inclusive_sum ( #32867 ) ggml-cuda: hip: change warp_prefix_inclusive_sum to dpp ggml-cuda: hip: fix DPP identity permutation encoding Update ggml/src/ggml-cuda/common.cuh Co-authored-by: uvos devnull@uvos.xyz Update ggml/src/ggml-cuda/common.cuh Co-authored-by: uvos devnull@uvos.xyz Update ggml/src/ggml-cuda/common.cuh Co-authored-by: uvos devnull@uvos.xyz ggml-cuda: assert warp prefix sum width Assisted-by: ChatGPT Co-authored-by: uvos devnull@uvos.xyz",
+    "published": "2026-12-06T22:19:51Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13034",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13034",
+    "description": "test-mtmd-model: Fix MSVC build ( #33811 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/77169321 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - C",
+    "published": "2026-12-06T19:16:19Z",
+    "source": "llama.cpp Releases"
+  }
+]
