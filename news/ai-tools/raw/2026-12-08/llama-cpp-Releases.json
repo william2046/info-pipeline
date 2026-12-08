@@ -1,0 +1,72 @@
+[
+  {
+    "title": "b13085",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13085",
+    "description": "hexagon: avoid qf32 branch PHI miscompile in hvx_copy_f32_f16_loop_bo…",
+    "published": "2026-12-07T22:27:27Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13072: jinja : write floats as Python's str() in {{ x }} (#33820)",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13072",
+    "description": "Assisted-by: Claude Opus 5.5",
+    "published": "2026-12-07T14:51:33Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13071",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13071",
+    "description": "sycl : support weight scales in MUL_MAT and MUL_MAT_ID ( #33385 ) Follow-up to #28898 . Add device-side F32 post-scaling for MUL_MAT and MUL_MAT_ID when src0 carries a weight scale, relax supports_op for non-split F32 outputs, and skip GLU fusion when either gate or up has a weight scale. Assisted-by: Antigravity Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/78021824 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled)",
+    "published": "2026-12-08T10:56:07Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13070",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13070",
+    "description": "server : clear the prompt of slots aborted by a failed decode ( #33777 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/77961246 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libr",
+    "published": "2026-12-08T08:34:15Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13069",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13069",
+    "description": "vulkan : fix ROUND for values just below 0.5 and large odd integers ( #33528 ) vulkan : fix ROUND for values just below 0.5 and large odd integers tests : drop the ROUND edge-value case WebGPU and et round these values differently from the CPU, so the case would fail their CI. This PR now changes only the Vulkan shader. Assisted-by: Claude Code Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/77940447 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple S",
+    "published": "2026-12-08T07:32:20Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13068",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13068",
+    "description": "Don't fetch experts with direct I/O if already pinned ( #33966 ) Don't fetch experts with direct I/O if already pinned Move pinning logic to llama-moe-cache Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/77930461 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (z",
+    "published": "2026-12-08T07:05:34Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13067",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13067",
+    "description": "model : fix grovemoe adjugate experts input and routing weights ( #33071 ) grovemoe : fix adjugate experts input and routing weights Assisted-by: Claude Code grovemoe : validate groups and preserve adjugate top-k Assisted-by: Codex Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/77925802 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (C",
+    "published": "2026-12-08T06:47:16Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13066: jinja : fix value_compare ignoring op for other value pairs (#33884)",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13066",
+    "description": "Assisted-by: Qoder",
+    "published": "2026-12-07T11:49:15Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13065",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13065",
+    "description": "model, convert : support untied lm_head for command-r and cohere2 ( #33896 ) Co-authored-by: Parrotools parrotools@users.noreply.github.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/77908921 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (",
+    "published": "2026-12-08T05:43:24Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13059",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13059",
+    "description": "vocab: fix the int32 overflow of the detokenized length ( #33802 ) vocab: fix the int32 overflow of the detokenized length detokenize summed the required length of every piece into an int32_t. A vocab with oversized token pieces makes the sum wrap to a small positive value, which passes the text_len_max check, and clean_spaces then rewinds the text pointer before the buffer and reads and writes out of bounds. Accumulate the length in 64-bit. A required size that does not fit int32_t returns INT3",
+    "published": "2026-12-08T05:03:19Z",
+    "source": "llama.cpp Releases"
+  }
+]
