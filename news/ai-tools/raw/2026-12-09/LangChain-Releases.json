@@ -1,0 +1,72 @@
+[
+  {
+    "title": "langchain==1.5.3",
+    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3",
+    "description": "Changes since langchain==1.5.2 release(langchain): 1.5.3 ( #42354 ) chore(langchain): allow langgraph 1.3 ( #42353 ) feat(core): raise IncompleteStreamError when a stream ends without a finish signal ( #42321 ) feat(langchain): time out stalled MCP calls and return failures to the model ( #42249 ) fix(openai): send strict: false on Responses tools when strict is unset ( #42311 ) chore(deps): bump filelock from 4.2.5 to 4.3.0 in /libs/langchain_v1 ( #42295 ) refactor: cleanups after Python 3.10 r",
+    "published": "2026-12-09T02:16:00Z",
+    "source": "LangChain Releases"
+  },
+  {
+    "title": "langchain==1.5.3.dev2",
+    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3.dev2",
+    "description": "Changes since langchain==1.5.2 release(langchain): 1.5.3.dev2 Merge byhow/langchain/tool-search-5-per-user-tools into ccurme/langchain/tool-search-8-native Merge byhow/langchain/tool-search-4-search-only into byhow/langchain/tool-search-5-per-user-tools Merge byhow/langchain/tool-search-3-dispatch into byhow/langchain/tool-search-4-search-only Merge byhow/langchain/tool-search-2-embeddings into byhow/langchain/tool-search-3-dispatch Merge byhow/langchain/tool-search-1-core into byhow/langchain/t",
+    "published": "2026-12-08T15:52:40Z",
+    "source": "LangChain Releases"
+  },
+  {
+    "title": "langchain-openai==1.8.8",
+    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.8",
+    "description": "Changes since langchain-openai==1.8.7 release(openai): 1.8.8 ( #42313 ) fix(openai): send strict: false on Responses tools when strict is unset ( #42311 )",
+    "published": "2026-12-07T18:27:39Z",
+    "source": "LangChain Releases"
+  },
+  {
+    "title": "langchain-core==1.9.2",
+    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.2",
+    "description": "Changes since langchain-core==1.9.1 release(core): 1.9.2 ( #42297 ) test(core): wait for every batch run to end in the abatch cancellation test ( #42298 ) fix(core): end chat model runs when ainvoke is cancelled ( #42294 )",
+    "published": "2026-12-07T02:05:34Z",
+    "source": "LangChain Releases"
+  },
+  {
+    "title": "langchain-openai==1.8.7",
+    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.7",
+    "description": "Changes since langchain-openai==1.8.6 release(openai): 1.8.7 ( #42275 ) fix(openai): bound stream open wait with stream_chunk_timeout ( #42252 ) refactor: cleanups after Python 3.10 removal ( #41860 )",
+    "published": "2026-12-04T21:18:45Z",
+    "source": "LangChain Releases"
+  },
+  {
+    "title": "langchain-core==1.9.1",
+    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.1",
+    "description": "Changes since langchain-core==1.9.0 release(core): 1.9.1 ( #42274 ) fix(core): compare RemoveMessage target ids ( #42273 ) refactor: cleanups after Python 3.10 removal ( #41860 ) feat(core): send explicit cancelled/interrupted run status from tracer ( #41785 )",
+    "published": "2026-12-04T21:00:22Z",
+    "source": "LangChain Releases"
+  },
+  {
+    "title": "langchain-anthropic==1.9.0",
+    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.0",
+    "description": "Changes since langchain-anthropic==1.8.0 release(anthropic): 1.9.0 ( #42276 ) feat(anthropic): add stream_chunk_timeout to ChatAnthropic ( #42254 ) fix(anthropic): respect custom http client timeout and accept anthropic.Timeout ( #42253 ) feat(anthropic): forward credentials and auth_token to the anthropic client ( #40338 )",
+    "published": "2026-12-04T21:15:19Z",
+    "source": "LangChain Releases"
+  },
+  {
+    "title": "langchain==1.5.3.dev1",
+    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3.dev1",
+    "description": "Changes since langchain==1.5.2 release(langchain): 1.5.3.dev1 release(langchain): 1.6.0a1 refactor(langchain): drop loading=\"auto\" from tool search Merge byhow/langchain/tool-search-5-per-user-tools into ccurme/langchain/tool-search-8-native Merge byhow/langchain/tool-search-4-search-only into byhow/langchain/tool-search-5-per-user-tools Merge byhow/langchain/tool-search-3-dispatch into byhow/langchain/tool-search-4-search-only Merge byhow/langchain/tool-search-2-embeddings into byhow/langchain/",
+    "published": "2026-12-04T21:43:11Z",
+    "source": "LangChain Releases"
+  },
+  {
+    "title": "langchain-openai==1.8.6",
+    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.6",
+    "description": "Changes since langchain-openai==1.8.5 release(openai): 1.8.6 ( #42244 ) fix(openai): keep structured output refusal check in the parser step ( #42224 ) chore(model-profiles): refresh model profile data ( #42230 ) chore(model-profiles): refresh model profile data ( #42214 ) feat(core): expose prompt-cache policies in model profiles ( #42204 ) chore(model-profiles): refresh model profile data ( #42107 ) chore(model-profiles): refresh model profile data ( #42062 ) release(standard-tests): 1.2.0 ( #",
+    "published": "2026-12-03T16:59:41Z",
+    "source": "LangChain Releases"
+  },
+  {
+    "title": "langchain-core==1.9.0",
+    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.0",
+    "description": "⚠️ Behavior change: messages get an id by default Every BaseMessage now gets an lc_<uuid4> id when it's created, instead of id=None ( #42073 ). The type of id is unchanged ( str | None ); only the default value changed. This keeps message ids stable when a LangGraph run is replayed, so RemoveMessage , edits and forks still find their message. What you might notice repr , str , model_dump() , dumps() and convert_to_openai_messages(include_id=True) now include the auto id. Snapshot tests and tests",
+    "published": "2026-12-04T20:27:17Z",
+    "source": "LangChain Releases"
+  }
+]

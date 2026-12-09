@@ -1,0 +1,72 @@
+[
+  {
+    "title": "b13119: openvino: CI fixes, NPU embeddings, GPU GDN and gemma-3 fixes (#34158)",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13119",
+    "description": "openvino: fix embedding and reranker models on NPU Encoder models (bge, nomic, bge-m3, embeddinggemma, Qwen3-Embedding and the bge, jina and Qwen3 rerankers) aborted or gave wrong output on NPU. BERT-style encoders have learned position embeddings and no RoPE position input, which the static path required. Their token count now comes from the attention query length. A reused decoder kept the prefill chunk size of its first call. The chunk of a cacheless graph is its token count, which changes pe",
+    "published": "2026-12-09T02:32:28Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13099",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13099",
+    "description": "argmax : fix returning -1 on all-neg-inf rows (metal, cuda, webgpu) (…",
+    "published": "2026-12-08T13:24:54Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13098",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13098",
+    "description": "CUDA: accept fully read sources in fusion overlap checks ( #34089 ) Since the allocator reuses view parents in place, the Q/K RMS_NORM writes over its reshaped input, so the fused RMS_NORM + MUL + ROPE output is the norm input itself and the overlap check turned the fusion down. Replace the topk-moe flag of ggml_cuda_check_fusion_memory_ranges with a may_alias source that the fused kernel reads completely before it writes over it. rms_norm_mul_rope passes the norm input when the output is that e",
+    "published": "2026-12-09T07:36:57Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13097",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13097",
+    "description": "vulkan: add initial support for PowerVR GPUs ( #32400 ) Introducing experimental Vulkan backend support for PowerVR GPUs Force 64 SGS for Imagination devices due to lack of support for 128 SGS in some f16 aligned flash attention shaders Skip GGML_OP_CONCAT and asynchronous submissions until fully supported on PowerVR Enabling CONCAT tests on PowerVR Removing device->serialize_submissions = true on PowerVR Co-authored-by: Alex Pim alex.pim@imgtec.com Website: https://llama.app Attestations: https",
+    "published": "2026-12-09T06:01:18Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13095",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13095",
+    "description": "rpc : forget cached graph uids on the client when a buffer is freed ( #34054 ) rpc : forget cached graph uids on the client when a buffer is freed Since #24292 the server discards all of its cached graphs on FREE_BUFFER, but the client kept the uids in graph_uids. The next compute of a cached graph sent GRAPH_RECOMPUTE, the server failed with \"graph with uid N not found\" and closed the connection, and the client aborted with \"Remote RPC server crashed or returned malformed response\". This happen",
+    "published": "2026-12-09T05:19:32Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13093",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13093",
+    "description": "sycl: XMX enablement 2/4 - Complete type support ( #32730 ) Co-authored-by: Titaniumtown titaniumtown@proton.me Co-authored-by: cwriter cwriter@localhost Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/78464944 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN",
+    "published": "2026-12-09T04:33:23Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13091",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13091",
+    "description": "server : keep a stop request made while the model loads ( #33901 ) Assisted-by: Claude Opus 5.5 Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/78455737 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CU",
+    "published": "2026-12-09T04:01:36Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13090",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13090",
+    "description": "ggml-cpu : round the chunk size up to an even number when MUL_MAT nrc=2 ( #33541 ) When mul_mat falls back to one chunk per thread (NUMA, or fewer than 4 chunks per thread), dr0/dr1 can be odd. Every chunk then fails the even-range check and the whole matmul runs with num_rows_per_vec_dot = 1, so the 2-row i8mm vec_dot kernels are never used. Round dr0/dr1 up to a multiple of vec_dot_num_rows so the chunks stay even. Co-authored-by: Masaya, Kato kato.masaya@jp.fujitsu.com Co-authored-by: nikhil ",
+    "published": "2026-12-09T03:39:51Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13089",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13089",
+    "description": "CUDA: read the Inkling 2 loop-controller inputs in place ( #33925 ) CUDA: read the Inkling 2 loop-controller inputs in place CUDA: prefetch from the token 0 blocks only, check the 7-node CONCAT explicitly Co-authored-by: praneshgo 227579474+praneshgo@users.noreply.github.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/78445350 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFrame",
+    "published": "2026-12-09T03:24:16Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13088",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13088",
+    "description": "CUDA: fuse the GDN conv state and prologue chains ( #33868 ) CUDA: fuse the GDN conv state and prologue chains Two fusions for the gated delta net layers of the recurrent models (Qwen3.5/3.6, Qwen4, qwen4exp): conv state: the CONCAT of the conv state and the input, the store of the last columns (CPY of build_conv_state, or the rollback history of build_conv_state_replay with its GET_ROWS window), SSM_CONV and SILU -> one kernel, ssm_conv_state_f32. A thread reads the window of its channel into r",
+    "published": "2026-12-09T03:08:39Z",
+    "source": "llama.cpp Releases"
+  }
+]
