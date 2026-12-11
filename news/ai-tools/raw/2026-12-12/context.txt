@@ -1,0 +1,399 @@
+[1] 来源: OpenAI Blog
+标题: Investing in San Francisco
+链接: https://openai.com/index/investing-in-san-francisco-housing
+摘要: OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.
+
+[2] 来源: OpenAI Blog
+标题: Honoring human rights defenders
+链接: https://openai.com/index/honoring-human-rights-defenders
+摘要: On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.
+
+[3] 来源: OpenAI Blog
+标题: Additional privacy information for Australian users
+链接: https://openai.com/policies/au-privacy-information
+摘要: Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.
+
+[4] 来源: OpenAI Blog
+标题: Reconstructing molecular structures with AI
+链接: https://openai.com/index/reconstructing-molecular-structures-with-ai
+摘要: OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.
+
+[5] 来源: OpenAI Blog
+标题: OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm
+链接: https://openai.com/index/violence-interventions-in-chatgpt
+摘要: Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.
+
+[6] 来源: OpenAI Blog
+标题: How Mazda and OpenAI are rethinking automotive design with Astra
+链接: https://openai.com/index/mazda-openai-automotive-design-astra
+摘要: Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.
+
+[7] 来源: OpenAI Blog
+标题: How much water and electricity does AI use?
+链接: https://openai.com/index/how-much-water-and-electricity-does-ai-use
+摘要: New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.
+
+[8] 来源: OpenAI Blog
+标题: Scaling a coordinated response to critical vulnerabilities
+链接: https://openai.com/index/vulnerability-response-with-ai
+摘要: Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.
+
+[9] 来源: OpenAI Blog
+标题: Perplexity builds and secures AI search with Codex and Daybreak
+链接: https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex
+摘要: See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.
+
+[10] 来源: OpenAI Blog
+标题: Millennium expands access to OpenAI models and expertise
+链接: https://openai.com/index/millennium-expands-openai-access
+摘要: Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.
+
+[11] 来源: OpenAI Blog
+标题: Joint statement from OpenAI and Anthropic on recent advances in cryptography
+链接: https://openai.com/index/joint-statement-recent-advances-cryptography
+摘要: OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.
+
+[12] 来源: OpenAI Blog
+标题: Expanding AI access for California’s public servants
+链接: https://openai.com/index/expanding-ai-access-california-government
+摘要: Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.
+
+[13] 来源: OpenAI Blog
+标题: Sierra completes 3 months of work in 2 days with Codex
+链接: https://openai.com/business/customer-stories/sierra-internal-ai-codex
+摘要: Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.
+
+[14] 来源: OpenAI Blog
+标题: How we measure alignment
+链接: https://openai.com/index/how-we-measure-alignment
+摘要: We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.
+
+[15] 来源: OpenAI Blog
+标题: Intuit and OpenAI build NightFalcon to secure complex workflows
+链接: https://openai.com/business/customer-stories/intuit
+摘要: NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.
+
+[16] 来源: OpenAI Blog
+标题: Pillsbury is rethinking access to its collective legal knowledge
+链接: https://openai.com/business/customer-stories/pillsbury
+摘要: Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.
+
+[17] 来源: OpenAI Blog
+标题: The demand for frontier intelligence
+链接: https://openai.com/index/the-demand-for-frontier-intelligence
+摘要: OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.
+
+[18] 来源: OpenAI Blog
+标题: How Leave a Nest’s CIO caught an outdated slide with his dot
+链接: https://openai.com/business/customer-stories/leave-a-nest
+摘要: The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.
+
+[19] 来源: OpenAI Blog
+标题: OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots
+链接: https://openai.com/index/expanding-our-salesforce-partnership
+摘要: OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.
+
+[20] 来源: OpenAI Blog
+标题: Joint statement on transition to post-quantum cryptography
+链接: https://openai.com/index/joint-statement-post-quantum-cryptography
+摘要: Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.
+
+[21] 来源: OpenAI Blog
+标题: How GoDaddy brings OpenAI Daybreak into everyday security work
+链接: https://openai.com/business/customer-stories/godaddy
+摘要: GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.
+
+[22] 来源: OpenAI Blog
+标题: Bringing dots to more people in ChatGPT
+链接: https://openai.com/index/bringing-dots-to-more-people-in-chatgpt
+摘要: Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.
+
+[23] 来源: OpenAI Blog
+标题: Momentic builds software tests that adapt as products change
+链接: https://openai.com/business/customer-stories/momentic
+摘要: Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.
+
+[24] 来源: OpenAI Blog
+标题: OpenAI and AWS expand partnership at re:Invent
+链接: https://openai.com/index/openai-aws-reinvent-2026
+摘要: OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.
+
+[25] 来源: OpenAI Blog
+标题: Netomi unlocks the agentic web for the enterprise
+链接: https://openai.com/business/customer-stories/netomi-2026
+摘要: Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.
+
+[26] 来源: OpenAI Blog
+标题: People must remain in control of the future
+链接: https://openai.com/index/people-must-remain-in-control-of-the-future
+摘要: OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.
+
+[27] 来源: OpenAI Blog
+标题: Smart Biz iT builds a cyber coach for small businesses with dots
+链接: https://openai.com/business/customer-stories/smart-biz-it-dots
+摘要: Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.
+
+[28] 来源: OpenAI Blog
+标题: GPT-6 models demonstrate intrinsic protein-design capabilities
+链接: https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities
+摘要: GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.
+
+[29] 来源: OpenAI Blog
+标题: Searching for distant planets with Astra
+链接: https://openai.com/index/searching-for-distant-planets-with-astra
+摘要: See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.
+
+[30] 来源: OpenAI Blog
+标题: Clay helps sales teams win with Codex and ChatGPT
+链接: https://openai.com/business/customer-stories/clay-plugins-openai
+摘要: ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.
+
+[31] 来源: OpenAI Blog
+标题: How Intentful uses dots to make more time for growth
+链接: https://openai.com/business/customer-stories/intentful-dots
+摘要: Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.
+
+[32] 来源: OpenAI Blog
+标题: How iFood scales coding agents across 15,000 repositories
+链接: https://openai.com/business/customer-stories/ifood
+摘要: 
+
+[33] 来源: OpenAI Blog
+标题: OpenAI and Cisco introduce Shirudo
+链接: https://openai.com/index/introducing-shirudo
+摘要: OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.
+
+[34] 来源: OpenAI Blog
+标题: Connected intelligence for in-house legal
+链接: https://openai.com/business/learn/connected-intelligence-for-in-house-legal
+摘要: Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.
+
+[35] 来源: OpenAI Blog
+标题: Richpanel helps companies automate 50% of support in 30 days
+链接: https://openai.com/business/customer-stories/richpanel-ai-customer-support
+摘要: Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.
+
+[36] 来源: OpenAI Blog
+标题: Perplexity and Intelligence
+链接: https://openai.com/index/perplexity-and-intelligence
+摘要: How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.
+
+[37] 来源: OpenAI Blog
+标题: Combatting adversarial distillation
+链接: https://openai.com/index/combatting-adversarial-distillation
+摘要: OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.
+
+[38] 来源: OpenAI Blog
+标题: Hebbia sees improvements in financial research with GPT-6 Astra
+链接: https://openai.com/business/customer-stories/hebbia
+摘要: Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.
+
+[39] 来源: OpenAI Blog
+标题: Can AI help scientists identify promising drug candidates?
+链接: https://openai.com/index/introducing-medchembench
+摘要: MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.
+
+[40] 来源: OpenAI Blog
+标题: How OpenAI’s Performance Factory keeps ChatGPT fast
+链接: https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast
+摘要: Learn how OpenAI built the Performance Factory, a system of Codex-powered workflows that finds and fixes performance issues to help keep ChatGPT fast.
+
+[41] 来源: OpenAI Blog
+标题: See PR scans in action
+链接: https://openai.com/business/learn/pr-scans-demo
+摘要: Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.
+
+[42] 来源: OpenAI Blog
+标题: Explore the Codex Security Plugin
+链接: https://openai.com/business/learn/codex-security-plugin-demo
+摘要: Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.
+
+[43] 来源: OpenAI Blog
+标题: Deploying Daybreak Red
+链接: https://openai.com/business/learn/deploying-daybreak-red
+摘要: Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.
+
+[44] 来源: OpenAI Blog
+标题: Get started with Daybreak Blue
+链接: https://openai.com/business/learn/daybreak-blue-onboarding-demo
+摘要: Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.
+
+[45] 来源: OpenAI Blog
+标题: The Silent Consensus
+链接: https://openai.com/index/the-silent-consensus
+摘要: Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape society and how people can retain control of their institutions.
+
+[46] 来源: OpenAI Blog
+标题: Research acceleration: The jagged frontier
+链接: https://openai.com/index/research-acceleration-jagged-frontier
+摘要: OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.
+
+[47] 来源: OpenAI Blog
+标题: How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise
+链接: https://openai.com/business/customer-stories/sumitomo-life
+摘要: Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption.
+
+[48] 来源: OpenAI Blog
+标题: Inside the Codex sandbox
+链接: https://openai.com/index/inside-the-codex-sandbox
+摘要: See how Codex runs commands on your machine while enforcing the filesystem and network limits you control across macOS, Linux, and Windows.
+
+[49] 来源: OpenAI Blog
+标题: Managing frontier AI risk: From training to deployment
+链接: https://openai.com/index/managing-frontier-ai-risk
+摘要: OpenAI explains how it manages frontier AI risk from training through deployment with model alignment, sandboxing, blocking safeguards, and monitoring.
+
+[50] 来源: OpenAI Blog
+标题: Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT
+链接: https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership
+摘要: Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.
+
+[51] 来源: OpenAI Blog
+标题: Advancing chip design with OpenAI models
+链接: https://openai.com/index/advancing-chip-design-with-our-models
+摘要: OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.
+
+[52] 来源: OpenAI Blog
+标题: Introducing GPT-6.2 Astra and Sol
+链接: https://openai.com/index/introducing-gpt-6-2-astra-sol
+摘要: Introducing GPT‑6.2 Astra and Sol, with better professional outputs, coding, computer use, and efficiency at lower cost across ChatGPT Work, Codex, and the API.
+
+[53] 来源: OpenAI Blog
+标题: Strengthening NATO and allied cyber defenses with AI
+链接: https://openai.com/index/strengthening-nato-allied-cyber-defences-ai
+摘要: How OpenAI is working with NATO and allied cyber agencies to help trusted defenders find vulnerabilities, test fixes and protect essential systems.
+
+[54] 来源: OpenAI Blog
+标题: Introducing ChatGPT for Sales
+链接: https://openai.com/index/introducing-chatgpt-for-sales
+摘要: Explore the new Sales plugin and 30+ new and expanded partner plugins in ChatGPT to research prospects, prepare pitches, update your CRM, and move deals forward.
+
+[55] 来源: OpenAI Blog
+标题: Introducing OpenAI for Chile
+链接: https://openai.com/index/introducing-openai-for-chile
+摘要: OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.
+
+[56] 来源: OpenAI Blog
+标题: Astra for Law leads in legal intelligence
+链接: https://openai.com/index/astra-law-6-2
+摘要: Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.
+
+[57] 来源: OpenAI Blog
+标题: Broadening access to AI for scientists
+链接: https://openai.com/index/expanding-chatgpt-for-academic-researchers
+摘要: We’re expanding our ChatGPT for Academic Researchers program to offer 200,000 researchers worldwide free access to our frontier models.
+
+[58] 来源: OpenAI Blog
+标题: Strengthening the fight against online child sexual abuse with new tools and support
+链接: https://openai.com/index/strengthening-online-child-safety
+摘要: New tools, practical guidance, and partnerships will help prevent, detect and respond to online child sexual exploitation and abuse.
+
+[59] 来源: OpenAI Blog
+标题: Science at the Frontier: How scientists use ChatGPT
+链接: https://openai.com/index/science-at-the-frontier
+摘要: Explore how more than 1,800 scientists use ChatGPT in research. See findings on daily workflows, reported productivity, and expectations for discovery.
+
+[60] 来源: OpenAI Blog
+标题: How Revolut raises ambition without lowering the bar
+链接: https://openai.com/business/customer-stories/revolut
+摘要: Discover how Revolut uses OpenAI models and Codex to cut coding time by 30–60%, scale financial crime investigations, and innovate without compromising security.
+
+[61] 来源: OpenAI Blog
+标题: LVMH’s Media Division announces strategic partnership with OpenAI
+链接: https://openai.com/index/lvmh-media-division-partnership
+摘要: LVMH’s Media Division and OpenAI announce a partnership to support journalism with AI and make its publications more accessible through ChatGPT.
+
+[62] 来源: OpenAI Blog
+标题: Our first phase of embedded assessments
+链接: https://openai.com/index/our-first-phase-of-embedded-assessments
+摘要: OpenAI begins embedded assessments with Apollo Research, METR, and Transluce, and Goodfire to independently evaluate model alignment, safeguards, and monitoring systems.
+
+[63] 来源: OpenAI Blog
+标题: Advancing computer-use agents for healthcare teams
+链接: https://openai.com/index/advancing-computer-use-for-healthcare-teams
+摘要: 
+
+[64] 来源: OpenAI Blog
+标题: More ways to move care forward with ChatGPT for Healthcare
+链接: https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare
+摘要: Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done.
+
+[65] 来源: OpenAI Blog
+标题: The King’s Trust and OpenAI launch £1m partnership
+链接: https://openai.com/index/the-kings-trust-and-openai
+摘要: The King’s Trust and OpenAI launch a £1m partnership to help up to 25,000 young people across the UK build practical AI skills for work.
+
+[66] 来源: OpenAI Blog
+标题: At Holiday Extras, dots get to work before anyone asks
+链接: https://openai.com/business/customer-stories/holiday-extras-dots
+摘要: Dots deliver launch reports unprompted, flag issues people might miss, and talk through upcoming meetings on the commute to work.
+
+[67] 来源: OpenAI Blog
+标题: A step toward defining the Standard Model on a lattice
+链接: https://openai.com/index/step-toward-defining-the-standard-model
+摘要: Explore a candidate nonperturbative lattice definition of the Standard Model and how GPT-6 Astra helped turn the idea into a detailed proof.
+
+[68] 来源: OpenAI Blog
+标题: Our new blog for science
+链接: https://openai.com/index/our-new-blog-for-science
+摘要: The OpenAI science blog shares new findings, practical methods, and firsthand accounts from researchers using AI to advance scientific discovery.
+
+[69] 来源: OpenAI Blog
+标题: Introducing ChatGPT Wallet
+链接: https://openai.com/index/introducing-chatgpt-wallet
+摘要: Introducing ChatGPT Wallet, a secure way for agents in ChatGPT Work, Codex, and dots to complete purchases with user approval and existing card protections.
+
+[70] 来源: OpenAI Blog
+标题: Shield helps technicians hand off legacy portal work with OpenAI
+链接: https://openai.com/business/customer-stories/shield
+摘要: Shield uses OpenAI to help IT technicians hand off work in legacy portals. Its Forge agents navigate systems so technicians can focus on issues needing their judgment.
+
+[71] 来源: OpenAI Blog
+标题: How Amplitude ships product improvements in 1–2 days with OpenAI
+链接: https://openai.com/business/customer-stories/amplitude
+摘要: Built primarily on OpenAI models, Amplitude’s proactive product agent, Wave, identifies what to build, helps teams ship changes with coding agents, and measures the impact.
+
+[72] 来源: OpenAI Blog
+标题: Gondola doubles revenue as its team builds more with Codex
+链接: https://openai.com/business/customer-stories/gondola
+摘要: Gondola helps creatives get credit and get hired, with Codex raising its lead engineer’s output by 50% and ChatGPT simplifying daily work.
+
+[73] 来源: OpenAI Blog
+标题: Holiday Extras is rethinking what it can build with Codex
+链接: https://openai.com/business/customer-stories/holidays-extras-codex
+摘要: With Codex, Holiday Extras is turning customer expertise into better apps, higher booking conversion and new possibilities for growth.
+
+[74] 来源: OpenAI Blog
+标题: Supporting research on AI and children’s safety
+链接: https://openai.com/index/children-first-declaration
+摘要: OpenAI commits $2 million to research on AI and children’s safety. The work supports shared tools to measure risks and opportunities for young people.
+
+[75] 来源: OpenAI Blog
+标题: ChatGPT Ads increases its market presence in 44 countries
+链接: https://openai.com/ads/blog/chatgpt-ads-increases-its-market-presence
+摘要: Aleph selected as ChatGPT Ads’ exclusive reseller in 44 countries to offer local invoicing, in-person support and local market expertise to brands and agencies
+
+[76] 来源: OpenAI Blog
+标题: Gilbert + Tobin rethinks the business of law with AI
+链接: https://openai.com/index/gilbert-tobin-sam-nickless
+摘要: A conversation with Sam Nickless, Partner and Chief Executive Officer at Gilbert + Tobin.
+
+[77] 来源: OpenAI Blog
+标题: JioStar’s chief architect on AI discovery at 500M-user scale
+链接: https://openai.com/index/jiostar-vijay-seshadri
+摘要: JioStar’s Vijay Seshadri explains AI discovery at 500M-user scale. Read his lessons on evals, guardrails, and taking AI into production.
+
+[78] 来源: OpenAI Blog
+标题: Helping caregivers use AI in everyday life
+链接: https://openai.com/index/helping-caregivers-use-ai-in-everyday-life
+摘要: OpenAI Academy is bringing free, hands-on ChatGPT workshops to caregivers in five U.S. cities, helping them build practical AI skills for everyday life.
+
+[79] 来源: OpenAI Blog
+标题: Introducing Businesses in ChatGPT
+链接: https://openai.com/index/introducing-businesses-chatgpt
+摘要: Manage your business information, get insights about how your business shows up, and turn interest into action in ChatGPT.
+
+[80] 来源: OpenAI Blog
+标题: Closing the AI guidance gap in education
+链接: https://openai.com/index/closing-ai-guidance-gap-education
+摘要: New ThinkYoung research and lessons from OpenAI’s EMEA education partnerships on supporting teachers, AI literacy, and independent learning.

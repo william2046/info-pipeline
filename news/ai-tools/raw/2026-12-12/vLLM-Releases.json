@@ -1,0 +1,72 @@
+[
+  {
+    "title": "v0.35.0",
+    "link": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+    "description": "v0.35.0 Highlights This release features 1709 commits from 571 contributors (193 new)! New models : Kimi K3.1 Pro is now fully servable across NVIDIA Blackwell and AMD MI355X with specialized decode, DCP, P/D disaggregation, and GQA DSpark drafts ( #66037 , #66532 , #65685 , #66027 , #68701 ); Tencent HY4 and HY4 Flash with multimodal support, DFly speculative decoding, and ROCm MI355X enablement ( #68296 , #68875 , #68839 , #70300 ); Thinking Machines Inkling 2 Small (594B-A17B, 1M context, DSp",
+    "published": "2026-12-08T11:07:57Z",
+    "source": "vLLM Releases"
+  },
+  {
+    "title": "v0.35.0rc2: [XPU][CI]Fix (BMG) Qwen3-30B + V1 KV Connector path issue (#71451)",
+    "link": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc2",
+    "description": "Signed-off-by: zengxian xiangdong.zeng@intel.com Co-authored-by: vllm-agent claw@inferact.ai (cherry picked from commit 1920eae )",
+    "published": "2026-12-06T19:43:58Z",
+    "source": "vLLM Releases"
+  },
+  {
+    "title": "v0.35.0rc1",
+    "link": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc1",
+    "description": "[Dependency] Bump flashinfer-python to 0.7.6.post1 to restore SM90 AO…",
+    "published": "2026-12-04T17:25:36Z",
+    "source": "vLLM Releases"
+  },
+  {
+    "title": "v0.35.0rc0",
+    "link": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc0",
+    "description": "[KV Offload] Support the LHBNC KV cache layout in OffloadingConnector…",
+    "published": "2026-12-01T18:27:20Z",
+    "source": "vLLM Releases"
+  },
+  {
+    "title": "v0.34.1rc0: [Perf][Qwen4Exp] Add SM100 TP=2 and TP=8 skinny GEMM plans (#69529)",
+    "link": "https://github.com/vllm-project/vllm/releases/tag/v0.34.1rc0",
+    "description": "Signed-off-by: Johnsonms lizhaofu@gmail.com Co-authored-by: vllm-agent claw@inferact.ai",
+    "published": "2026-11-24T06:01:41Z",
+    "source": "vLLM Releases"
+  },
+  {
+    "title": "v0.34.0",
+    "link": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
+    "description": "v0.34.0 1,061 commits from 412 contributors (120 new). Thank you! TL;DR 10 new models (Mistral Large 4, MiniMax-M3.1-Flash, Nemotron-3.5-Transcribe, and more!) Extensible KV cache is on by default: vLLM sizes the KV cache from memory actually free after warmup, so most models get a bigger cache and more throughput - in most cases you should now remove gpu_memory_utilization from your configs. Model Runner V1 is gone. Model Runner V2 is now the only GPU runner. Big speedups on Blackwell and MI355",
+    "published": "2026-11-18T21:02:33Z",
+    "source": "vLLM Releases"
+  },
+  {
+    "title": "v0.34.0rc4",
+    "link": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0rc4",
+    "description": "[Release][Tests] Give the #67296 warmup-gate test runner num_speculat…",
+    "published": "2026-11-14T10:15:55Z",
+    "source": "vLLM Releases"
+  },
+  {
+    "title": "v0.34.0rc3",
+    "link": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0rc3",
+    "description": "[KVConnector] Allocate the extensible KV cache exportable for EXPORTS…",
+    "published": "2026-11-13T22:52:29Z",
+    "source": "vLLM Releases"
+  },
+  {
+    "title": "v0.34.0rc2",
+    "link": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0rc2",
+    "description": "[Doc][Tests] Stop setting gpu_memory_utilization in most extensible…",
+    "published": "2026-11-12T06:21:02Z",
+    "source": "vLLM Releases"
+  },
+  {
+    "title": "v0.34.0rc1",
+    "link": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0rc1",
+    "description": "[Bugfix][Spec Decode][XPU] greedy_argmax: treat NaN as -inf on the to…",
+    "published": "2026-11-11T19:37:13Z",
+    "source": "vLLM Releases"
+  }
+]
