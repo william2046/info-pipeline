@@ -1,5 +1,19 @@
 [
   {
+    "title": "Introducing GPT‑6.3 Astra",
+    "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "description": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+    "published": "Fri, 11 Dec 2026 19:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "description": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+    "published": "Fri, 11 Dec 2026 00:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
     "title": "Investing in San Francisco",
     "link": "https://openai.com/index/investing-in-san-francisco-housing",
     "description": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
@@ -280,13 +294,6 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "See PR scans in action",
-    "link": "https://openai.com/business/learn/pr-scans-demo",
-    "description": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
-    "published": "Thu, 19 Nov 2026 00:00:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
     "title": "Explore the Codex Security Plugin",
     "link": "https://openai.com/business/learn/codex-security-plugin-demo",
     "description": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
@@ -308,7 +315,14 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "The Silent Consensus",
+    "title": "See PR scans in action",
+    "link": "https://openai.com/business/learn/pr-scans-demo",
+    "description": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
+    "published": "Thu, 19 Nov 2026 00:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
+    "title": "The silent consensus",
     "link": "https://openai.com/index/the-silent-consensus",
     "description": "Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape society and how people can retain control of their institutions.",
     "published": "Wed, 18 Nov 2026 10:00:00 GMT",
@@ -343,16 +357,16 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
-    "link": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
-    "description": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.",
+    "title": "Advancing chip design with OpenAI models",
+    "link": "https://openai.com/index/advancing-chip-design-with-our-models",
+    "description": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.",
     "published": "Wed, 18 Nov 2026 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
-    "title": "Advancing chip design with OpenAI models",
-    "link": "https://openai.com/index/advancing-chip-design-with-our-models",
-    "description": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.",
+    "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
+    "link": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
+    "description": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.",
     "published": "Wed, 18 Nov 2026 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -378,16 +392,16 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Introducing OpenAI for Chile",
-    "link": "https://openai.com/index/introducing-openai-for-chile",
-    "description": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
+    "title": "Astra for Law leads in legal intelligence",
+    "link": "https://openai.com/index/astra-law-6-2",
+    "description": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
     "published": "Tue, 17 Nov 2026 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
-    "title": "Astra for Law leads in legal intelligence",
-    "link": "https://openai.com/index/astra-law-6-2",
-    "description": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
+    "title": "Introducing OpenAI for Chile",
+    "link": "https://openai.com/index/introducing-openai-for-chile",
+    "description": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
     "published": "Tue, 17 Nov 2026 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -434,16 +448,16 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Advancing computer-use agents for healthcare teams",
-    "link": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
-    "description": "",
+    "title": "More ways to move care forward with ChatGPT for Healthcare",
+    "link": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
+    "description": "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done.",
     "published": "Mon, 16 Nov 2026 06:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
-    "title": "More ways to move care forward with ChatGPT for Healthcare",
-    "link": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
-    "description": "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done.",
+    "title": "Advancing computer-use agents for healthcare teams",
+    "link": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
+    "description": "",
     "published": "Mon, 16 Nov 2026 06:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -763,16 +777,16 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Preparing our next security sprint to harden OpenAI",
-    "link": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai",
-    "description": "OpenAI is preparing its next internal security sprint with Cathedral Systems to test and strengthen its defenses using AI.",
+    "title": "Rewarding defenders with bigger bug bounties",
+    "link": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties",
+    "description": "OpenAI is raising Security Bug Bounty rewards and introducing report quality, loyalty, and priority campaign bonuses for independent security researchers.",
     "published": "Mon, 02 Nov 2026 18:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
-    "title": "Rewarding defenders with bigger bug bounties",
-    "link": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties",
-    "description": "OpenAI is raising Security Bug Bounty rewards and introducing report quality, loyalty, and priority campaign bonuses for independent security researchers.",
+    "title": "Preparing our next security sprint to harden OpenAI",
+    "link": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai",
+    "description": "OpenAI is preparing its next internal security sprint with Cathedral Systems to test and strengthen its defenses using AI.",
     "published": "Mon, 02 Nov 2026 18:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -784,16 +798,16 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Qodo builds context into AI code review with Codex",
-    "link": "https://openai.com/index/qodo-codex-plugin",
-    "description": "Qodo brings company knowledge and coding standards into Codex, helping developers catch P0 issues across repositories before opening a pull request.",
+    "title": "OpenAI appoints Dan Driscoll as Senior Counselor for National Security Modernization",
+    "link": "https://openai.com/index/dan-driscoll-joins-openai",
+    "description": "OpenAI appoints Dan Driscoll to advise on responsible AI for national security modernization, cyber resilience, and collaboration with U.S. allies.",
     "published": "Mon, 02 Nov 2026 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
-    "title": "OpenAI appoints Dan Driscoll as Senior Counselor for National Security Modernization",
-    "link": "https://openai.com/index/dan-driscoll-joins-openai",
-    "description": "OpenAI appoints Dan Driscoll to advise on responsible AI for national security modernization, cyber resilience, and collaboration with U.S. allies.",
+    "title": "Qodo builds context into AI code review with Codex",
+    "link": "https://openai.com/index/qodo-codex-plugin",
+    "description": "Qodo brings company knowledge and coding standards into Codex, helping developers catch P0 issues across repositories before opening a pull request.",
     "published": "Mon, 02 Nov 2026 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -1092,16 +1106,16 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "How Localiza reorganized work around generative AI",
-    "link": "https://openai.com/index/localiza-generative-ai",
-    "description": "See how Localiza uses ChatGPT Enterprise, the OpenAI API, Codex, and 60+ specialized agents to reorganize work and build AI-native mobility experiences.",
+    "title": "How Grupo Boticário uses AI to strengthen human connections",
+    "link": "https://openai.com/index/grupo-boticario",
+    "description": "Almost 50 years after starting in a compounding pharmacy in Paraná, the group operates a proprietary agent platform that autonomously resolves up to 80% of resellers’ operational requests—enabling the sales force to take on an advisory role.",
     "published": "Fri, 16 Oct 2026 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
-    "title": "How Grupo Boticário uses AI to strengthen human connections",
-    "link": "https://openai.com/index/grupo-boticario",
-    "description": "Almost 50 years after starting in a compounding pharmacy in Paraná, the group operates a proprietary agent platform that autonomously resolves up to 80% of resellers’ operational requests—enabling the sales force to take on an advisory role.",
+    "title": "How Localiza reorganized work around generative AI",
+    "link": "https://openai.com/index/localiza-generative-ai",
+    "description": "See how Localiza uses ChatGPT Enterprise, the OpenAI API, Codex, and 60+ specialized agents to reorganize work and build AI-native mobility experiences.",
     "published": "Fri, 16 Oct 2026 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -1183,16 +1197,16 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Sophos cuts threat investigation time by 96% with OpenAI Daybreak",
-    "link": "https://openai.com/index/sophos",
-    "description": "Discover how Sophos uses OpenAI’s Daybreak to cut cyber-threat investigation time by 96% and automate 52% of MDR cases while preserving human oversight.",
+    "title": "Asana cuts model costs 76x in browser tests with GPT-6.1 Sol",
+    "link": "https://openai.com/index/asana-browser-agent",
+    "description": "Using GPT-6 Astra in Codex, Asana made its browser agent 76x cheaper and 5x faster in tests to offer customers more capable models.",
     "published": "Fri, 09 Oct 2026 07:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
-    "title": "Asana cuts model costs 76x in browser tests with GPT-6.1 Sol",
-    "link": "https://openai.com/index/asana-browser-agent",
-    "description": "Using GPT-6 Astra in Codex, Asana made its browser agent 76x cheaper and 5x faster in tests to offer customers more capable models.",
+    "title": "Sophos cuts threat investigation time by 96% with OpenAI Daybreak",
+    "link": "https://openai.com/index/sophos",
+    "description": "Discover how Sophos uses OpenAI’s Daybreak to cut cyber-threat investigation time by 96% and automate 52% of MDR cases while preserving human oversight.",
     "published": "Fri, 09 Oct 2026 07:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -1428,13 +1442,6 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Sam Altman’s remarks at the United Nations Security Council",
-    "link": "https://openai.com/index/sam-altman-un-security-council-remarks",
-    "description": "OpenAI CEO Sam Altman discusses AI safety, human control, and international cooperation in remarks to the United Nations Security Council.",
-    "published": "Wed, 23 Sep 2026 12:00:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
     "title": "Harvey turns legal context into stronger drafts with GPT-6 Astra",
     "link": "https://openai.com/index/harvey-from-context-to-confidence-with-astra",
     "description": "GPT-6 Astra produces more structured, context-aware legal documents, freeing lawyers to focus on strategy.",
@@ -1452,6 +1459,13 @@
     "title": "How invideo improves color grading 3x with GPT‑6 Astra",
     "link": "https://openai.com/index/invideo-builds-with-gpt-6-astra",
     "description": "With GPT‑6 Astra, invideo plans edits with greater precision, improves color correction and grading threefold, and produces 50 custom effects in one day.",
+    "published": "Wed, 23 Sep 2026 12:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
+    "title": "Sam Altman’s remarks at the United Nations Security Council",
+    "link": "https://openai.com/index/sam-altman-un-security-council-remarks",
+    "description": "OpenAI CEO Sam Altman discusses AI safety, human control, and international cooperation in remarks to the United Nations Security Council.",
     "published": "Wed, 23 Sep 2026 12:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -2086,16 +2100,16 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Testing ads in ChatGPT",
-    "link": "https://openai.com/index/testing-ads-in-chatgpt",
-    "description": "OpenAI begins testing ads in ChatGPT to support free access, with clear labeling, answer independence, strong privacy protections, and user control.",
+    "title": "Daybreak models are now available on AWS",
+    "link": "https://openai.com/index/daybreak-models-are-now-available-on-aws",
+    "description": "OpenAI and AWS are making Daybreak cybersecurity capabilities available through Amazon Bedrock to support enterprise security workflows.",
     "published": "Tue, 11 Aug 2026 10:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
-    "title": "Daybreak models are now available on AWS",
-    "link": "https://openai.com/index/daybreak-models-are-now-available-on-aws",
-    "description": "OpenAI and AWS are making Daybreak cybersecurity capabilities available through Amazon Bedrock to support enterprise security workflows.",
+    "title": "Testing ads in ChatGPT",
+    "link": "https://openai.com/index/testing-ads-in-chatgpt",
+    "description": "OpenAI begins testing ads in ChatGPT to support free access, with clear labeling, answer independence, strong privacy protections, and user control.",
     "published": "Tue, 11 Aug 2026 10:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -2135,13 +2149,6 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Virgin Atlantic sharpens customer journeys with ChatGPT Work",
-    "link": "https://openai.com/index/virgin-atlantic/chatgpt-work",
-    "description": "Virgin Atlantic is accelerating research, product planning, and decision-making with ChatGPT Work, helping teams connect signals across the customer journey.",
-    "published": "Mon, 10 Aug 2026 00:00:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
     "title": "Premium seats are coming to ChatGPT Business",
     "link": "https://openai.com/index/premium-seats-chatgpt-business",
     "description": "Premium seats are now available on ChatGPT Business, with 5x more usage, no five-hour usage limit, and flexible seat options for every teammate.",
@@ -2152,6 +2159,13 @@
     "title": "How Zapier transformed core marketing processes with ChatGPT Work",
     "link": "https://openai.com/index/zapier",
     "description": "The enterprise marketing team at Zapier uses ChatGPT Work to reduce the number of drop-offs in its lead funnel, build campaign assets, and automate reporting.",
+    "published": "Mon, 10 Aug 2026 00:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
+    "title": "Virgin Atlantic sharpens customer journeys with ChatGPT Work",
+    "link": "https://openai.com/index/virgin-atlantic/chatgpt-work",
+    "description": "Virgin Atlantic is accelerating research, product planning, and decision-making with ChatGPT Work, helping teams connect signals across the customer journey.",
     "published": "Mon, 10 Aug 2026 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -2464,9 +2478,9 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "GPT-5.5 Bio Bug Bounty",
-    "link": "https://openai.com/index/bio-bug-bounty",
-    "description": "Details about the OpenAI Bio Bounty program",
+    "title": "ChatGPT is now a partner for your most ambitious work",
+    "link": "https://openai.com/index/chatgpt-for-your-most-ambitious-work",
+    "description": "ChatGPT Work is an agent that can take action across your apps and files, stay with a project for hours if needed, and turn a goal into finished work.",
     "published": "Thu, 09 Jul 2026 10:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -2478,9 +2492,9 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "ChatGPT is now a partner for your most ambitious work",
-    "link": "https://openai.com/index/chatgpt-for-your-most-ambitious-work",
-    "description": "ChatGPT Work is an agent that can take action across your apps and files, stay with a project for hours if needed, and turn a goal into finished work.",
+    "title": "GPT-5.5 Bio Bug Bounty",
+    "link": "https://openai.com/index/bio-bug-bounty",
+    "description": "Details about the OpenAI Bio Bounty program",
     "published": "Thu, 09 Jul 2026 10:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -2513,16 +2527,16 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Australian Payments Plus moves faster with ChatGPT and Codex",
-    "link": "https://openai.com/index/australian-payments-plus",
-    "description": "See how Australian Payments Plus uses ChatGPT Enterprise and Codex to move faster through payments complexity. AP+ saves time, improves quality, and keeps human judgment central.",
+    "title": "MUFG aims to become AI-native with OpenAI",
+    "link": "https://openai.com/index/mufg",
+    "description": "MUFG uses ChatGPT Enterprise to build an AI-native organization, improve workflows, and deliver new AI-powered financial services at scale.",
     "published": "Tue, 07 Jul 2026 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
-    "title": "MUFG aims to become AI-native with OpenAI",
-    "link": "https://openai.com/index/mufg",
-    "description": "MUFG uses ChatGPT Enterprise to build an AI-native organization, improve workflows, and deliver new AI-powered financial services at scale.",
+    "title": "Australian Payments Plus moves faster with ChatGPT and Codex",
+    "link": "https://openai.com/index/australian-payments-plus",
+    "description": "See how Australian Payments Plus uses ChatGPT Enterprise and Codex to move faster through payments complexity. AP+ saves time, improves quality, and keeps human judgment central.",
     "published": "Tue, 07 Jul 2026 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -2531,6 +2545,13 @@
     "link": "https://openai.com/index/how-chatgpt-adoption-has-expanded",
     "description": "New OpenAI Signals data shows how ChatGPT adoption is growing globally, with users increasing usage, exploring more capabilities, and driving growth across regions and languages.",
     "published": "Tue, 30 Jun 2026 09:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
+    "title": "Introducing GeneBench-Pro",
+    "link": "https://openai.com/index/introducing-genebench-pro",
+    "description": "Introducing GeneBench-Pro, a new benchmark testing AI performance in genomics, biology, and scientific research using complex, real-world datasets.",
+    "published": "Tue, 30 Jun 2026 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
@@ -2544,13 +2565,6 @@
     "title": "Inside Genebench-Pro",
     "link": "https://openai.com/index/genebench-pro/case-studies",
     "description": "",
-    "published": "Tue, 30 Jun 2026 00:00:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
-    "title": "Introducing GeneBench-Pro",
-    "link": "https://openai.com/index/introducing-genebench-pro",
-    "description": "Introducing GeneBench-Pro, a new benchmark testing AI performance in genomics, biology, and scientific research using complex, real-world datasets.",
     "published": "Tue, 30 Jun 2026 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -2702,6 +2716,13 @@
     "source": "OpenAI Blog"
   },
   {
+    "title": "How an astrophysicist uses Codex to help simulate black holes",
+    "link": "https://openai.com/index/using-codex-to-simulate-black-holes",
+    "description": "Discover how astrophysicist Chi-kwan Chan uses Codex to build black hole simulations, helping scientists study extreme physics and test Einstein’s theory of general relativity.",
+    "published": "Thu, 11 Jun 2026 00:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
     "title": "Supporting Europe’s work in ensuring a trustworthy AI ecosystem",
     "link": "https://openai.com/index/supporting-eu-trustworthy-ai-ecosystem",
     "description": "OpenAI supports the EU Code of Practice on AI content transparency, advancing provenance standards and tools to help people understand AI-generated content.",
@@ -2719,13 +2740,6 @@
     "title": "BBVA puts AI at the core of banking with OpenAI",
     "link": "https://openai.com/index/bbva",
     "description": "Learn how BBVA scaled ChatGPT Enterprise to 100,000 employees and partnered with OpenAI to accelerate AI-powered banking transformation worldwide.",
-    "published": "Thu, 11 Jun 2026 00:00:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
-    "title": "How an astrophysicist uses Codex to help simulate black holes",
-    "link": "https://openai.com/index/using-codex-to-simulate-black-holes",
-    "description": "Discover how astrophysicist Chi-kwan Chan uses Codex to build black hole simulations, helping scientists study extreme physics and test Einstein’s theory of general relativity.",
     "published": "Thu, 11 Jun 2026 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -2828,16 +2842,16 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "A blueprint for democratic governance of frontier AI",
-    "link": "https://openai.com/index/frontier-safety-blueprint",
-    "description": "OpenAI outlines a blueprint for U.S. governance of frontier AI, proposing a federal framework for safety, resilience, and national security.",
+    "title": "OpenAI public policy agenda",
+    "link": "https://openai.com/index/public-policy-agenda",
+    "description": "OpenAI outlines its public policy agenda for AI, including safety, youth protection, workforce transition, and global standards to ensure AI benefits society.",
     "published": "Wed, 03 Jun 2026 10:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
-    "title": "OpenAI public policy agenda",
-    "link": "https://openai.com/index/public-policy-agenda",
-    "description": "OpenAI outlines its public policy agenda for AI, including safety, youth protection, workforce transition, and global standards to ensure AI benefits society.",
+    "title": "A blueprint for democratic governance of frontier AI",
+    "link": "https://openai.com/index/frontier-safety-blueprint",
+    "description": "OpenAI outlines a blueprint for U.S. governance of frontier AI, proposing a federal framework for safety, resilience, and national security.",
     "published": "Wed, 03 Jun 2026 10:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -2898,16 +2912,16 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "“Data Center Bandwagon” Campaign: US-targeted influence activity",
-    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-data-center-bandwagon",
-    "description": "OpenAI banned a likely PRC-origin cluster using AI to generate social media content criticizing US data centers and AI infrastructure.",
+    "title": "“Tech and Tariffs” Campaign: Influence activity targeting US tech policy",
+    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-tech-and-tariffs",
+    "description": "OpenAI banned likely PRC-origin accounts using AI to create comments and cartoons about US tech policy, tariffs, and trade restrictions.",
     "published": "Mon, 01 Jun 2026 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
-    "title": "“Tech and Tariffs” Campaign: Influence activity targeting US tech policy",
-    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-tech-and-tariffs",
-    "description": "OpenAI banned likely PRC-origin accounts using AI to create comments and cartoons about US tech policy, tariffs, and trade restrictions.",
+    "title": "“Data Center Bandwagon” Campaign: US-targeted influence activity",
+    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-data-center-bandwagon",
+    "description": "OpenAI banned a likely PRC-origin cluster using AI to generate social media content criticizing US data centers and AI infrastructure.",
     "published": "Mon, 01 Jun 2026 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -2996,16 +3010,16 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "How Virgin Atlantic ships faster with Codex",
-    "link": "https://openai.com/index/virgin-atlantic",
-    "description": "How Virgin Atlantic used Codex to ship its revamped mobile app on a fixed holiday travel deadline, reaching near-total unit test coverage and zero P1 defects.",
+    "title": "OpenAI named a Leader in enterprise coding agents by Gartner",
+    "link": "https://openai.com/index/gartner-2026-agentic-coding-leader",
+    "description": "OpenAI is named a leader in the 2026 Gartner Magic Quadrant for Enterprise AI Coding Agents, with Codex recognized for innovation and enterprise-scale deployment.",
     "published": "Fri, 22 May 2026 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
-    "title": "OpenAI named a Leader in enterprise coding agents by Gartner",
-    "link": "https://openai.com/index/gartner-2026-agentic-coding-leader",
-    "description": "OpenAI is named a leader in the 2026 Gartner Magic Quadrant for Enterprise AI Coding Agents, with Codex recognized for innovation and enterprise-scale deployment.",
+    "title": "How Virgin Atlantic ships faster with Codex",
+    "link": "https://openai.com/index/virgin-atlantic",
+    "description": "How Virgin Atlantic used Codex to ship its revamped mobile app on a fixed holiday travel deadline, reaching near-total unit test coverage and zero P1 defects.",
     "published": "Fri, 22 May 2026 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -3066,6 +3080,13 @@
     "source": "OpenAI Blog"
   },
   {
+    "title": "Databricks brings GPT-5.5 to enterprise agent workflows",
+    "link": "https://openai.com/index/databricks",
+    "description": "Databricks uses GPT-5.5 for enterprise agent workflows after the model set a new state of the art on the OfficeQA Pro benchmark.",
+    "published": "Fri, 15 May 2026 00:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
     "title": "A new personal finance experience in ChatGPT",
     "link": "https://openai.com/index/personal-finance-chatgpt",
     "description": "Use ChatGPT for personal finance to connect your accounts, track spending and investments, manage subscriptions, create budgets, and plan financial goals.",
@@ -3076,13 +3097,6 @@
     "title": "Operations workflows with ChatGPT Work",
     "link": "https://openai.com/academy/chatgpt-work/how-business-operations-teams-use-codex",
     "description": "Learn practical ChatGPT Work workflows for initiative briefs, strategy updates, decision packets, and progress reporting.",
-    "published": "Fri, 15 May 2026 00:00:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
-    "title": "Databricks brings GPT-5.5 to enterprise agent workflows",
-    "link": "https://openai.com/index/databricks",
-    "description": "Databricks uses GPT-5.5 for enterprise agent workflows after the model set a new state of the art on the OfficeQA Pro benchmark.",
     "published": "Fri, 15 May 2026 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -3129,9 +3143,9 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "AutoScout24 scales engineering with AI-powered workflows",
-    "link": "https://openai.com/index/autoscout24",
-    "description": "Learn how AutoScout24 Group uses Codex and ChatGPT to speed development cycles, improve code quality, and expand AI adoption.",
+    "title": "What Parameter Golf taught us about AI-assisted research",
+    "link": "https://openai.com/index/what-parameter-golf-taught-us",
+    "description": "Parameter Golf brought together 1,000+ participants and 2,000+ submissions to explore AI-assisted machine learning research, coding agents, quantization, and novel model design under strict constraints.",
     "published": "Tue, 12 May 2026 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -3143,9 +3157,9 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "What Parameter Golf taught us about AI-assisted research",
-    "link": "https://openai.com/index/what-parameter-golf-taught-us",
-    "description": "Parameter Golf brought together 1,000+ participants and 2,000+ submissions to explore AI-assisted machine learning research, coding agents, quantization, and novel model design under strict constraints.",
+    "title": "AutoScout24 scales engineering with AI-powered workflows",
+    "link": "https://openai.com/index/autoscout24",
+    "description": "Learn how AutoScout24 Group uses Codex and ChatGPT to speed development cycles, improve code quality, and expand AI adoption.",
     "published": "Tue, 12 May 2026 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -3157,16 +3171,16 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "How enterprises are scaling AI",
-    "link": "https://openai.com/business/guides-and-resources/how-enterprises-are-scaling-ai",
-    "description": "How enterprises scale AI: from early experiments to compounding impact through trust, governance, workflow design, and quality at scale.",
+    "title": "OpenAI Campus Network: Student club interest form",
+    "link": "https://openai.com/index/openai-campus-network-student-club-interest-form",
+    "description": "Join the OpenAI Campus Network—connect student clubs worldwide, access AI tools, host events, and build an AI-powered campus community.",
     "published": "Mon, 11 May 2026 10:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
-    "title": "OpenAI Campus Network: Student club interest form",
-    "link": "https://openai.com/index/openai-campus-network-student-club-interest-form",
-    "description": "Join the OpenAI Campus Network—connect student clubs worldwide, access AI tools, host events, and build an AI-powered campus community.",
+    "title": "How enterprises are scaling AI",
+    "link": "https://openai.com/business/guides-and-resources/how-enterprises-are-scaling-ai",
+    "description": "How enterprises scale AI: from early experiments to compounding impact through trust, governance, workflow design, and quality at scale.",
     "published": "Mon, 11 May 2026 10:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -3234,13 +3248,6 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Introducing ChatGPT Futures: Class of 2026",
-    "link": "https://openai.com/index/introducing-chatgpt-futures-class-of-2026",
-    "description": "Meet the ChatGPT Futures Class of 2026—26 student innovators using AI to build, research, and drive real-world impact. Discover how this generation is redefining learning, creativity, and opportunity with ChatGPT.",
-    "published": "Wed, 06 May 2026 00:00:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
     "title": "How frontier firms are pulling ahead",
     "link": "https://openai.com/index/introducing-b2b-signals",
     "description": "OpenAI’s B2B Signals research shows how frontier enterprises deepen AI adoption, scale Codex-powered agentic workflows, and build durable competitive advantage.",
@@ -3251,6 +3258,13 @@
     "title": "Singular Bank helps bankers move fast with ChatGPT and Codex",
     "link": "https://openai.com/index/singular-bank",
     "description": "Singular Bank built Singularity, an internal assistant using ChatGPT and Codex to help bankers save 60–90 minutes daily on meeting prep, portfolio analysis, and follow-up.",
+    "published": "Wed, 06 May 2026 00:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
+    "title": "Introducing ChatGPT Futures: Class of 2026",
+    "link": "https://openai.com/index/introducing-chatgpt-futures-class-of-2026",
+    "description": "Meet the ChatGPT Futures Class of 2026—26 student innovators using AI to build, research, and drive real-world impact. Discover how this generation is redefining learning, creativity, and opportunity with ChatGPT.",
     "published": "Wed, 06 May 2026 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -3276,16 +3290,16 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Advancing youth safety and wellbeing in EMEA",
-    "link": "https://openai.com/index/advancing-youth-safety-in-emea",
-    "description": "Explore OpenAI’s European Youth Safety Blueprint and EMEA Youth & Wellbeing Grants, advancing safe, responsible AI for teens, families, and educators.",
+    "title": "New ways to buy ChatGPT ads",
+    "link": "https://openai.com/index/new-ways-to-buy-chatgpt-ads",
+    "description": "OpenAI expands ChatGPT ads with a beta self-serve Ads Manager, CPC bidding, and enhanced measurement tools—built to protect privacy and keep conversations separate from ads.",
     "published": "Tue, 05 May 2026 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
-    "title": "New ways to buy ChatGPT ads",
-    "link": "https://openai.com/index/new-ways-to-buy-chatgpt-ads",
-    "description": "OpenAI expands ChatGPT ads with a beta self-serve Ads Manager, CPC bidding, and enhanced measurement tools—built to protect privacy and keep conversations separate from ads.",
+    "title": "Advancing youth safety and wellbeing in EMEA",
+    "link": "https://openai.com/index/advancing-youth-safety-in-emea",
+    "description": "Explore OpenAI’s European Youth Safety Blueprint and EMEA Youth & Wellbeing Grants, advancing safe, responsible AI for teens, families, and educators.",
     "published": "Tue, 05 May 2026 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -3332,16 +3346,16 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Our commitment to community safety",
-    "link": "https://openai.com/index/our-commitment-to-community-safety",
-    "description": "Learn how OpenAI protects community safety in ChatGPT through model safeguards, misuse detection, policy enforcement, and collaboration with safety experts.",
+    "title": "OpenAI models, Codex, and Managed Agents come to AWS",
+    "link": "https://openai.com/index/openai-on-aws",
+    "description": "OpenAI GPT models, Codex, and Managed Agents are now available on AWS, enabling enterprises to build secure AI in their AWS environments.",
     "published": "Tue, 28 Apr 2026 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
-    "title": "OpenAI models, Codex, and Managed Agents come to AWS",
-    "link": "https://openai.com/index/openai-on-aws",
-    "description": "OpenAI GPT models, Codex, and Managed Agents are now available on AWS, enabling enterprises to build secure AI in their AWS environments.",
+    "title": "Our commitment to community safety",
+    "link": "https://openai.com/index/our-commitment-to-community-safety",
+    "description": "Learn how OpenAI protects community safety in ChatGPT through model safeguards, misuse detection, policy enforcement, and collaboration with safety experts.",
     "published": "Tue, 28 Apr 2026 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -3388,16 +3402,16 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "GPT-5.5 System Card",
-    "link": "https://openai.com/index/gpt-5-5-system-card",
-    "description": "",
+    "title": "Introducing GPT-5.5",
+    "link": "https://openai.com/index/introducing-gpt-5-5",
+    "description": "This post introduced GPT-5.5, a model built for complex tasks like coding, research, and data analysis across tools.",
     "published": "Thu, 23 Apr 2026 11:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
-    "title": "Introducing GPT-5.5",
-    "link": "https://openai.com/index/introducing-gpt-5-5",
-    "description": "This post introduced GPT-5.5, a model built for complex tasks like coding, research, and data analysis across tools.",
+    "title": "GPT-5.5 System Card",
+    "link": "https://openai.com/index/gpt-5-5-system-card",
+    "description": "",
     "published": "Thu, 23 Apr 2026 11:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -3416,13 +3430,6 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Introducing workspace agents in ChatGPT",
-    "link": "https://openai.com/index/introducing-workspace-agents-in-chatgpt",
-    "description": "Workspace agents in ChatGPT are Codex-powered agents that automate complex workflows, run in the cloud, and help teams scale work across tools securely.",
-    "published": "Wed, 22 Apr 2026 10:00:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
     "title": "Workspace agents",
     "link": "https://openai.com/academy/workspace-agents",
     "description": "Learn how to build and use workspace agents in ChatGPT to automate repeatable workflows, connect tools, and streamline team operations.",
@@ -3433,6 +3440,13 @@
     "title": "Speeding up agentic workflows with WebSockets in the Responses API",
     "link": "https://openai.com/index/speeding-up-agentic-workflows-with-websockets",
     "description": "A deep dive into the Codex agent loop, showing how WebSockets and connection-scoped caching reduced API overhead and improved model latency.",
+    "published": "Wed, 22 Apr 2026 10:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
+    "title": "Introducing workspace agents in ChatGPT",
+    "link": "https://openai.com/index/introducing-workspace-agents-in-chatgpt",
+    "description": "Workspace agents in ChatGPT are Codex-powered agents that automate complex workflows, run in the cloud, and help teams scale work across tools securely.",
     "published": "Wed, 22 Apr 2026 10:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -3507,23 +3521,16 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Applications of AI at OpenAI",
-    "link": "https://openai.com/academy/applications-of-ai",
-    "description": "Explore how OpenAI products like ChatGPT, Codex, and APIs bring AI into real-world use for work, development, and everyday tasks.",
+    "title": "ChatGPT for marketing teams",
+    "link": "https://openai.com/academy/marketing",
+    "description": "Learn how marketing teams use ChatGPT to plan campaigns, create content, analyze performance, and turn insights into action with practical AI workflows.",
     "published": "Fri, 10 Apr 2026 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
-    "title": "Our response to the Axios developer tool compromise",
-    "link": "https://openai.com/index/axios-developer-tool-compromise",
-    "description": "OpenAI responds to the Axios supply chain attack by rotating macOS code signing certificates, updating apps, and confirming no user data was compromised.",
-    "published": "Fri, 10 Apr 2026 00:00:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
-    "title": "Research with ChatGPT",
-    "link": "https://openai.com/academy/search-and-deep-research",
-    "description": "Learn how to research with ChatGPT using search and deep research to find up-to-date information, analyze sources, and generate structured insights.",
+    "title": "ChatGPT for customer success teams",
+    "link": "https://openai.com/academy/customer-success",
+    "description": "Learn how customer success teams use ChatGPT to manage accounts, improve communication, reduce churn, and drive adoption and renewals.",
     "published": "Fri, 10 Apr 2026 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -3535,9 +3542,51 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "ChatGPT for research",
-    "link": "https://openai.com/academy/research",
-    "description": "Learn how to use ChatGPT for research to gather sources, analyze information, and create structured, citation-backed insights.",
+    "title": "Research with ChatGPT",
+    "link": "https://openai.com/academy/search-and-deep-research",
+    "description": "Learn how to research with ChatGPT using search and deep research to find up-to-date information, analyze sources, and generate structured insights.",
+    "published": "Fri, 10 Apr 2026 00:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
+    "title": "Learn ChatGPT workflows for sales teams",
+    "link": "https://openai.com/academy/sales",
+    "description": "Learn practical ChatGPT workflows for account research, meeting prep, outreach, pipeline reviews, and sales execution.",
+    "published": "Fri, 10 Apr 2026 00:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
+    "title": "Our response to the Axios developer tool compromise",
+    "link": "https://openai.com/index/axios-developer-tool-compromise",
+    "description": "OpenAI responds to the Axios supply chain attack by rotating macOS code signing certificates, updating apps, and confirming no user data was compromised.",
+    "published": "Fri, 10 Apr 2026 00:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
+    "title": "Healthcare",
+    "link": "https://openai.com/academy/healthcare",
+    "description": "Explore how clinicians use ChatGPT to support diagnosis, documentation, and patient care with secure, HIPAA-compliant AI tools.",
+    "published": "Fri, 10 Apr 2026 00:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
+    "title": "Personalizing ChatGPT",
+    "link": "https://openai.com/academy/personalization",
+    "description": "Learn how to personalize ChatGPT using custom instructions and memory to get more relevant, consistent, and tailored responses.",
+    "published": "Fri, 10 Apr 2026 00:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
+    "title": "Prompting fundamentals",
+    "link": "https://openai.com/academy/prompting",
+    "description": "Learn prompting fundamentals and how to write clear, effective prompts to get better, more useful responses from ChatGPT.",
+    "published": "Fri, 10 Apr 2026 00:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
+    "title": "ChatGPT for managers",
+    "link": "https://openai.com/academy/managers",
+    "description": "Learn how managers use ChatGPT to prepare for conversations, write clear feedback, stay organized, and improve team effectiveness.",
     "published": "Fri, 10 Apr 2026 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -3549,9 +3598,65 @@
     "source": "OpenAI Blog"
   },
   {
+    "title": "Analyzing data with ChatGPT",
+    "link": "https://openai.com/academy/data-analysis",
+    "description": "Learn how to explore datasets, generate insights, create visualizations, and turn findings into actionable decisions with ChatGPT.",
+    "published": "Fri, 10 Apr 2026 00:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
+    "title": "ChatGPT for operations teams",
+    "link": "https://openai.com/academy/operations",
+    "description": "Learn how operations teams use ChatGPT to streamline workflows, improve coordination, standardize processes, and drive faster execution.",
+    "published": "Fri, 10 Apr 2026 00:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
+    "title": "Applications of AI at OpenAI",
+    "link": "https://openai.com/academy/applications-of-ai",
+    "description": "Explore how OpenAI products like ChatGPT, Codex, and APIs bring AI into real-world use for work, development, and everyday tasks.",
+    "published": "Fri, 10 Apr 2026 00:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
+    "title": "Using projects in ChatGPT",
+    "link": "https://openai.com/academy/projects",
+    "description": "Learn how to use projects in ChatGPT to organize chats, files, and instructions, manage ongoing work, and collaborate more effectively.",
+    "published": "Fri, 10 Apr 2026 00:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
+    "title": "AI fundamentals",
+    "link": "https://openai.com/academy/what-is-ai",
+    "description": "Learn what AI is, how it works, and how tools like ChatGPT use large language models. A clear, beginner-friendly guide to understanding artificial intelligence.",
+    "published": "Fri, 10 Apr 2026 00:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
+    "title": "Using skills",
+    "link": "https://openai.com/academy/skills",
+    "description": "Learn how to create and use ChatGPT skills to build reusable workflows, automate recurring tasks, and ensure consistent, high-quality outputs.",
+    "published": "Fri, 10 Apr 2026 00:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
+    "title": "ChatGPT for research",
+    "link": "https://openai.com/academy/research",
+    "description": "Learn how to use ChatGPT for research to gather sources, analyze information, and create structured, citation-backed insights.",
+    "published": "Fri, 10 Apr 2026 00:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
     "title": "Brainstorming with ChatGPT",
     "link": "https://openai.com/academy/brainstorming",
     "description": "Learn how to use ChatGPT to brainstorm ideas, organize thinking, and turn rough concepts into structured, actionable plans.",
+    "published": "Fri, 10 Apr 2026 00:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
+    "title": "Learn ChatGPT workflows for finance teams",
+    "link": "https://openai.com/academy/finance",
+    "description": "Learn practical ChatGPT workflows for financial analysis, reporting, planning, and decision-ready communication.",
     "published": "Fri, 10 Apr 2026 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -3573,97 +3678,6 @@
     "title": "Financial services",
     "link": "https://openai.com/academy/financial-services",
     "description": "Explore AI resources for financial services, including prompt packs, GPTs, guides, and tools to help institutions deploy and scale AI securely.",
-    "published": "Fri, 10 Apr 2026 00:00:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
-    "title": "Learn ChatGPT workflows for finance teams",
-    "link": "https://openai.com/academy/finance",
-    "description": "Learn practical ChatGPT workflows for financial analysis, reporting, planning, and decision-ready communication.",
-    "published": "Fri, 10 Apr 2026 00:00:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
-    "title": "ChatGPT for marketing teams",
-    "link": "https://openai.com/academy/marketing",
-    "description": "Learn how marketing teams use ChatGPT to plan campaigns, create content, analyze performance, and turn insights into action with practical AI workflows.",
-    "published": "Fri, 10 Apr 2026 00:00:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
-    "title": "Prompting fundamentals",
-    "link": "https://openai.com/academy/prompting",
-    "description": "Learn prompting fundamentals and how to write clear, effective prompts to get better, more useful responses from ChatGPT.",
-    "published": "Fri, 10 Apr 2026 00:00:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
-    "title": "AI fundamentals",
-    "link": "https://openai.com/academy/what-is-ai",
-    "description": "Learn what AI is, how it works, and how tools like ChatGPT use large language models. A clear, beginner-friendly guide to understanding artificial intelligence.",
-    "published": "Fri, 10 Apr 2026 00:00:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
-    "title": "ChatGPT for operations teams",
-    "link": "https://openai.com/academy/operations",
-    "description": "Learn how operations teams use ChatGPT to streamline workflows, improve coordination, standardize processes, and drive faster execution.",
-    "published": "Fri, 10 Apr 2026 00:00:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
-    "title": "Analyzing data with ChatGPT",
-    "link": "https://openai.com/academy/data-analysis",
-    "description": "Learn how to explore datasets, generate insights, create visualizations, and turn findings into actionable decisions with ChatGPT.",
-    "published": "Fri, 10 Apr 2026 00:00:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
-    "title": "Personalizing ChatGPT",
-    "link": "https://openai.com/academy/personalization",
-    "description": "Learn how to personalize ChatGPT using custom instructions and memory to get more relevant, consistent, and tailored responses.",
-    "published": "Fri, 10 Apr 2026 00:00:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
-    "title": "ChatGPT for managers",
-    "link": "https://openai.com/academy/managers",
-    "description": "Learn how managers use ChatGPT to prepare for conversations, write clear feedback, stay organized, and improve team effectiveness.",
-    "published": "Fri, 10 Apr 2026 00:00:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
-    "title": "Healthcare",
-    "link": "https://openai.com/academy/healthcare",
-    "description": "Explore how clinicians use ChatGPT to support diagnosis, documentation, and patient care with secure, HIPAA-compliant AI tools.",
-    "published": "Fri, 10 Apr 2026 00:00:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
-    "title": "Learn ChatGPT workflows for sales teams",
-    "link": "https://openai.com/academy/sales",
-    "description": "Learn practical ChatGPT workflows for account research, meeting prep, outreach, pipeline reviews, and sales execution.",
-    "published": "Fri, 10 Apr 2026 00:00:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
-    "title": "Using projects in ChatGPT",
-    "link": "https://openai.com/academy/projects",
-    "description": "Learn how to use projects in ChatGPT to organize chats, files, and instructions, manage ongoing work, and collaborate more effectively.",
-    "published": "Fri, 10 Apr 2026 00:00:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
-    "title": "ChatGPT for customer success teams",
-    "link": "https://openai.com/academy/customer-success",
-    "description": "Learn how customer success teams use ChatGPT to manage accounts, improve communication, reduce churn, and drive adoption and renewals.",
-    "published": "Fri, 10 Apr 2026 00:00:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
-    "title": "Using skills",
-    "link": "https://openai.com/academy/skills",
-    "description": "Learn how to create and use ChatGPT skills to build reusable workflows, automate recurring tasks, and ensure consistent, high-quality outputs.",
     "published": "Fri, 10 Apr 2026 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -3794,16 +3808,16 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Introducing GPT-5.4 mini and nano",
-    "link": "https://openai.com/index/introducing-gpt-5-4-mini-and-nano",
-    "description": "GPT-5.4 mini and nano are smaller, faster versions of GPT-5.4 optimized for coding, tool use, multimodal reasoning, and high-volume API and sub-agent workloads.",
+    "title": "OpenAI Japan announces Japan Teen Safety Blueprint to put teen safety first",
+    "link": "https://openai.com/index/japan-teen-safety-blueprint",
+    "description": "OpenAI Japan announces the Japan Teen Safety Blueprint, introducing stronger age protections, parental controls, and well-being safeguards for teens using generative AI.",
     "published": "Tue, 17 Mar 2026 10:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
-    "title": "OpenAI Japan announces Japan Teen Safety Blueprint to put teen safety first",
-    "link": "https://openai.com/index/japan-teen-safety-blueprint",
-    "description": "OpenAI Japan announces the Japan Teen Safety Blueprint, introducing stronger age protections, parental controls, and well-being safeguards for teens using generative AI.",
+    "title": "Introducing GPT-5.4 mini and nano",
+    "link": "https://openai.com/index/introducing-gpt-5-4-mini-and-nano",
+    "description": "GPT-5.4 mini and nano are smaller, faster versions of GPT-5.4 optimized for coding, tool use, multimodal reasoning, and high-volume API and sub-agent workloads.",
     "published": "Tue, 17 Mar 2026 10:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -3871,16 +3885,16 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "How Balyasny Asset Management built an AI research engine",
-    "link": "https://openai.com/index/balyasny-asset-management",
-    "description": "By combining rigorous model evaluation, full-platform use of OpenAI, and agent workflows, Balyasny is reinventing investment research.",
+    "title": "How Descript engineers multilingual video dubbing at scale",
+    "link": "https://openai.com/index/descript",
+    "description": "Using OpenAI reasoning models, Descript unlocked automatic localization of large content libraries without losing timing or meaning.",
     "published": "Fri, 06 Mar 2026 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
-    "title": "How Descript engineers multilingual video dubbing at scale",
-    "link": "https://openai.com/index/descript",
-    "description": "Using OpenAI reasoning models, Descript unlocked automatic localization of large content libraries without losing timing or meaning.",
+    "title": "How Balyasny Asset Management built an AI research engine",
+    "link": "https://openai.com/index/balyasny-asset-management",
+    "description": "By combining rigorous model evaluation, full-platform use of OpenAI, and agent workflows, Balyasny is reinventing investment research.",
     "published": "Fri, 06 Mar 2026 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -3920,16 +3934,16 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Introducing ChatGPT for Excel and new financial data integrations",
-    "link": "https://openai.com/index/chatgpt-for-excel",
-    "description": "OpenAI introduces ChatGPT for Excel and new financial app integrations, powered by GPT-5.4 to accelerate modeling, research, and analysis in regulated environments.",
+    "title": "Introducing the Adoption news channel",
+    "link": "https://openai.com/index/introducing-the-adoption-news-channel",
+    "description": "Practical insights and frameworks to turn AI progress into business advantage",
     "published": "Thu, 05 Mar 2026 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
-    "title": "Introducing the Adoption news channel",
-    "link": "https://openai.com/index/introducing-the-adoption-news-channel",
-    "description": "Practical insights and frameworks to turn AI progress into business advantage",
+    "title": "Introducing ChatGPT for Excel and new financial data integrations",
+    "link": "https://openai.com/index/chatgpt-for-excel",
+    "description": "OpenAI introduces ChatGPT for Excel and new financial app integrations, powered by GPT-5.4 to accelerate modeling, research, and analysis in regulated environments.",
     "published": "Thu, 05 Mar 2026 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -3983,13 +3997,6 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Joint Statement from OpenAI and Microsoft",
-    "link": "https://openai.com/index/continuing-microsoft-partnership",
-    "description": "Microsoft and OpenAI continue to work closely across research, engineering, and product development, building on years of deep collaboration and shared success.",
-    "published": "Fri, 27 Feb 2026 05:30:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
     "title": "Scaling AI for everyone",
     "link": "https://openai.com/index/scaling-ai-for-everyone",
     "description": "Today we’re announcing $110B in new investment at a $730B pre money valuation. This includes $30B from SoftBank, $30B from NVIDIA, and $50B from Amazon.",
@@ -4000,6 +4007,13 @@
     "title": "Introducing the Stateful Runtime Environment for Agents in Amazon Bedrock",
     "link": "https://openai.com/index/introducing-the-stateful-runtime-environment-for-agents-in-amazon-bedrock",
     "description": "Stateful Runtime for Agents in Amazon Bedrock brings persistent orchestration, memory, and secure execution to multi-step AI workflows powered by OpenAI.",
+    "published": "Fri, 27 Feb 2026 05:30:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
+    "title": "Joint Statement from OpenAI and Microsoft",
+    "link": "https://openai.com/index/continuing-microsoft-partnership",
+    "description": "Microsoft and OpenAI continue to work closely across research, engineering, and product development, building on years of deep collaboration and shared success.",
     "published": "Fri, 27 Feb 2026 05:30:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -4172,16 +4186,16 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Introducing GPT-5.3-Codex",
-    "link": "https://openai.com/index/introducing-gpt-5-3-codex",
-    "description": "GPT-5.3-Codex is a Codex-native agent that pairs frontier coding performance with general reasoning to support long-horizon, real-world technical work.",
+    "title": "GPT-5.3-Codex System Card",
+    "link": "https://openai.com/index/gpt-5-3-codex-system-card",
+    "description": "GPT‑5.3-Codex is the most capable agentic coding model to date, combining the frontier coding performance of GPT‑5.2-Codex with the reasoning and professional knowledge capabilities of GPT‑5.2.",
     "published": "Thu, 05 Feb 2026 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
-    "title": "GPT-5.3-Codex System Card",
-    "link": "https://openai.com/index/gpt-5-3-codex-system-card",
-    "description": "GPT‑5.3-Codex is the most capable agentic coding model to date, combining the frontier coding performance of GPT‑5.2-Codex with the reasoning and professional knowledge capabilities of GPT‑5.2.",
+    "title": "Introducing GPT-5.3-Codex",
+    "link": "https://openai.com/index/introducing-gpt-5-3-codex",
+    "description": "GPT-5.3-Codex is a Codex-native agent that pairs frontier coding performance with general reasoning to support long-horizon, real-world technical work.",
     "published": "Thu, 05 Feb 2026 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -4214,37 +4228,9 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Operation “False Witness”: Fake recovery service impersonating authorities",
-    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-false-witness",
-    "description": "OpenAI banned accounts that very likely originated in Cambodia and used AI to pose as recovery services, law firms, and authorities targeting people affected by fraud.",
-    "published": "Sun, 01 Feb 2026 00:00:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
-    "title": "Silver lining playbook: Likely China-origin activity targeting US persons",
-    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-silver-lining-playbook",
-    "description": "OpenAI banned likely China-origin accounts using AI to research US persons, locations, and social-engineering tactics.",
-    "published": "Sun, 01 Feb 2026 00:00:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
-    "title": "Romance scams: AI-enabled romance scam workflows",
-    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-romance-scam",
-    "description": "OpenAI banned accounts using AI to support romance scam workflows, including outreach, translation, victim engagement, and investment-fraud lures.",
-    "published": "Sun, 01 Feb 2026 00:00:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
-    "title": "Operation “No Bell”: Coordinated criticism of the US and allies",
-    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-no-bell",
-    "description": "OpenAI banned accounts linked to a previously unreported, likely Russia-origin operation we dubbed \"No Bell\", using AI to produce criticism of the US and its allies for audiences across Africa.",
-    "published": "Sun, 01 Feb 2026 00:00:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
-    "title": "Operation “Date Bait”: AI-enabled scam targeting loveseekers",
-    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-date-bait",
-    "description": "OpenAI banned accounts that very likely originated in Cambodia and used AI for scam outreach to Indonesian loveseekers, including translation and engagement.",
+    "title": "“Cyber Special Operations”: China-linked influence planning",
+    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-cyber-special-operations",
+    "description": "OpenAI banned an account linked to an individual associated with Chinese law enforcement, using AI to plan influence activity, harassment, and online operations.",
     "published": "Sun, 01 Feb 2026 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -4263,9 +4249,37 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "“Cyber Special Operations”: China-linked influence planning",
-    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-cyber-special-operations",
-    "description": "OpenAI banned an account linked to an individual associated with Chinese law enforcement, using AI to plan influence activity, harassment, and online operations.",
+    "title": "Operation “No Bell”: Coordinated criticism of the US and allies",
+    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-no-bell",
+    "description": "OpenAI banned accounts linked to a previously unreported, likely Russia-origin operation we dubbed \"No Bell\", using AI to produce criticism of the US and its allies for audiences across Africa.",
+    "published": "Sun, 01 Feb 2026 00:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
+    "title": "Operation “Date Bait”: AI-enabled scam targeting loveseekers",
+    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-date-bait",
+    "description": "OpenAI banned accounts that very likely originated in Cambodia and used AI for scam outreach to Indonesian loveseekers, including translation and engagement.",
+    "published": "Sun, 01 Feb 2026 00:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
+    "title": "Operation “False Witness”: Fake recovery service impersonating authorities",
+    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-false-witness",
+    "description": "OpenAI banned accounts that very likely originated in Cambodia and used AI to pose as recovery services, law firms, and authorities targeting people affected by fraud.",
+    "published": "Sun, 01 Feb 2026 00:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
+    "title": "Romance scams: AI-enabled romance scam workflows",
+    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-romance-scam",
+    "description": "OpenAI banned accounts using AI to support romance scam workflows, including outreach, translation, victim engagement, and investment-fraud lures.",
+    "published": "Sun, 01 Feb 2026 00:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
+    "title": "Silver lining playbook: Likely China-origin activity targeting US persons",
+    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-silver-lining-playbook",
+    "description": "OpenAI banned likely China-origin accounts using AI to research US persons, locations, and social-engineering tactics.",
     "published": "Sun, 01 Feb 2026 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -4277,13 +4291,6 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Retiring GPT-4o, GPT-4.1, GPT-4.1 mini, and OpenAI o4-mini in ChatGPT",
-    "link": "https://openai.com/index/retiring-gpt-4o-and-older-models",
-    "description": "On February 13, 2026, alongside the previously announced retirement⁠ of GPT‑5 (Instant, Thinking, and Pro), we will retire GPT‑4o, GPT‑4.1, GPT‑4.1 mini, and OpenAI o4-mini from ChatGPT. In the API, there are no changes at this time.",
-    "published": "Thu, 29 Jan 2026 00:00:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
     "title": "Taisei Corporation shapes the next generation of talent with AI",
     "link": "https://openai.com/index/taisei",
     "description": "Taisei Corporation’s HR team is leading the rollout of ChatGPT Enterprise to drive AI-powered talent development across the organization.",
@@ -4291,16 +4298,23 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "EMEA Youth & Wellbeing Grant",
-    "link": "https://openai.com/index/emea-youth-and-wellbeing-grant",
-    "description": "Apply for the EMEA Youth & Wellbeing Grant, a €500,000 program funding NGOs and researchers advancing youth safety and wellbeing in the age of AI.",
-    "published": "Wed, 28 Jan 2026 01:00:00 GMT",
+    "title": "Retiring GPT-4o, GPT-4.1, GPT-4.1 mini, and OpenAI o4-mini in ChatGPT",
+    "link": "https://openai.com/index/retiring-gpt-4o-and-older-models",
+    "description": "On February 13, 2026, alongside the previously announced retirement⁠ of GPT‑5 (Instant, Thinking, and Pro), we will retire GPT‑4o, GPT‑4.1, GPT‑4.1 mini, and OpenAI o4-mini from ChatGPT. In the API, there are no changes at this time.",
+    "published": "Thu, 29 Jan 2026 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
     "title": "The next chapter for AI in the EU",
     "link": "https://openai.com/index/the-next-chapter-for-ai-in-the-eu",
     "description": "OpenAI launches the EU Economic Blueprint 2.0 with new data, partnerships, and initiatives to accelerate AI adoption, skills, and growth across Europe.",
+    "published": "Wed, 28 Jan 2026 01:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
+    "title": "EMEA Youth & Wellbeing Grant",
+    "link": "https://openai.com/index/emea-youth-and-wellbeing-grant",
+    "description": "Apply for the EMEA Youth & Wellbeing Grant, a €500,000 program funding NGOs and researchers advancing youth safety and wellbeing in the age of AI.",
     "published": "Wed, 28 Jan 2026 01:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -4319,16 +4333,16 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Introducing Prism",
-    "link": "https://openai.com/index/introducing-prism",
-    "description": "Prism is a free LaTeX-native workspace with GPT-5.2 built in, helping researchers write, collaborate, and reason in one place.",
+    "title": "TRUSTBANK uses AI agents to personalize Furusato Nozei gifts",
+    "link": "https://openai.com/index/trustbank",
+    "description": "TRUSTBANK partnered with Recursive to build Choice AI using OpenAI models, enabling personalized conversational recommendations that simplify Furusato Nozei gift discovery.",
     "published": "Tue, 27 Jan 2026 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
-    "title": "TRUSTBANK uses AI agents to personalize Furusato Nozei gifts",
-    "link": "https://openai.com/index/trustbank",
-    "description": "TRUSTBANK partnered with Recursive to build Choice AI using OpenAI models, enabling personalized conversational recommendations that simplify Furusato Nozei gift discovery.",
+    "title": "Introducing Prism",
+    "link": "https://openai.com/index/introducing-prism",
+    "description": "Prism is a free LaTeX-native workspace with GPT-5.2 built in, helping researchers write, collaborate, and reason in one place.",
     "published": "Tue, 27 Jan 2026 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -4361,16 +4375,16 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Inside GPT-5 for Work: How Businesses Use GPT-5",
-    "link": "https://openai.com/business/guides-and-resources/chatgpt-usage-and-adoption-patterns-at-work",
-    "description": "A data-driven report on how workers across industries use ChatGPT—covering adoption trends, top tasks, departmental patterns, and the future of AI at work.",
+    "title": "Inside Praktika's conversational approach to language learning",
+    "link": "https://openai.com/index/praktika",
+    "description": "How Praktika uses GPT-4.1 and GPT-5.2 to build adaptive AI tutors that personalize lessons, track progress, and help learners achieve real-world language fluency",
     "published": "Thu, 22 Jan 2026 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
-    "title": "Inside Praktika's conversational approach to language learning",
-    "link": "https://openai.com/index/praktika",
-    "description": "How Praktika uses GPT-4.1 and GPT-5.2 to build adaptive AI tutors that personalize lessons, track progress, and help learners achieve real-world language fluency",
+    "title": "Inside GPT-5 for Work: How Businesses Use GPT-5",
+    "link": "https://openai.com/business/guides-and-resources/chatgpt-usage-and-adoption-patterns-at-work",
+    "description": "A data-driven report on how workers across industries use ChatGPT—covering adoption trends, top tasks, departmental patterns, and the future of AI at work.",
     "published": "Thu, 22 Jan 2026 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -4550,16 +4564,16 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "One in a million: celebrating the customers shaping AI’s future",
-    "link": "https://openai.com/index/one-in-a-million-customers",
-    "description": "More than one million customers around the world now use OpenAI to empower their teams and unlock new opportunities. This post highlights how companies like PayPal, Virgin Atlantic, BBVA, Cisco, Moderna, and Canva are transforming the way work gets done with AI.",
+    "title": "Continuously hardening ChatGPT Atlas against prompt injection",
+    "link": "https://openai.com/index/hardening-atlas-against-prompt-injection",
+    "description": "OpenAI is strengthening ChatGPT Atlas against prompt injection attacks using automated red teaming trained with reinforcement learning. This proactive discover-and-patch loop helps identify novel exploits early and harden the browser agent’s defenses as AI becomes more agentic.",
     "published": "Mon, 22 Dec 2025 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
-    "title": "Continuously hardening ChatGPT Atlas against prompt injection",
-    "link": "https://openai.com/index/hardening-atlas-against-prompt-injection",
-    "description": "OpenAI is strengthening ChatGPT Atlas against prompt injection attacks using automated red teaming trained with reinforcement learning. This proactive discover-and-patch loop helps identify novel exploits early and harden the browser agent’s defenses as AI becomes more agentic.",
+    "title": "One in a million: celebrating the customers shaping AI’s future",
+    "link": "https://openai.com/index/one-in-a-million-customers",
+    "description": "More than one million customers around the world now use OpenAI to empower their teams and unlock new opportunities. This post highlights how companies like PayPal, Virgin Atlantic, BBVA, Cisco, Moderna, and Canva are transforming the way work gets done with AI.",
     "published": "Mon, 22 Dec 2025 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -4571,16 +4585,16 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Deepening our collaboration with the U.S. Department of Energy",
-    "link": "https://openai.com/index/us-department-of-energy-collaboration",
-    "description": "OpenAI and the U.S. Department of Energy have signed a memorandum of understanding to deepen collaboration on AI and advanced computing in support of scientific discovery. The agreement builds on ongoing work with national laboratories and helps establish a framework for applying AI to high-impact research across the DOE ecosystem.",
+    "title": "AI literacy resources for teens and parents",
+    "link": "https://openai.com/index/ai-literacy-resources-for-teens-and-parents",
+    "description": "OpenAI shares new AI literacy resources to help teens and parents use ChatGPT thoughtfully, safely, and with confidence. The guides include expert-vetted tips for responsible use, critical thinking, healthy boundaries, and supporting teens through emotional or sensitive topics.",
     "published": "Thu, 18 Dec 2025 11:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
-    "title": "AI literacy resources for teens and parents",
-    "link": "https://openai.com/index/ai-literacy-resources-for-teens-and-parents",
-    "description": "OpenAI shares new AI literacy resources to help teens and parents use ChatGPT thoughtfully, safely, and with confidence. The guides include expert-vetted tips for responsible use, critical thinking, healthy boundaries, and supporting teens through emotional or sensitive topics.",
+    "title": "Deepening our collaboration with the U.S. Department of Energy",
+    "link": "https://openai.com/index/us-department-of-energy-collaboration",
+    "description": "OpenAI and the U.S. Department of Energy have signed a memorandum of understanding to deepen collaboration on AI and advanced computing in support of scientific discovery. The agreement builds on ongoing work with national laboratories and helps establish a framework for applying AI to high-impact research across the DOE ecosystem.",
     "published": "Thu, 18 Dec 2025 11:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -4592,16 +4606,16 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Addendum to GPT-5.2 System Card: GPT-5.2-Codex",
-    "link": "https://openai.com/index/gpt-5-2-codex-system-card",
-    "description": "",
+    "title": "Introducing GPT-5.2-Codex",
+    "link": "https://openai.com/index/introducing-gpt-5-2-codex",
+    "description": "GPT-5.2-Codex is OpenAI’s most advanced coding model, offering long-horizon reasoning, large-scale code transformations, and enhanced cybersecurity capabilities.",
     "published": "Thu, 18 Dec 2025 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
-    "title": "Introducing GPT-5.2-Codex",
-    "link": "https://openai.com/index/introducing-gpt-5-2-codex",
-    "description": "GPT-5.2-Codex is OpenAI’s most advanced coding model, offering long-horizon reasoning, large-scale code transformations, and enhanced cybersecurity capabilities.",
+    "title": "Addendum to GPT-5.2 System Card: GPT-5.2-Codex",
+    "link": "https://openai.com/index/gpt-5-2-codex-system-card",
+    "description": "",
     "published": "Thu, 18 Dec 2025 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -4641,13 +4655,6 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Introducing ChatGPT Images and GPT‑Image‑1.5",
-    "link": "https://openai.com/index/new-chatgpt-images-is-here",
-    "description": "This 2025 launch introduced a faster ChatGPT Images experience and GPT‑Image‑1.5 in the API. Explore the latest ChatGPT Images 2.5.",
-    "published": "Tue, 16 Dec 2025 00:00:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
     "title": "Staying ahead in the age of AI",
     "link": "https://openai.com/business/guides-and-resources/staying-ahead-in-the-age-of-ai",
     "description": "Discover how leaders can build AI-ready organizations using clear strategy, training, governance, and accelerated innovation.",
@@ -4655,16 +4662,23 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "How We Used Codex to Ship Sora for Android in 28 Days",
-    "link": "https://openai.com/index/shipping-sora-for-android-with-codex",
-    "description": "OpenAI shipped Sora for Android in 28 days using Codex. AI-assisted planning, translation, and parallel coding workflows helped a nimble team deliver rapid, reliable development.",
-    "published": "Fri, 12 Dec 2025 00:00:00 GMT",
+    "title": "Introducing ChatGPT Images and GPT‑Image‑1.5",
+    "link": "https://openai.com/index/new-chatgpt-images-is-here",
+    "description": "This 2025 launch introduced a faster ChatGPT Images experience and GPT‑Image‑1.5 in the API. Explore the latest ChatGPT Images 2.5.",
+    "published": "Tue, 16 Dec 2025 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
     "title": "BNY builds “AI for everyone, everywhere” with OpenAI",
     "link": "https://openai.com/index/bny",
     "description": "BNY uses OpenAI to expand AI adoption enterprise-wide through Eliza, where 20,000+ employees build AI agents that improve efficiency and client outcomes.",
+    "published": "Fri, 12 Dec 2025 00:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
+    "title": "How We Used Codex to Ship Sora for Android in 28 Days",
+    "link": "https://openai.com/index/shipping-sora-for-android-with-codex",
+    "description": "OpenAI shipped Sora for Android in 28 days using Codex. AI-assisted planning, translation, and parallel coding workflows helped a nimble team deliver rapid, reliable development.",
     "published": "Fri, 12 Dec 2025 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -4683,23 +4697,9 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "The Walt Disney Company and OpenAI reach landmark agreement to bring beloved characters to Sora",
-    "link": "https://openai.com/index/disney-sora-agreement",
-    "description": "Disney and OpenAI have reached an agreement to bring more than 200 Disney, Marvel, Pixar and Star Wars characters to Sora for fan-inspired short videos. The agreement emphasizes responsible AI in entertainment and includes Disney’s company-wide use of ChatGPT Enterprise and the OpenAI API.",
-    "published": "Thu, 11 Dec 2025 00:00:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
     "title": "Ten years",
     "link": "https://openai.com/index/ten-years",
     "description": "OpenAI reflects on ten years of progress, from early research breakthroughs to widely used AI systems that reshaped what’s possible. We share lessons from the past decade and why we remain optimistic about building AGI that benefits all of humanity.",
-    "published": "Thu, 11 Dec 2025 00:00:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
-    "title": "Introducing GPT-5.2",
-    "link": "https://openai.com/index/introducing-gpt-5-2",
-    "description": "GPT-5.2 is our most advanced frontier model for everyday professional work, with state-of-the-art reasoning, long-context understanding, coding, and vision. Use it in ChatGPT and the OpenAI API to power faster, more reliable agentic workflows.",
     "published": "Thu, 11 Dec 2025 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -4714,6 +4714,20 @@
     "title": "How Podium is arming 10,000+ SMBs with AI agents",
     "link": "https://openai.com/index/podium",
     "description": "Discover how Podium used OpenAI’s GPT-5 to build “Jerry,” an AI teammate driving 300% growth and transforming how Main Street businesses serve customers.",
+    "published": "Thu, 11 Dec 2025 00:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
+    "title": "Introducing GPT-5.2",
+    "link": "https://openai.com/index/introducing-gpt-5-2",
+    "description": "GPT-5.2 is our most advanced frontier model for everyday professional work, with state-of-the-art reasoning, long-context understanding, coding, and vision. Use it in ChatGPT and the OpenAI API to power faster, more reliable agentic workflows.",
+    "published": "Thu, 11 Dec 2025 00:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
+    "title": "The Walt Disney Company and OpenAI reach landmark agreement to bring beloved characters to Sora",
+    "link": "https://openai.com/index/disney-sora-agreement",
+    "description": "Disney and OpenAI have reached an agreement to bring more than 200 Disney, Marvel, Pixar and Star Wars characters to Sora for fan-inspired short videos. The agreement emphasizes responsible AI in entertainment and includes Disney’s company-wide use of ChatGPT Enterprise and the OpenAI API.",
     "published": "Thu, 11 Dec 2025 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -4753,16 +4767,16 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "OpenAI appoints Denise Dresser as Chief Revenue Officer",
-    "link": "https://openai.com/index/openai-appoints-denise-dresser",
-    "description": "Denise Dresser is joining as Chief Revenue Officer, overseeing OpenAI’s global revenue strategy across enterprise and customer success. She will help more businesses put AI to work in their day-to-day operations as OpenAI continues to scale.",
+    "title": "Commonwealth Bank of Australia builds AI fluency at scale",
+    "link": "https://openai.com/index/commonwealth-bank-of-australia",
+    "description": "Commonwealth Bank of Australia partners with OpenAI to roll out ChatGPT Enterprise to 50,000 employees, building AI fluency at scale to improve customer service and fraud response.",
     "published": "Tue, 09 Dec 2025 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
-    "title": "Commonwealth Bank of Australia builds AI fluency at scale",
-    "link": "https://openai.com/index/commonwealth-bank-of-australia",
-    "description": "Commonwealth Bank of Australia partners with OpenAI to roll out ChatGPT Enterprise to 50,000 employees, building AI fluency at scale to improve customer service and fraud response.",
+    "title": "OpenAI appoints Denise Dresser as Chief Revenue Officer",
+    "link": "https://openai.com/index/openai-appoints-denise-dresser",
+    "description": "Denise Dresser is joining as Chief Revenue Officer, overseeing OpenAI’s global revenue strategy across enterprise and customer success. She will help more businesses put AI to work in their day-to-day operations as OpenAI continues to scale.",
     "published": "Tue, 09 Dec 2025 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -4795,16 +4809,16 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "How confessions can keep language models honest",
-    "link": "https://openai.com/index/how-confessions-can-keep-language-models-honest",
-    "description": "OpenAI researchers are testing “confessions,” a method that trains models to admit when they make mistakes or act undesirably, helping improve AI honesty, transparency, and trust in model outputs.",
+    "title": "OpenAI to acquire Neptune",
+    "link": "https://openai.com/index/openai-to-acquire-neptune",
+    "description": "OpenAI is acquiring Neptune to deepen visibility into model behavior and strengthen the tools researchers use to track experiments and monitor training.",
     "published": "Wed, 03 Dec 2025 10:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
-    "title": "OpenAI to acquire Neptune",
-    "link": "https://openai.com/index/openai-to-acquire-neptune",
-    "description": "OpenAI is acquiring Neptune to deepen visibility into model behavior and strengthen the tools researchers use to track experiments and monitor training.",
+    "title": "How confessions can keep language models honest",
+    "link": "https://openai.com/index/how-confessions-can-keep-language-models-honest",
+    "description": "OpenAI researchers are testing “confessions,” a method that trains models to admit when they make mistakes or act undesirably, helping improve AI honesty, transparency, and trust in model outputs.",
     "published": "Wed, 03 Dec 2025 10:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -4935,9 +4949,9 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "How Scania accelerates work with AI across its global workforce",
-    "link": "https://openai.com/index/scania",
-    "description": "Global manufacturer Scania is scaling AI with ChatGPT Enterprise. With team-based onboarding and strong guardrails, AI is boosting productivity, quality, and innovation.",
+    "title": "GPT-5.1-Codex-Max System Card",
+    "link": "https://openai.com/index/gpt-5-1-codex-max-system-card",
+    "description": "This system card outlines the comprehensive safety measures implemented for GPT‑5.1-CodexMax. It details both model-level mitigations, such as specialized safety training for harmful tasks and prompt injections, and product-level mitigations like agent sandboxing and configurable network access.",
     "published": "Wed, 19 Nov 2025 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -4949,9 +4963,9 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "GPT-5.1-Codex-Max System Card",
-    "link": "https://openai.com/index/gpt-5-1-codex-max-system-card",
-    "description": "This system card outlines the comprehensive safety measures implemented for GPT‑5.1-CodexMax. It details both model-level mitigations, such as specialized safety training for harmful tasks and prompt injections, and product-level mitigations like agent sandboxing and configurable network access.",
+    "title": "How Scania accelerates work with AI across its global workforce",
+    "link": "https://openai.com/index/scania",
+    "description": "Global manufacturer Scania is scaling AI with ChatGPT Enterprise. With team-based onboarding and strong guardrails, AI is boosting productivity, quality, and innovation.",
     "published": "Wed, 19 Nov 2025 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -4998,16 +5012,16 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Introducing GPT-5.1 for developers",
-    "link": "https://openai.com/index/gpt-5-1-for-developers",
-    "description": "GPT-5.1 is now available in the API, bringing faster adaptive reasoning, extended prompt caching, improved coding performance, and new apply_patch and shell tools.",
+    "title": "Introducing group chats in ChatGPT",
+    "link": "https://openai.com/index/group-chats-in-chatgpt",
+    "description": "Collaborate with others, and ChatGPT, in the same conversation.",
     "published": "Thu, 13 Nov 2025 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
-    "title": "Introducing group chats in ChatGPT",
-    "link": "https://openai.com/index/group-chats-in-chatgpt",
-    "description": "Collaborate with others, and ChatGPT, in the same conversation.",
+    "title": "Introducing GPT-5.1 for developers",
+    "link": "https://openai.com/index/gpt-5-1-for-developers",
+    "description": "GPT-5.1 is now available in the API, bringing faster adaptive reasoning, extended prompt caching, improved coding performance, and new apply_patch and shell tools.",
     "published": "Thu, 13 Nov 2025 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -5033,16 +5047,16 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "GPT-5.1 Instant and GPT-5.1 Thinking System Card Addendum",
-    "link": "https://openai.com/index/gpt-5-system-card-addendum-gpt-5-1",
-    "description": "This GPT-5 system card addendum provides updated safety metrics for GPT-5.1 Instant and Thinking, including new evaluations for mental health and emotional reliance.",
+    "title": "GPT-5.1: A smarter, more conversational ChatGPT",
+    "link": "https://openai.com/index/gpt-5-1",
+    "description": "We’re upgrading the GPT-5 series with warmer, more capable models and new ways to customize ChatGPT’s tone and style. GPT-5.1 starts rolling out today to paid users.",
     "published": "Wed, 12 Nov 2025 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
-    "title": "GPT-5.1: A smarter, more conversational ChatGPT",
-    "link": "https://openai.com/index/gpt-5-1",
-    "description": "We’re upgrading the GPT-5 series with warmer, more capable models and new ways to customize ChatGPT’s tone and style. GPT-5.1 starts rolling out today to paid users.",
+    "title": "GPT-5.1 Instant and GPT-5.1 Thinking System Card Addendum",
+    "link": "https://openai.com/index/gpt-5-system-card-addendum-gpt-5-1",
+    "description": "This GPT-5 system card addendum provides updated safety metrics for GPT-5.1 Instant and Thinking, including new evaluations for mental health and emotional reliance.",
     "published": "Wed, 12 Nov 2025 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -5159,16 +5173,16 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "The next chapter of the Microsoft–OpenAI partnership",
-    "link": "https://openai.com/index/next-chapter-of-microsoft-openai-partnership",
-    "description": "Microsoft and OpenAI sign a new agreement that strengthens its long-term partnership, expands innovation, and ensures responsible AI progress.",
+    "title": "Built to benefit everyone",
+    "link": "https://openai.com/index/built-to-benefit-everyone",
+    "description": "OpenAI’s recapitalization strengthens mission-focused governance, expanding resources to ensure AI benefits everyone while advancing innovation responsibly.",
     "published": "Tue, 28 Oct 2025 06:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
-    "title": "Built to benefit everyone",
-    "link": "https://openai.com/index/built-to-benefit-everyone",
-    "description": "OpenAI’s recapitalization strengthens mission-focused governance, expanding resources to ensure AI benefits everyone while advancing innovation responsibly.",
+    "title": "The next chapter of the Microsoft–OpenAI partnership",
+    "link": "https://openai.com/index/next-chapter-of-microsoft-openai-partnership",
+    "description": "Microsoft and OpenAI sign a new agreement that strengthens its long-term partnership, expands innovation, and ensures responsible AI progress.",
     "published": "Tue, 28 Oct 2025 06:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -5334,16 +5348,16 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Accelerating AI adoption in Europe",
-    "link": "https://openai.com/global-affairs/accelerating-ai-uptake-in-europe",
-    "description": "OpenAI and Allied for Startups release the Hacktivate AI report with 20 actionable policy ideas to accelerate AI adoption in Europe, boost competitiveness, and empower innovators.",
+    "title": "Introducing AgentKit, new Evals, and RFT for agents",
+    "link": "https://openai.com/index/introducing-agentkit",
+    "description": "Today, we’re releasing new tools to help developers go from prototype to production faster: AgentKit, expanded evals capabilities, and reinforcement fine-tuning for agents.",
     "published": "Mon, 06 Oct 2025 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
-    "title": "Introducing AgentKit, new Evals, and RFT for agents",
-    "link": "https://openai.com/index/introducing-agentkit",
-    "description": "Today, we’re releasing new tools to help developers go from prototype to production faster: AgentKit, expanded evals capabilities, and reinforcement fine-tuning for agents.",
+    "title": "Accelerating AI adoption in Europe",
+    "link": "https://openai.com/global-affairs/accelerating-ai-uptake-in-europe",
+    "description": "OpenAI and Allied for Startups release the Hacktivate AI report with 20 actionable policy ideas to accelerate AI adoption in Europe, boost competitiveness, and empower innovators.",
     "published": "Mon, 06 Oct 2025 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -5369,6 +5383,27 @@
     "source": "OpenAI Blog"
   },
   {
+    "title": "Operation “Stop News”: Recidivist influence activity",
+    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-stop-news-2025",
+    "description": "OpenAI banned accounts linked to a Russia-origin operation we dubbed “Stop News”, using AI to generate recidivist influence content targeting Africa and the UK.",
+    "published": "Wed, 01 Oct 2025 00:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
+    "title": "PRC-linked abuse: Surveillance and influence activity",
+    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-prc-linked-abuse",
+    "description": "OpenAI banned PRC-linked accounts using AI to support surveillance-related planning, targeted profiling, and research on critics and other individuals.",
+    "published": "Wed, 01 Oct 2025 00:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
+    "title": "Cyber Operation: Korean-language malware support",
+    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-korean-language-malware-support",
+    "description": "OpenAI banned Korean-language accounts using AI for malware development support, debugging, phishing, and credential-theft workflows.",
+    "published": "Wed, 01 Oct 2025 00:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
     "title": "Cyber Operation: Russian-speaking malware tooling",
     "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-russian-speaking-malware-tooling",
     "description": "OpenAI banned accounts likely linked to Russian-speaking criminal groups, using AI to build malware loaders, evasion layers, credential-theft scripts, and C2 infrastructure.",
@@ -5383,34 +5418,6 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Operation “Nine–emdash Line”: Regional influence activity",
-    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-nine-emdash-line",
-    "description": "OpenAI banned accounts linked to a previously unreported PRC-origin operation we dubbed \"Nine-emdash Line\", using AI to create regional influence content about the South China Sea, Hong Kong, and US politics.",
-    "published": "Wed, 01 Oct 2025 00:00:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
-    "title": "Operation “Stop News”: Recidivist influence activity",
-    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-stop-news-2025",
-    "description": "OpenAI banned accounts linked to a Russia-origin operation we dubbed “Stop News”, using AI to generate recidivist influence content targeting Africa and the UK.",
-    "published": "Wed, 01 Oct 2025 00:00:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
-    "title": "Cyber Operation: Korean-language malware support",
-    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-korean-language-malware-support",
-    "description": "OpenAI banned Korean-language accounts using AI for malware development support, debugging, phishing, and credential-theft workflows.",
-    "published": "Wed, 01 Oct 2025 00:00:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
-    "title": "PRC-linked abuse: Surveillance and influence activity",
-    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-prc-linked-abuse",
-    "description": "OpenAI banned PRC-linked accounts using AI to support surveillance-related planning, targeted profiling, and research on critics and other individuals.",
-    "published": "Wed, 01 Oct 2025 00:00:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
     "title": "Scam operations: Online fraud networks",
     "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-scam-operations",
     "description": "OpenAI banned accounts tied to online fraud networks using AI to support scam scripts, impersonation, translation, and victim engagement.",
@@ -5418,16 +5425,23 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Launching Sora responsibly",
-    "link": "https://openai.com/index/launching-sora-responsibly",
-    "description": "To address the novel safety challenges posed by a state-of-the-art video model as well as a new social creation platform, we’ve built Sora 2 and the Sora app with safety at the foundation. Our approach is anchored in concrete protections.",
-    "published": "Tue, 30 Sep 2025 00:00:00 GMT",
+    "title": "Operation “Nine–emdash Line”: Regional influence activity",
+    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-nine-emdash-line",
+    "description": "OpenAI banned accounts linked to a previously unreported PRC-origin operation we dubbed \"Nine-emdash Line\", using AI to create regional influence content about the South China Sea, Hong Kong, and US politics.",
+    "published": "Wed, 01 Oct 2025 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
     "title": "Sora 2 System Card",
     "link": "https://openai.com/index/sora-2-system-card",
     "description": "Sora 2 is our new state of the art video and audio generation model. Building on the foundation of Sora, this new model introduces capabilities that have been difficult for prior video models to achieve– such as more accurate physics, sharper realism, synchronized audio, enhanced steerability, and an expanded stylistic range.",
+    "published": "Tue, 30 Sep 2025 00:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
+    "title": "Launching Sora responsibly",
+    "link": "https://openai.com/index/launching-sora-responsibly",
+    "description": "To address the novel safety challenges posed by a state-of-the-art video model as well as a new social creation platform, we’ve built Sora 2 and the Sora app with safety at the foundation. Our approach is anchored in concrete protections.",
     "published": "Tue, 30 Sep 2025 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -5446,23 +5460,9 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Driving sales productivity and customer success at OpenAI",
-    "link": "https://openai.com/index/openai-gtm-assistant",
-    "description": "See how OpenAI built an internal AI sales assistant to automate account research, meeting preparation, product knowledge, and customer follow-up.",
-    "published": "Mon, 29 Sep 2025 13:30:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
     "title": "Turning contracts into searchable data at OpenAI",
     "link": "https://openai.com/index/openai-contract-data-agent",
     "description": "OpenAI built a system to extract contract data quickly, cutting turnaround times and making it easier for teams to access the details they need.",
-    "published": "Mon, 29 Sep 2025 13:30:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
-    "title": "Building OpenAI with OpenAI",
-    "link": "https://openai.com/index/building-openai-with-openai",
-    "description": "At OpenAI, we rely on our own technology to help streamline work, scale expertise, and drive outcomes. In our new series, OpenAI on OpenAI, we share lessons to help other organizations do the same.",
     "published": "Mon, 29 Sep 2025 13:30:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -5481,16 +5481,30 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Introducing parental controls",
-    "link": "https://openai.com/index/introducing-parental-controls",
-    "description": "We’re rolling out parental controls and a new parent resource page to help families guide how ChatGPT works in their homes.",
-    "published": "Mon, 29 Sep 2025 03:00:00 GMT",
+    "title": "Building OpenAI with OpenAI",
+    "link": "https://openai.com/index/building-openai-with-openai",
+    "description": "At OpenAI, we rely on our own technology to help streamline work, scale expertise, and drive outcomes. In our new series, OpenAI on OpenAI, we share lessons to help other organizations do the same.",
+    "published": "Mon, 29 Sep 2025 13:30:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
+    "title": "Driving sales productivity and customer success at OpenAI",
+    "link": "https://openai.com/index/openai-gtm-assistant",
+    "description": "See how OpenAI built an internal AI sales assistant to automate account research, meeting preparation, product knowledge, and customer follow-up.",
+    "published": "Mon, 29 Sep 2025 13:30:00 GMT",
     "source": "OpenAI Blog"
   },
   {
     "title": "Combating online child sexual exploitation & abuse",
     "link": "https://openai.com/index/combating-online-child-sexual-exploitation-abuse",
     "description": "Discover how OpenAI combats online child sexual exploitation and abuse with strict usage policies, advanced detection tools, and industry collaboration to block, report, and prevent AI misuse.",
+    "published": "Mon, 29 Sep 2025 03:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
+    "title": "Introducing parental controls",
+    "link": "https://openai.com/index/introducing-parental-controls",
+    "description": "We’re rolling out parental controls and a new parent resource page to help families guide how ChatGPT works in their homes.",
     "published": "Mon, 29 Sep 2025 03:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -5628,16 +5642,16 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Statement on OpenAI’s Nonprofit and PBC",
-    "link": "https://openai.com/index/statement-on-openai-nonprofit-and-pbc",
-    "description": "OpenAI reaffirms its nonprofit leadership with a new structure granting equity in its PBC, enabling over $100B in resources to advance safe, beneficial AI for humanity.",
+    "title": "A joint statement from OpenAI and Microsoft",
+    "link": "https://openai.com/index/joint-statement-from-openai-and-microsoft",
+    "description": "OpenAI and Microsoft sign a new MOU, reinforcing their partnership and shared commitment to AI safety and innovation.",
     "published": "Thu, 11 Sep 2025 14:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
-    "title": "A joint statement from OpenAI and Microsoft",
-    "link": "https://openai.com/index/joint-statement-from-openai-and-microsoft",
-    "description": "OpenAI and Microsoft sign a new MOU, reinforcing their partnership and shared commitment to AI safety and innovation.",
+    "title": "Statement on OpenAI’s Nonprofit and PBC",
+    "link": "https://openai.com/index/statement-on-openai-nonprofit-and-pbc",
+    "description": "OpenAI reaffirms its nonprofit leadership with a new structure granting equity in its PBC, enabling over $100B in resources to advance safe, beneficial AI for humanity.",
     "published": "Thu, 11 Sep 2025 14:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -5810,9 +5824,16 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "How Amgen uses GPT-5",
-    "link": "https://openai.com/index/gpt-5-amgen",
-    "description": "Learn how Amgen uses GPT-5.",
+    "title": "How Cursor uses GPT-5",
+    "link": "https://openai.com/index/gpt-5-cursor",
+    "description": "Learn how Cursor uses GPT-5.",
+    "published": "Thu, 07 Aug 2025 00:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
+    "title": "First look at GPT-5",
+    "link": "https://openai.com/index/gpt-5-first-look",
+    "description": "See how a group of leading developers use GPT-5 for the first time.",
     "published": "Thu, 07 Aug 2025 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -5831,16 +5852,9 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "How Cursor uses GPT-5",
-    "link": "https://openai.com/index/gpt-5-cursor",
-    "description": "Learn how Cursor uses GPT-5.",
-    "published": "Thu, 07 Aug 2025 00:00:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
-    "title": "First look at GPT-5",
-    "link": "https://openai.com/index/gpt-5-first-look",
-    "description": "See how a group of leading developers use GPT-5 for the first time.",
+    "title": "How Amgen uses GPT-5",
+    "link": "https://openai.com/index/gpt-5-amgen",
+    "description": "Learn how Amgen uses GPT-5.",
     "published": "Thu, 07 Aug 2025 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -5873,16 +5887,16 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Open Weights and AI for All",
-    "link": "https://openai.com/global-affairs/open-weights-and-ai-for-all",
-    "description": "AI’s next frontier isn’t just about capability—it’s about who gets to use it. Our mission to put AI in the hands of as many people as possible is what drives us. Today’s release of our most capable open-weights models is a major step forward that makes advanced AI more open, flexible, and accessible worldwide.",
+    "title": "Estimating worst case frontier risks of open weight LLMs",
+    "link": "https://openai.com/index/estimating-worst-case-frontier-risks-of-open-weight-llms",
+    "description": "In this paper, we study the worst-case frontier risks of releasing gpt-oss. We introduce malicious fine-tuning (MFT), where we attempt to elicit maximum capabilities by fine-tuning gpt-oss to be as capable as possible in two domains: biology and cybersecurity.",
     "published": "Tue, 05 Aug 2025 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
-    "title": "Estimating worst case frontier risks of open weight LLMs",
-    "link": "https://openai.com/index/estimating-worst-case-frontier-risks-of-open-weight-llms",
-    "description": "In this paper, we study the worst-case frontier risks of releasing gpt-oss. We introduce malicious fine-tuning (MFT), where we attempt to elicit maximum capabilities by fine-tuning gpt-oss to be as capable as possible in two domains: biology and cybersecurity.",
+    "title": "Open Weights and AI for All",
+    "link": "https://openai.com/global-affairs/open-weights-and-ai-for-all",
+    "description": "AI’s next frontier isn’t just about capability—it’s about who gets to use it. Our mission to put AI in the hands of as many people as possible is what drives us. Today’s release of our most capable open-weights models is a major step forward that makes advanced AI more open, flexible, and accessible worldwide.",
     "published": "Tue, 05 Aug 2025 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -5943,16 +5957,16 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Model ML is helping financial firms rebuild with AI from the ground up",
-    "link": "https://openai.com/index/model-ml-chaz-englander",
-    "description": "As part of our Executive Function series, Model ML CEO Chaz Englander discusses how AI-native infrastructure and autonomous agents are transforming financial services workflows.",
+    "title": "Announcing OpenAI DevDay 2025",
+    "link": "https://openai.com/index/announcing-devday-2025",
+    "description": "We’re hosting our third annual OpenAI DevDay on October 6, 2025 at Fort Mason in San Francisco.",
     "published": "Wed, 23 Jul 2025 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
-    "title": "Announcing OpenAI DevDay 2025",
-    "link": "https://openai.com/index/announcing-devday-2025",
-    "description": "We’re hosting our third annual OpenAI DevDay on October 6, 2025 at Fort Mason in San Francisco.",
+    "title": "Model ML is helping financial firms rebuild with AI from the ground up",
+    "link": "https://openai.com/index/model-ml-chaz-englander",
+    "description": "As part of our Executive Function series, Model ML CEO Chaz Englander discusses how AI-native infrastructure and autonomous agents are transforming financial services workflows.",
     "published": "Wed, 23 Jul 2025 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -6132,9 +6146,9 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Operation “Wrong Number”: AI-assisted task scam",
-    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-wrong-number",
-    "description": "OpenAI banned accounts that likely originated in Cambodia and used AI to support scam workflows targeting people in the UK.",
+    "title": "STORM-2035: Recidivist influence activity",
+    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-storm-2035-2025",
+    "description": "OpenAI banned accounts associated with the likely Iran-linked STORM-2035 operation using AI to create influence content about US, UK, Irish, and Venezuelan politics.",
     "published": "Sun, 01 Jun 2025 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -6146,20 +6160,6 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Deceptive Employment Scheme: IT worker activity",
-    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-it-workers",
-    "description": "OpenAI banned accounts associated with suspected deceptive employment campaigns that used AI to develop materials for potentially fraudulent remote-job applications.",
-    "published": "Sun, 01 Jun 2025 00:00:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
-    "title": "Vixen and Keyhole Panda: China-linked cyber operations",
-    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-vixen-keyhole-panda",
-    "description": "OpenAI banned accounts associated with threat actors publicly attributed to the PRC, using AI to support vulnerability research, scripting, translation, and operational troubleshooting.",
-    "published": "Sun, 01 Jun 2025 00:00:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
     "title": "Operation “ScopeCreep”: Russian-speaking malware development",
     "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-scopecreep",
     "description": "OpenAI banned Russian-language accounts using AI to build malware, refine loaders, and troubleshoot cyber tooling.",
@@ -6167,16 +6167,9 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Operation “High Five”: Philippines political comments",
-    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-high-five",
-    "description": "OpenAI banned accounts using AI to generate comments about Philippine politics and public officials across social platforms.",
-    "published": "Sun, 01 Jun 2025 00:00:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
-    "title": "Operation “Uncle Spam”: US polarization influence activity",
-    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-uncle-spam",
-    "description": "OpenAI banned China-origin accounts using AI to generate US political content and research people, movements, and online communities.",
+    "title": "Deceptive Employment Scheme: IT worker activity",
+    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-it-workers",
+    "description": "OpenAI banned accounts associated with suspected deceptive employment campaigns that used AI to develop materials for potentially fraudulent remote-job applications.",
     "published": "Sun, 01 Jun 2025 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -6188,9 +6181,9 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "STORM-2035: Recidivist influence activity",
-    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-storm-2035-2025",
-    "description": "OpenAI banned accounts associated with the likely Iran-linked STORM-2035 operation using AI to create influence content about US, UK, Irish, and Venezuelan politics.",
+    "title": "Operation “High Five”: Philippines political comments",
+    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-high-five",
+    "description": "OpenAI banned accounts using AI to generate comments about Philippine politics and public officials across social platforms.",
     "published": "Sun, 01 Jun 2025 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -6198,6 +6191,27 @@
     "title": "Operation “Sneer Review”: China-origin influence activity",
     "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-sneer-review",
     "description": "OpenAI banned accounts using AI to generate posts criticizing a Taiwanese social media influencer and related US topics.",
+    "published": "Sun, 01 Jun 2025 00:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
+    "title": "Vixen and Keyhole Panda: China-linked cyber operations",
+    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-vixen-keyhole-panda",
+    "description": "OpenAI banned accounts associated with threat actors publicly attributed to the PRC, using AI to support vulnerability research, scripting, translation, and operational troubleshooting.",
+    "published": "Sun, 01 Jun 2025 00:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
+    "title": "Operation “Wrong Number”: AI-assisted task scam",
+    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-wrong-number",
+    "description": "OpenAI banned accounts that likely originated in Cambodia and used AI to support scam workflows targeting people in the UK.",
+    "published": "Sun, 01 Jun 2025 00:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
+    "title": "Operation “Uncle Spam”: US polarization influence activity",
+    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-uncle-spam",
+    "description": "OpenAI banned China-origin accounts using AI to generate US political content and research people, movements, and online communities.",
     "published": "Sun, 01 Jun 2025 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -6244,16 +6258,16 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Introducing Codex",
-    "link": "https://openai.com/index/introducing-codex",
-    "description": "",
+    "title": "Addendum to o3 and o4-mini system card: Codex",
+    "link": "https://openai.com/index/o3-o4-mini-codex-system-card-addendum",
+    "description": "Codex is a cloud-based coding agent. Codex is powered by codex-1, a version of OpenAI o3 optimized for software engineering. codex-1 was trained using reinforcement learning on real-world coding tasks in a variety of environments to generate code that closely mirrors human style and PR preferences, adheres precisely to instructions, and iteratively runs tests until passing results are achieved.",
     "published": "Fri, 16 May 2025 08:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
-    "title": "Addendum to o3 and o4-mini system card: Codex",
-    "link": "https://openai.com/index/o3-o4-mini-codex-system-card-addendum",
-    "description": "Codex is a cloud-based coding agent. Codex is powered by codex-1, a version of OpenAI o3 optimized for software engineering. codex-1 was trained using reinforcement learning on real-world coding tasks in a variety of environments to generate code that closely mirrors human style and PR preferences, adheres precisely to instructions, and iteratively runs tests until passing results are achieved.",
+    "title": "Introducing Codex",
+    "link": "https://openai.com/index/introducing-codex",
+    "description": "",
     "published": "Fri, 16 May 2025 08:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -6293,16 +6307,16 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Collaborate and write with GPT-4o",
-    "link": "https://openai.com/business/learn/collaborate-and-write-with-gpt-4o",
-    "description": "Explore how GPT-4o makes writing and collaboration more natural, helping teams draft, refine, and adjust tone faster.",
+    "title": "Create on-brand visuals with image generation",
+    "link": "https://openai.com/business/learn/create-on-brand-visuals-with-image-generation",
+    "description": "See how ChatGPT image generation helps create branded visuals and product mockups from prompts, sketches, or uploaded images.",
     "published": "Thu, 08 May 2025 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
-    "title": "Create on-brand visuals with image generation",
-    "link": "https://openai.com/business/learn/create-on-brand-visuals-with-image-generation",
-    "description": "See how ChatGPT image generation helps create branded visuals and product mockups from prompts, sketches, or uploaded images.",
+    "title": "Collaborate and write with GPT-4o",
+    "link": "https://openai.com/business/learn/collaborate-and-write-with-gpt-4o",
+    "description": "Explore how GPT-4o makes writing and collaboration more natural, helping teams draft, refine, and adjust tone faster.",
     "published": "Thu, 08 May 2025 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -6454,6 +6468,13 @@
     "source": "OpenAI Blog"
   },
   {
+    "title": "Market research with ChatGPT",
+    "link": "https://openai.com/business/learn/market-research-with-chatgpt",
+    "description": "See how ChatGPT can plan, search, read sources, and compile a detailed research report to support market analysis.",
+    "published": "Sun, 13 Apr 2025 00:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
     "title": "Prototyping with canvas in ChatGPT",
     "link": "https://openai.com/business/learn/prototyping-with-canvas-in-chatgpt",
     "description": "See how to go from a product requirements document to a working HTML/React prototype using canvas in ChatGPT.",
@@ -6464,13 +6485,6 @@
     "title": "Creating a contextual workspace in ChatGPT",
     "link": "https://openai.com/business/learn/creating-a-contextual-workspace-in-chatgpt",
     "description": "Discover how ChatGPT Projects helps organize files, save context, and keep conversations consistent across workstreams.",
-    "published": "Sun, 13 Apr 2025 00:00:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
-    "title": "Market research with ChatGPT",
-    "link": "https://openai.com/business/learn/market-research-with-chatgpt",
-    "description": "See how ChatGPT can plan, search, read sources, and compile a detailed research report to support market analysis.",
     "published": "Sun, 13 Apr 2025 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -6496,9 +6510,9 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Vision and voice in ChatGPT",
-    "link": "https://openai.com/business/learn/vision-and-voice-in-chatgpt",
-    "description": "See how vision and voice in ChatGPT help teams work with multimodal inputs and communicate more naturally.",
+    "title": "Shipping code to your IDE with ChatGPT",
+    "link": "https://openai.com/business/learn/shipping-code-to-your-ide-with-chatgpt",
+    "description": "See how ChatGPT can help move generated code into your IDE to speed up development workflows.",
     "published": "Tue, 08 Apr 2025 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -6510,23 +6524,23 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Shipping code to your IDE with ChatGPT",
-    "link": "https://openai.com/business/learn/shipping-code-to-your-ide-with-chatgpt",
-    "description": "See how ChatGPT can help move generated code into your IDE to speed up development workflows.",
+    "title": "Vision and voice in ChatGPT",
+    "link": "https://openai.com/business/learn/vision-and-voice-in-chatgpt",
+    "description": "See how vision and voice in ChatGPT help teams work with multimodal inputs and communicate more naturally.",
     "published": "Tue, 08 Apr 2025 00:00:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
-    "title": "OpenAI’s EU Economic Blueprint",
-    "link": "https://openai.com/global-affairs/openais-eu-economic-blueprint",
-    "description": "Today, OpenAI is sharing the EU Economic Blueprint—a set of proposals to help Europe seize the promise of artificial intelligence, drive sustainable economic growth across the region, and ensure that AI is developed and deployed by Europe, in Europe, for Europe.",
-    "published": "Mon, 07 Apr 2025 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
     "title": "Canva enables creativity with AI",
     "link": "https://openai.com/index/canva-cam-adams",
     "description": "A conversation with Cameron Adams, Chief Product Officer and Co-founder of Canva.",
+    "published": "Mon, 07 Apr 2025 00:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
+    "title": "OpenAI’s EU Economic Blueprint",
+    "link": "https://openai.com/global-affairs/openais-eu-economic-blueprint",
+    "description": "Today, OpenAI is sharing the EU Economic Blueprint—a set of proposals to help Europe seize the promise of artificial intelligence, drive sustainable economic growth across the region, and ensure that AI is developed and deployed by Europe, in Europe, for Europe.",
     "published": "Mon, 07 Apr 2025 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -6811,16 +6825,16 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Creating nail art with ChatGPT",
-    "link": "https://openai.com/index/ten-tiny-canvases",
-    "description": "Using ChatGPT to find inspiration for nail art",
+    "title": "Catching halibut with ChatGPT",
+    "link": "https://openai.com/index/fishing-for-first-timers",
+    "description": "Using ChatGPT to catch halibut",
     "published": "Tue, 04 Feb 2025 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
-    "title": "Catching halibut with ChatGPT",
-    "link": "https://openai.com/index/fishing-for-first-timers",
-    "description": "Using ChatGPT to catch halibut",
+    "title": "Creating nail art with ChatGPT",
+    "link": "https://openai.com/index/ten-tiny-canvases",
+    "description": "Using ChatGPT to find inspiration for nail art",
     "published": "Tue, 04 Feb 2025 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -6832,13 +6846,6 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Introducing deep research",
-    "link": "https://openai.com/index/introducing-deep-research",
-    "description": "An agent that uses reasoning to synthesize large amounts of online information and complete multi-step research tasks for you. Available to Pro users today, Plus and Team next.",
-    "published": "Sun, 02 Feb 2025 16:00:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
     "title": "Understanding complex trends with deep research",
     "link": "https://openai.com/index/deep-research",
     "description": "How OpenAI deep research helps Bain & Company understand complex industry trends.",
@@ -6846,23 +6853,16 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Iranian influence nexus: Cross-platform activity",
-    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-iranian-influence-nexus",
-    "description": "OpenAI banned Iran-linked accounts using AI to generate articles and social posts tied to IUVM and STORM-2035 influence activity.",
-    "published": "Sat, 01 Feb 2025 00:00:00 GMT",
+    "title": "Introducing deep research",
+    "link": "https://openai.com/index/introducing-deep-research",
+    "description": "An agent that uses reasoning to synthesize large amounts of online information and complete multi-step research tasks for you. Available to Pro users today, Plus and Team next.",
+    "published": "Sun, 02 Feb 2025 16:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
-    "title": "Covert influence operation: Ghana election activity",
-    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-ghana-election",
-    "description": "OpenAI banned accounts using AI to generate articles, posts, and fake engagement around Ghana’s 2024 presidential election.",
-    "published": "Sat, 01 Feb 2025 00:00:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
-    "title": "Cyber threat actors: AI-assisted intrusion research",
-    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-cyber-threat-actors",
-    "description": "OpenAI banned accounts potentially associated with publicly reported DPRK-affiliated threat actors using AI to research intrusion tooling, phishing, malware, and cryptocurrency targeting.",
+    "title": "Operation “Sponsored Discontent”: Influence activity",
+    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-sponsored-discontent",
+    "description": "OpenAI banned likely China-origin accounts using AI to generate English social posts and Spanish-language articles.",
     "published": "Sat, 01 Feb 2025 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -6874,16 +6874,16 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Romance-baiting scam: AI-assisted pig butchering workflows",
-    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-romance-baiting-scam",
-    "description": "OpenAI banned accounts that appeared to originate in Cambodia and used AI to translate and generate romance, investment scam conversations.",
+    "title": "Operation “Peer Review”: AI-assisted surveillance planning",
+    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-peer-review",
+    "description": "OpenAI banned likely China-origin accounts using AI to draft surveillance-tool pitches, analyze documents, and debug code.",
     "published": "Sat, 01 Feb 2025 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
-    "title": "Operation “Sponsored Discontent”: Influence activity",
-    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-sponsored-discontent",
-    "description": "OpenAI banned likely China-origin accounts using AI to generate English social posts and Spanish-language articles.",
+    "title": "Covert influence operation: Ghana election activity",
+    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-ghana-election",
+    "description": "OpenAI banned accounts using AI to generate articles, posts, and fake engagement around Ghana’s 2024 presidential election.",
     "published": "Sat, 01 Feb 2025 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -6895,23 +6895,37 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Operation “Peer Review”: AI-assisted surveillance planning",
-    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-peer-review",
-    "description": "OpenAI banned likely China-origin accounts using AI to draft surveillance-tool pitches, analyze documents, and debug code.",
+    "title": "Cyber threat actors: AI-assisted intrusion research",
+    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-cyber-threat-actors",
+    "description": "OpenAI banned accounts potentially associated with publicly reported DPRK-affiliated threat actors using AI to research intrusion tooling, phishing, malware, and cryptocurrency targeting.",
     "published": "Sat, 01 Feb 2025 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
-    "title": "OpenAI o3-mini",
-    "link": "https://openai.com/index/openai-o3-mini",
-    "description": "",
-    "published": "Fri, 31 Jan 2025 11:00:00 GMT",
+    "title": "Iranian influence nexus: Cross-platform activity",
+    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-iranian-influence-nexus",
+    "description": "OpenAI banned Iran-linked accounts using AI to generate articles and social posts tied to IUVM and STORM-2035 influence activity.",
+    "published": "Sat, 01 Feb 2025 00:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
+    "title": "Romance-baiting scam: AI-assisted pig butchering workflows",
+    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-romance-baiting-scam",
+    "description": "OpenAI banned accounts that appeared to originate in Cambodia and used AI to translate and generate romance, investment scam conversations.",
+    "published": "Sat, 01 Feb 2025 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
     "title": "OpenAI o3-mini System Card",
     "link": "https://openai.com/index/o3-mini-system-card",
     "description": "This report outlines the safety work carried out for the OpenAI o3-mini model, including safety evaluations, external red teaming, and Preparedness Framework evaluations.",
+    "published": "Fri, 31 Jan 2025 11:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
+    "title": "OpenAI o3-mini",
+    "link": "https://openai.com/index/openai-o3-mini",
+    "description": "",
     "published": "Fri, 31 Jan 2025 11:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -7021,9 +7035,9 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Minne Atairu & Sora",
-    "link": "https://openai.com/index/sora-minne-atairu",
-    "description": "Interdisciplinary artist Minne Atairu discusses how Sora helps realize her vision.",
+    "title": "Put AI to work for your product team",
+    "link": "https://openai.com/index/put-ai-to-work-for-your-product-team",
+    "description": "Put AI to work for your product team",
     "published": "Mon, 09 Dec 2024 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -7035,23 +7049,23 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Vallée Duhamel & Sora",
-    "link": "https://openai.com/index/sora-vallee-duhamel",
-    "description": "Filmmaking duo Vallée Duhamel explains how Sora helps build new worlds.",
-    "published": "Mon, 09 Dec 2024 00:00:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
-    "title": "Put AI to work for your product team",
-    "link": "https://openai.com/index/put-ai-to-work-for-your-product-team",
-    "description": "Put AI to work for your product team",
-    "published": "Mon, 09 Dec 2024 00:00:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
     "title": "Sora System Card",
     "link": "https://openai.com/index/sora-system-card",
     "description": "Sora is OpenAI’s video generation model, designed to take text, image, and video inputs and generate a new video as an output. Sora builds on learnings from DALL-E and GPT models, and is designed to give people expanded tools for storytelling and creative expression.",
+    "published": "Mon, 09 Dec 2024 00:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
+    "title": "Minne Atairu & Sora",
+    "link": "https://openai.com/index/sora-minne-atairu",
+    "description": "Interdisciplinary artist Minne Atairu discusses how Sora helps realize her vision.",
+    "published": "Mon, 09 Dec 2024 00:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
+    "title": "Vallée Duhamel & Sora",
+    "link": "https://openai.com/index/sora-vallee-duhamel",
+    "description": "Filmmaking duo Vallée Duhamel explains how Sora helps build new worlds.",
     "published": "Mon, 09 Dec 2024 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -7252,9 +7266,44 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Operation “A2Z”: Multilingual influence activity",
-    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-a2z",
-    "description": "OpenAI banned “A2Z” accounts using AI to generate multilingual influence content about elections, Ukraine, and politics across platforms.",
+    "title": "Operation “Stop News”: Russia-origin influence activity",
+    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-stop-news-2024",
+    "description": "OpenAI banned Russia-origin “Stop News” accounts using AI to generate multilingual articles and posts targeting Ukraine and the West.",
+    "published": "Tue, 01 Oct 2024 00:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
+    "title": "Operation “STORM-2035”: Iran-origin influence activity",
+    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-storm-2035-2024",
+    "description": "OpenAI banned Iran-origin STORM-2035 accounts using AI to generate US and UK election content and publish it across sites.",
+    "published": "Tue, 01 Oct 2024 00:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
+    "title": "STORM-0817: Iran-linked malware and scraping activity",
+    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-storm-0817",
+    "description": "OpenAI banned Iran-linked STORM-0817 accounts using AI to debug Android malware, scrape social platforms, and translate tooling.",
+    "published": "Tue, 01 Oct 2024 00:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
+    "title": "Hoax: Fake Russian “troll” error message",
+    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-hoax-russian-troll",
+    "description": "OpenAI banned an account that likely originated in the US and used AI to create a fake ChatGPT error message claiming to detect “Russian troll” activity.",
+    "published": "Tue, 01 Oct 2024 00:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
+    "title": "Bet Bot: Gambling spam network",
+    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-bet-bot",
+    "description": "OpenAI banned accounts that accessed its models through an Israel-based startup to generate conversations and send links to gambling sites on X.",
+    "published": "Tue, 01 Oct 2024 00:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
+    "title": "SweetSpecter: China-linked cyber activity",
+    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-sweetspecter",
+    "description": "OpenAI banned accounts likely belonging to a suspected China-based adversary tracked as SweetSpecter, using AI to research vulnerabilities, write code, and support spear-phishing activity.",
     "published": "Tue, 01 Oct 2024 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -7273,13 +7322,6 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Operation “STORM-2035”: Iran-origin influence activity",
-    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-storm-2035-2024",
-    "description": "OpenAI banned Iran-origin STORM-2035 accounts using AI to generate US and UK election content and publish it across sites.",
-    "published": "Tue, 01 Oct 2024 00:00:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
     "title": "CyberAv3ngers: Iran-linked cyber research activity",
     "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-cyberav3ngers",
     "description": "OpenAI banned accounts that appeared to belong to CyberAv3ngers using AI to research industrial control systems, default credentials, and targets.",
@@ -7294,37 +7336,9 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Operation “Stop News”: Russia-origin influence activity",
-    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-stop-news-2024",
-    "description": "OpenAI banned Russia-origin “Stop News” accounts using AI to generate multilingual articles and posts targeting Ukraine and the West.",
-    "published": "Tue, 01 Oct 2024 00:00:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
-    "title": "Hoax: Fake Russian “troll” error message",
-    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-hoax-russian-troll",
-    "description": "OpenAI banned an account that likely originated in the US and used AI to create a fake ChatGPT error message claiming to detect “Russian troll” activity.",
-    "published": "Tue, 01 Oct 2024 00:00:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
-    "title": "SweetSpecter: China-linked cyber activity",
-    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-sweetspecter",
-    "description": "OpenAI banned accounts likely belonging to a suspected China-based adversary tracked as SweetSpecter, using AI to research vulnerabilities, write code, and support spear-phishing activity.",
-    "published": "Tue, 01 Oct 2024 00:00:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
-    "title": "STORM-0817: Iran-linked malware and scraping activity",
-    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-storm-0817",
-    "description": "OpenAI banned Iran-linked STORM-0817 accounts using AI to debug Android malware, scrape social platforms, and translate tooling.",
-    "published": "Tue, 01 Oct 2024 00:00:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
-    "title": "Bet Bot: Gambling spam network",
-    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-bet-bot",
-    "description": "OpenAI banned accounts that accessed its models through an Israel-based startup to generate conversations and send links to gambling sites on X.",
+    "title": "Operation “A2Z”: Multilingual influence activity",
+    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-a2z",
+    "description": "OpenAI banned “A2Z” accounts using AI to generate multilingual influence content about elections, Ukraine, and politics across platforms.",
     "published": "Tue, 01 Oct 2024 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -7413,16 +7427,16 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Decoding genetics with OpenAI o1",
-    "link": "https://openai.com/index/o1-genetics",
-    "description": "Geneticist Catherine Brownstein demonstrates how OpenAI o1 can speed up the process of diagnosing rare medical challenges.",
+    "title": "Answering quantum physics questions with OpenAI o1",
+    "link": "https://openai.com/index/o1-quantum-physics",
+    "description": "Quantum physicist Mario Krenn uses OpenAI o1 to help answer life's biggest questions.",
     "published": "Thu, 12 Sep 2024 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
-    "title": "Answering quantum physics questions with OpenAI o1",
-    "link": "https://openai.com/index/o1-quantum-physics",
-    "description": "Quantum physicist Mario Krenn uses OpenAI o1 to help answer life's biggest questions.",
+    "title": "Decoding genetics with OpenAI o1",
+    "link": "https://openai.com/index/o1-genetics",
+    "description": "Geneticist Catherine Brownstein demonstrates how OpenAI o1 can speed up the process of diagnosing rare medical challenges.",
     "published": "Thu, 12 Sep 2024 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -7525,16 +7539,16 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Enabling a data-driven workforce",
-    "link": "https://openai.com/business/learn/enabling-a-data-driven-workforce-webinar",
-    "description": "In this video, we share practical examples of how employees can use ChatGPT Enterprise to efficiently analyze data and uncover insights.",
+    "title": "GPT-4o System Card",
+    "link": "https://openai.com/index/gpt-4o-system-card",
+    "description": "",
     "published": "Thu, 08 Aug 2024 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
-    "title": "GPT-4o System Card",
-    "link": "https://openai.com/index/gpt-4o-system-card",
-    "description": "",
+    "title": "Enabling a data-driven workforce",
+    "link": "https://openai.com/business/learn/enabling-a-data-driven-workforce-webinar",
+    "description": "In this video, we share practical examples of how employees can use ChatGPT Enterprise to efficiently analyze data and uncover insights.",
     "published": "Thu, 08 Aug 2024 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -7714,16 +7728,16 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "OpenAI for Education",
-    "link": "https://openai.com/index/introducing-chatgpt-edu",
-    "description": "An affordable offering for universities to responsibly bring AI to campus.",
+    "title": "Introducing OpenAI for Nonprofits",
+    "link": "https://openai.com/index/introducing-openai-for-nonprofits",
+    "description": "We’re launching a new initiative to enhance the accessibility of our tools for nonprofit organizations, including discounted rates for ChatGPT Team and Enterprise.",
     "published": "Thu, 30 May 2024 07:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
-    "title": "Introducing OpenAI for Nonprofits",
-    "link": "https://openai.com/index/introducing-openai-for-nonprofits",
-    "description": "We’re launching a new initiative to enhance the accessibility of our tools for nonprofit organizations, including discounted rates for ChatGPT Team and Enterprise.",
+    "title": "OpenAI for Education",
+    "link": "https://openai.com/index/introducing-chatgpt-edu",
+    "description": "An affordable offering for universities to responsibly bring AI to campus.",
     "published": "Thu, 30 May 2024 07:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -7861,9 +7875,9 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Operation \"Spamouflage\": China-linked influence activity",
-    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-spamouflage",
-    "description": "OpenAI banned accounts associated with the PRC-origin operation \"Spamouflage\", using AI to research social media activity, generate posts, and debug a previously unreported website.",
+    "title": "\"Bad Grammar\": Russian-linked Telegram comment activity",
+    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-bad-grammar",
+    "description": "OpenAI banned accounts linked to a previously unreported Russia-origin operation we dubbed \"Bad Grammar\", using AI to generate English- and Russian-language Telegram comments on Ukraine, Moldova, Baltic, and US politics.",
     "published": "Wed, 01 May 2024 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -7889,9 +7903,9 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "\"Bad Grammar\": Russian-linked Telegram comment activity",
-    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-bad-grammar",
-    "description": "OpenAI banned accounts linked to a previously unreported Russia-origin operation we dubbed \"Bad Grammar\", using AI to generate English- and Russian-language Telegram comments on Ukraine, Moldova, Baltic, and US politics.",
+    "title": "Operation \"Spamouflage\": China-linked influence activity",
+    "link": "https://openai.com/index/disrupting-malicious-uses-of-ai-spamouflage",
+    "description": "OpenAI banned accounts associated with the PRC-origin operation \"Spamouflage\", using AI to research social media activity, generate posts, and debug a previously unreported website.",
     "published": "Wed, 01 May 2024 00:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -8015,6 +8029,13 @@
     "source": "OpenAI Blog"
   },
   {
+    "title": "Reimagining the email experience with AI",
+    "link": "https://openai.com/index/superhuman",
+    "description": "Superhuman introduces a new era of email with OpenAI.",
+    "published": "Mon, 18 Mar 2024 07:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
     "title": "Enterprise-ready trust and safety",
     "link": "https://openai.com/index/salesforce",
     "description": "Salesforce integrates OpenAI’s enterprise-ready LLMs to transform customer applications.",
@@ -8029,23 +8050,16 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Reimagining the email experience with AI",
-    "link": "https://openai.com/index/superhuman",
-    "description": "Superhuman introduces a new era of email with OpenAI.",
-    "published": "Mon, 18 Mar 2024 07:00:00 GMT",
+    "title": "Global news partnerships: Le Monde and Prisa Media",
+    "link": "https://openai.com/index/global-news-partnerships-le-monde-and-prisa-media",
+    "description": "We have partnered with international news organizations Le Monde and Prisa Media to bring French and Spanish news content to ChatGPT.",
+    "published": "Wed, 13 Mar 2024 07:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
     "title": "Saving lives with AI health coaching",
     "link": "https://openai.com/index/healthify",
     "description": "Healthify collaborates with OpenAI to improve millions of lives with sustainable weight loss.",
-    "published": "Wed, 13 Mar 2024 07:00:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
-    "title": "Global news partnerships: Le Monde and Prisa Media",
-    "link": "https://openai.com/index/global-news-partnerships-le-monde-and-prisa-media",
-    "description": "We have partnered with international news organizations Le Monde and Prisa Media to bring French and Spanish news content to ChatGPT.",
     "published": "Wed, 13 Mar 2024 07:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -8064,6 +8078,13 @@
     "source": "OpenAI Blog"
   },
   {
+    "title": "Using AI to improve patient access to clinical trials",
+    "link": "https://openai.com/index/paradigm",
+    "description": "Paradigm uses OpenAI’s API to improve patient access to clinical trials.",
+    "published": "Wed, 06 Mar 2024 08:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
     "title": "Sparking a more productive company with ChatGPT Enterprise",
     "link": "https://openai.com/index/match-group",
     "description": "Match Group uses ChatGPT Enterprise to spark creativity and impact.",
@@ -8074,13 +8095,6 @@
     "title": "Improving health literacy and patient well-being",
     "link": "https://openai.com/index/lifespan",
     "description": "Lifespan uses GPT-4 to radically improve health literacy and patient outcomes.",
-    "published": "Wed, 06 Mar 2024 08:00:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
-    "title": "Using AI to improve patient access to clinical trials",
-    "link": "https://openai.com/index/paradigm",
-    "description": "Paradigm uses OpenAI’s API to improve patient access to clinical trials.",
     "published": "Wed, 06 Mar 2024 08:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -8183,16 +8197,16 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Practices for Governing Agentic AI Systems",
-    "link": "https://openai.com/index/practices-for-governing-agentic-ai-systems",
-    "description": "",
+    "title": "Superalignment Fast Grants",
+    "link": "https://openai.com/index/superalignment-fast-grants",
+    "description": "We’re launching $10M in grants to support technical research towards the alignment and safety of superhuman AI systems, including weak-to-strong generalization, interpretability, scalable oversight, and more.",
     "published": "Thu, 14 Dec 2023 08:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
-    "title": "Superalignment Fast Grants",
-    "link": "https://openai.com/index/superalignment-fast-grants",
-    "description": "We’re launching $10M in grants to support technical research towards the alignment and safety of superhuman AI systems, including weak-to-strong generalization, interpretability, scalable oversight, and more.",
+    "title": "Practices for Governing Agentic AI Systems",
+    "link": "https://openai.com/index/practices-for-governing-agentic-ai-systems",
+    "description": "",
     "published": "Thu, 14 Dec 2023 08:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -8526,6 +8540,13 @@
     "source": "OpenAI Blog"
   },
   {
+    "title": "GPT-4",
+    "link": "https://openai.com/index/gpt-4-research",
+    "description": "We’ve created GPT-4, the latest milestone in OpenAI’s effort in scaling up deep learning. GPT-4 is a large multimodal model (accepting image and text inputs, emitting text outputs) that, while less capable than humans in many real-world scenarios, exhibits human-level performance on various professional and academic benchmarks.",
+    "published": "Tue, 14 Mar 2023 07:00:00 GMT",
+    "source": "OpenAI Blog"
+  },
+  {
     "title": "Stripe",
     "link": "https://openai.com/index/stripe",
     "description": "Stripe leverages GPT-4 to streamline user experience and combat fraud.",
@@ -8533,9 +8554,9 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "GPT-4",
-    "link": "https://openai.com/index/gpt-4-research",
-    "description": "We’ve created GPT-4, the latest milestone in OpenAI’s effort in scaling up deep learning. GPT-4 is a large multimodal model (accepting image and text inputs, emitting text outputs) that, while less capable than humans in many real-world scenarios, exhibits human-level performance on various professional and academic benchmarks.",
+    "title": "Transforming visual accessibility",
+    "link": "https://openai.com/index/be-my-eyes",
+    "description": "Be My Eyes uses GPT-4 to transform visual accessibility.",
     "published": "Tue, 14 Mar 2023 07:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -8547,13 +8568,6 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Filling crucial language learning gaps",
-    "link": "https://openai.com/index/duolingo",
-    "description": "GPT-4 deepens the conversation on Duolingo.",
-    "published": "Tue, 14 Mar 2023 07:00:00 GMT",
-    "source": "OpenAI Blog"
-  },
-  {
     "title": "Powering virtual education for the classroom",
     "link": "https://openai.com/index/khan-academy",
     "description": "Khan Academy explores the potential for GPT-4 in a limited pilot program.",
@@ -8561,9 +8575,9 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Transforming visual accessibility",
-    "link": "https://openai.com/index/be-my-eyes",
-    "description": "Be My Eyes uses GPT-4 to transform visual accessibility.",
+    "title": "Filling crucial language learning gaps",
+    "link": "https://openai.com/index/duolingo",
+    "description": "GPT-4 deepens the conversation on Duolingo.",
     "published": "Tue, 14 Mar 2023 07:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -8855,16 +8869,16 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Lessons learned on language model safety and misuse",
-    "link": "https://openai.com/index/language-model-safety-and-misuse",
-    "description": "We describe our latest thinking in the hope of helping other AI developers address safety and misuse of deployed models.",
+    "title": "Economic impacts research at OpenAI",
+    "link": "https://openai.com/index/economic-impacts",
+    "description": "Call for expressions of interest to study the economic impacts of large language models.",
     "published": "Thu, 03 Mar 2022 08:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
-    "title": "Economic impacts research at OpenAI",
-    "link": "https://openai.com/index/economic-impacts",
-    "description": "Call for expressions of interest to study the economic impacts of large language models.",
+    "title": "Lessons learned on language model safety and misuse",
+    "link": "https://openai.com/index/language-model-safety-and-misuse",
+    "description": "We describe our latest thinking in the hope of helping other AI developers address safety and misuse of deployed models.",
     "published": "Thu, 03 Mar 2022 08:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -9604,16 +9618,16 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Report from the OpenAI hackathon",
-    "link": "https://openai.com/index/hackathon-follow-up",
-    "description": "On March 3rd, we hosted our first hackathon with 100 members of the artificial intelligence community.",
+    "title": "Improving GANs using optimal transport",
+    "link": "https://openai.com/index/improving-gans-using-optimal-transport",
+    "description": "",
     "published": "Thu, 15 Mar 2018 07:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
-    "title": "Improving GANs using optimal transport",
-    "link": "https://openai.com/index/improving-gans-using-optimal-transport",
-    "description": "",
+    "title": "Report from the OpenAI hackathon",
+    "link": "https://openai.com/index/hackathon-follow-up",
+    "description": "On March 3rd, we hosted our first hackathon with 100 members of the artificial intelligence community.",
     "published": "Thu, 15 Mar 2018 07:00:00 GMT",
     "source": "OpenAI Blog"
   },
@@ -9646,16 +9660,16 @@
     "source": "OpenAI Blog"
   },
   {
-    "title": "Ingredients for robotics research",
-    "link": "https://openai.com/index/ingredients-for-robotics-research",
-    "description": "We’re releasing eight simulated robotics environments and a Baselines implementation of Hindsight Experience Replay, all developed for our research over the past year. We’ve used these environments to train models which work on physical robots. We’re also releasing a set of requests for robotics research.",
+    "title": "Multi-Goal Reinforcement Learning: Challenging robotics environments and request for research",
+    "link": "https://openai.com/index/multi-goal-reinforcement-learning",
+    "description": "",
     "published": "Mon, 26 Feb 2018 08:00:00 GMT",
     "source": "OpenAI Blog"
   },
   {
-    "title": "Multi-Goal Reinforcement Learning: Challenging robotics environments and request for research",
-    "link": "https://openai.com/index/multi-goal-reinforcement-learning",
-    "description": "",
+    "title": "Ingredients for robotics research",
+    "link": "https://openai.com/index/ingredients-for-robotics-research",
+    "description": "We’re releasing eight simulated robotics environments and a Baselines implementation of Hindsight Experience Replay, all developed for our research over the past year. We’ve used these environments to train models which work on physical robots. We’re also releasing a set of requests for robotics research.",
     "published": "Mon, 26 Feb 2018 08:00:00 GMT",
     "source": "OpenAI Blog"
   },

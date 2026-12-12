@@ -1,9 +1,30 @@
 [
   {
+    "title": "langchain-openai==1.8.9",
+    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.9",
+    "description": "Changes since langchain-openai==1.8.8 test(openai): pin test_tool_use to Chat Completions ( #42427 ) test(openai): replace retired gpt-5-nano integration model ( #42426 ) release(openai): 1.8.9 ( #42424 ) chore(core): bump LangSmith and LangGraph SDK minimums ( #42383 ) feat(openai): require a finish signal by default on OpenAI's own API ( #42351 )",
+    "published": "2026-12-12T00:52:06Z",
+    "source": "LangChain Releases"
+  },
+  {
     "title": "langchain-mistralai==1.2.1",
     "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-mistralai%3D%3D1.2.1",
     "description": "Changes since langchain-mistralai==1.2.0 release(mistralai): 1.2.1 ( #42402 ) fix(mistralai): merge streamed tool call deltas at index 0 ( #42399 ) chore(core): bump LangSmith and LangGraph SDK minimums ( #42383 ) chore(deps): bump filelock from 4.2.5 to 4.3.0 in /libs/partners/mistralai ( #42308 ) refactor: cleanups after Python 3.10 removal ( #41860 ) chore(model-profiles): refresh model profile data ( #42259 ) chore(model-profiles): refresh model profile data ( #42230 ) chore(model-profiles):",
     "published": "2026-12-11T15:17:22Z",
+    "source": "LangChain Releases"
+  },
+  {
+    "title": "langchain-fireworks==1.8.1",
+    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.1",
+    "description": "Changes since langchain-fireworks==1.8.0 release(fireworks): 1.8.1 ( #42425 ) chore(model-profiles): refresh model profile data ( #42395 ) chore(model-profiles): refresh model profile data ( #42374 ) chore(core): bump LangSmith and LangGraph SDK minimums ( #42383 ) feat(fireworks): require a finish signal by default ( #42352 ) chore(model-profiles): refresh model profile data ( #42282 ) refactor: cleanups after Python 3.10 removal ( #41860 ) chore(model-profiles): refresh model profile data ( #4",
+    "published": "2026-12-11T23:18:19Z",
+    "source": "LangChain Releases"
+  },
+  {
+    "title": "langchain-anthropic==1.9.1",
+    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.1",
+    "description": "Changes since langchain-anthropic==1.9.0 release(anthropic): 1.9.1 ( #42423 ) chore(core): bump LangSmith and LangGraph SDK minimums ( #42383 ) feat(anthropic): require a finish signal by default on Anthropic's own API ( #42365 )",
+    "published": "2026-12-11T23:08:01Z",
     "source": "LangChain Releases"
   },
   {
@@ -46,27 +67,6 @@
     "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.8",
     "description": "Changes since langchain-openai==1.8.7 release(openai): 1.8.8 ( #42313 ) fix(openai): send strict: false on Responses tools when strict is unset ( #42311 )",
     "published": "2026-12-07T18:27:39Z",
-    "source": "LangChain Releases"
-  },
-  {
-    "title": "langchain-core==1.9.2",
-    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.2",
-    "description": "Changes since langchain-core==1.9.1 release(core): 1.9.2 ( #42297 ) test(core): wait for every batch run to end in the abatch cancellation test ( #42298 ) fix(core): end chat model runs when ainvoke is cancelled ( #42294 )",
-    "published": "2026-12-07T02:05:34Z",
-    "source": "LangChain Releases"
-  },
-  {
-    "title": "langchain-openai==1.8.7",
-    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.7",
-    "description": "Changes since langchain-openai==1.8.6 release(openai): 1.8.7 ( #42275 ) fix(openai): bound stream open wait with stream_chunk_timeout ( #42252 ) refactor: cleanups after Python 3.10 removal ( #41860 )",
-    "published": "2026-12-04T21:18:45Z",
-    "source": "LangChain Releases"
-  },
-  {
-    "title": "langchain-core==1.9.1",
-    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.1",
-    "description": "Changes since langchain-core==1.9.0 release(core): 1.9.1 ( #42274 ) fix(core): compare RemoveMessage target ids ( #42273 ) refactor: cleanups after Python 3.10 removal ( #41860 ) feat(core): send explicit cancelled/interrupted run status from tracer ( #41785 )",
-    "published": "2026-12-04T21:00:22Z",
     "source": "LangChain Releases"
   }
 ]

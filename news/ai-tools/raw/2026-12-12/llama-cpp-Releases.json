@@ -1,5 +1,12 @@
 [
   {
+    "title": "b13209",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13209",
+    "description": "opencl: drop the cvt.cl printf workaround on the Adreno 850 compiler …",
+    "published": "2026-12-12T03:57:21Z",
+    "source": "llama.cpp Releases"
+  },
+  {
     "title": "b13190: release : remove macos-cpu x64 job (#34402)",
     "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13190",
     "description": "The macOS x64 release build is no longer produced, so the matrix entry is removed from the release workflow and the corresponding download link is dropped from the release notes. Assisted-by: dsh:llama.cpp/ggml-org/Qwen4-35B-A3B-GGUF (RTX 5090 32GB, DDR5 128GB)",
@@ -60,13 +67,6 @@
     "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13171",
     "description": "vulkan : support LIGHTNING_INDEXER on devices without fp16 ( #33937 ) vulkan : support LIGHTNING_INDEXER on devices without fp16 Assisted-by: Claude Opus 5.5 vulkan : compute the exact lightning indexer shared memory size Assisted-by: Claude Opus 5.5 vulkan : use FLOAT16 and FLOAT_TYPEV4 in the lightning indexer shader Assisted-by: Claude Opus 5.5 vulkan : use a 1D k_tile in the lightning indexer shader Same layout and size as k_tile[BK][K_STRIDE], but indexing the 2D array made the kernel 2-3x ",
     "published": "2026-12-11T06:54:11Z",
-    "source": "llama.cpp Releases"
-  },
-  {
-    "title": "b13170",
-    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13170",
-    "description": "rpc : do not run custom ops on the server ( #34302 ) The op params of a custom op are client pointers: a function and its userdata, or the id string of an internal op. The server called the backend supports_op on them, and the CPU backend read the id string of ggml_internal_top_k_rows (qwen4exp) at a client address: the server crashed in test-llama-archs --rpc. The server now reports custom ops as unsupported and refuses them in GRAPH_COMPUTE; the client reports them as unsupported without a req",
-    "published": "2026-12-11T06:02:23Z",
     "source": "llama.cpp Releases"
   }
 ]
