@@ -1,0 +1,72 @@
+[
+  {
+    "title": "b13235",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13235",
+    "description": "hexagon: support for GGML_HEXAGON_STUB build for testing host-side of…",
+    "published": "2026-12-13T02:39:20Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13209",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13209",
+    "description": "opencl: drop the cvt.cl printf workaround on the Adreno 850 compiler …",
+    "published": "2026-12-12T03:57:21Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13190: release : remove macos-cpu x64 job (#34402)",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13190",
+    "description": "The macOS x64 release build is no longer produced, so the matrix entry is removed from the release workflow and the corresponding download link is dropped from the release notes. Assisted-by: dsh:llama.cpp/ggml-org/Qwen4-35B-A3B-GGUF (RTX 5090 32GB, DDR5 128GB)",
+    "published": "2026-12-11T11:33:09Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13186",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13186",
+    "description": "opencl: bug fix, do not fuse the q4_K gate/up GLU when its output ove…",
+    "published": "2026-12-11T00:51:42Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13178: model: add Dspark Spark2.5 support (#34316)",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13178",
+    "description": "update for #32016 Signed-off-by: Septend-fun 916953947@qq.com fix in Spark2.5 draft support Signed-off-by: Septend-fun 916953947@qq.com convert rope params name simplify spark2.5 judgement add spark draft convert refactor & fix for Spark DSpark rebase & fix fix formating issue Signed-off-by: Septend-fun 916953947@qq.com Co-authored-by: Septend-fun 916953947@qq.com",
+    "published": "2026-12-10T17:23:13Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13177: server: add service mode, control endpoint via .sock (#31489)",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13177",
+    "description": "server: add service mode, control endpoint via .sock server: build with path.string() and type the service test helpers server: hold a file lock for the service instead of trusting its pid app: unbuffer the detached service output, MSVC rejects _IOLBF server: skip the service tests on Windows, Python has no AF_UNIX server: make the service socket path absolute and check its length service.json kept --service-sock as given, so with a relative path 'llama service status' and 'stop' failed from any",
+    "published": "2026-12-10T17:19:22Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13176: vulkan : fix scalar flash attention for narrow KV tiles (#33779)",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13176",
+    "description": "Assisted-by: Codex",
+    "published": "2026-12-10T16:09:48Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13174: dflash : load and apply optional attention biases (#34254)",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13174",
+    "description": "Assisted-by: Gemini",
+    "published": "2026-12-10T14:59:41Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13173: ggml-zdnn: tile flash attention kv by nnpa_max_dim_idx_size (#34118)",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13173",
+    "description": "Signed-off-by: Aaron Teo aaron.teo1@ibm.com",
+    "published": "2026-12-10T13:36:32Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13172: model : rename Kolibri to Bienenelfe (#34301)",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13172",
+    "description": "Rename Kolibri model to Bienenelfe Model needs to be renamed because of legal reasons. The official vLLM plugin and currently also being renamed in HF Transformers. This change is backward compatible, the ols LLM_ARCH_KOLIBRI1 is still accepted, but all internal names are changed to Bienenelfe. ci: Fix model arch order ci: Only test Bienenelfe-1 model",
+    "published": "2026-12-10T13:30:27Z",
+    "source": "llama.cpp Releases"
+  }
+]
