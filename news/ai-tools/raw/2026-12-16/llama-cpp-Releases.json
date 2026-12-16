@@ -1,0 +1,72 @@
+[
+  {
+    "title": "v1.2.0",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0",
+    "description": "Overview llama.cpp v1.2.0 adds clef-2, Cohere Transcribe 2.0, NVIDIA Nemotron 3.5 Decision 8B BF16 and DSpark drafts for Spark 2.5, renames Kolibri to Bienenelfe, and extends the MoE cache with in-graph expert lookup, pipelined direct I/O and reuse of the prefill scratch space during decode. It shares a draft context's compute buffers with its target, adds llama-server service mode with a .sock control endpoint and llama service , adds --no-chat-input-special and /models/unload?wait=1 , moves mu",
+    "published": "2026-12-16T10:53:20Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13370",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13370",
+    "description": "moe-cache : deduplicate physical expert banks across looped MoE layer…",
+    "published": "2026-12-16T11:13:17Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13369",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13369",
+    "description": "vulkan: dispatch the fused snake over an element grid ( #34678 ) vulkan: dispatch the fused snake over an element grid The fused snake kernel dispatched {ne0, ne1, 1} with a local size of 256 along x, which binds the channel count to maxComputeWorkGroupCount[1] and the row length to 256 times maxComputeWorkGroupCount[0]. A tensor past either bound hits the assert of ggml_vk_dispatch_pipeline. The shader indexes the elements flat, on the 512 x 512 grid of the row ops, and reads the channel with f",
+    "published": "2026-12-16T11:38:27Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13368",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13368",
+    "description": "llama.cpp : bump version to 1.2.0 ( #34894 ) llama.cpp : bump version to 1.2.0 authors : update Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/82175942 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8",
+    "published": "2026-12-16T10:58:37Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13367",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13367",
+    "description": "sync : ggml",
+    "published": "2026-12-16T10:03:30Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13364",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13364",
+    "description": "vulkan : stage K/V in shared memory for scalar flash attention on Honeykrisp ( #34428 ) Apple GPUs on Asahi Linux (Honeykrisp) only offer 8x8x8 cooperative matrices, so flash attention takes the scalar path. With row_split 4 (head size above 64, at least 4 rows) that path is limited by the K/V loads from the buffer. On Honeykrisp, stage K/V in shared memory in that case, and for full 16-row blocks use 8 subgroups (256 threads). Both are only kept if the shared memory still fits. Head sizes up to",
+    "published": "2026-12-16T10:25:25Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13363",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13363",
+    "description": "metal : support BF16 dst_type for im2col ( #34283 ) Instantiate kernel_im2col/kernel_im2col_ext with bfloat (guarded by GGML_METAL_HAS_BF16) and accept GGML_TYPE_BF16 in supports_op and the pipeline assert. Add a CPU BF16 reference so test-backend-ops can compare, plus BF16 dst test cases covering both kernels. Assisted-by: dsh:llama.cpp/ggml-org/Qwen4-35B-A3B-GGUF (RTX 5090 32GB, DDR5 128GB) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/82148634 mac",
+    "published": "2026-12-16T10:05:33Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13362",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13362",
+    "description": "ggml : BF16 for SSM_CONV and the q, k, v of GATED_DELTA_NET (CPU, CUDA) ( #34215 ) ggml : BF16 for SSM_CONV and the q, k, v of GATED_DELTA_NET (CPU, CUDA) ggml : SSM_CONV result type follows the input (F16 keeps F32), OpenVINO rejects BF16 GDN through the native-state check, asserts ggml : SSM_CONV result takes the type of sx for every type, GDN test casts q and k before the layouts Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/82141519 macOS/iOS: ma",
+    "published": "2026-12-16T09:49:50Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13361",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13361",
+    "description": "cuda : fuse a BF16 residual into MMVQ/MMVF ( #33381 ) cuda : fuse a BF16 residual into MMVQ/MMVF cuda : read a BF16 bias through x_bias with a runtime type check, drop x_res Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/82055838 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zD",
+    "published": "2026-12-16T06:05:21Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13360",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13360",
+    "description": "sycl : share the ESIMD dequant GEMM k loop as grouped_gemm_core ( #32733 ) Co-authored-by: cwriter cwriter@localhost Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/82031543 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 ",
+    "published": "2026-12-16T04:39:39Z",
+    "source": "llama.cpp Releases"
+  }
+]
