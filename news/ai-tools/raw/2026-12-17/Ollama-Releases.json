@@ -1,0 +1,72 @@
+[
+  {
+    "title": "v0.40.23",
+    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.23",
+    "description": "Nemotron 3.5 Decision 8B NVIDIA's nemotron-3.5-decision is now supported locally in Ollama. It is NVIDIA's first open decision model. It takes text and returns choices, yes/no probabilities and scores for the questions you supply. It is a 7.2 GB download. ollama run nemotron-3.5-decision \"Our checkout is down.\" --ask \"Is this urgent?\" Clef 2 Cloudflare's clef-2 is now supported locally in Ollama. It is a multimodal decision model built on Qwen4-35B-A3B. It reads text, JSON and images, and return",
+    "published": "2026-12-17T04:25:36Z",
+    "source": "Ollama Releases"
+  },
+  {
+    "title": "v0.40.23-rc4: mlxrunner: bypass the file cache for near-capacity Metal loads (#20593)",
+    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc4",
+    "description": "Loading weights can retain the same data in the filesystem cache and in MLX buffers. Near capacity, the extra copy can drive macOS into memory compression before inference starts. Use the Metal working-set limit and host memory headroom to select aligned uncached reads for large weight blobs. Use buffered reads when the estimated budget can cover both copies.",
+    "published": "2026-12-16T20:31:46Z",
+    "source": "Ollama Releases"
+  },
+  {
+    "title": "v0.40.23-rc3: mlx: add GLM 5.3 and 5.3 Flash support (#20439)",
+    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc3",
+    "description": "api: preserve nested tool argument order Preserve nested JSON object order when tool arguments are decoded, edited, and replayed in history. Found while testing inkling-2-mini, where ordering affects publisher-compatible prompts. Retain mutable values and existing scalar/error semantics. Add SDK replay, llama-server, parser/renderer, and fuzz coverage. Nested decoding now takes a second traversal; end-to-end testing found no TTFT, completion-time, or TPS regression. (cherry picked from commit 7c",
+    "published": "2026-12-16T19:56:31Z",
+    "source": "Ollama Releases"
+  },
+  {
+    "title": "v0.40.23-rc2: ci: install Windows dependencies from the runner temp dir (#20565)",
+    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc2",
+    "description": "ci: install Windows dependencies from the runner temp dir Windows refuses to delete a file that a lingering installer child still has open, which flaked the Windows build on its cleanup step. Download to $env:RUNNER_TEMP instead and leave the file for the runner to discard. ci: export release payloads with the tar exporter The local exporter deadlocks on large trees ( moby/buildkit#2950 , tonistiigi/fsutil#282 ): the amd64 archive stalls at \"copying files\" with no progress and no error. The tar ",
+    "published": "2026-12-16T06:11:28Z",
+    "source": "Ollama Releases"
+  },
+  {
+    "title": "v0.40.23-rc1: mlx: add Nemotron 3.5 Decision 8B support (#20553)",
+    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc1",
+    "description": "Score each System One question with a bidirectional Ministral read and use the checkpoint's label tokens. Reuse Llama weights and MLP layers without changing causal Llama attention or its cache behavior. Import the decision metadata and trained template for BF16 and mixed NVFP4 checkpoints. Preserve scalar-scaled E4M3 weights as MXFP8 with unit group scales and the original per-tensor multiplier.",
+    "published": "2026-12-16T04:13:44Z",
+    "source": "Ollama Releases"
+  },
+  {
+    "title": "v0.40.23-rc0",
+    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0",
+    "description": "llama.cpp: version bump b13269 ( #20489 )",
+    "published": "2026-12-14T19:57:38Z",
+    "source": "Ollama Releases"
+  },
+  {
+    "title": "v0.40.22",
+    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
+    "description": "Conversation paging Ollama's MLX runtime now pages inactive conversations to disk and restores them when you come back. Returning to a long chat after the model was unloaded, another model was used, or Ollama restarted, picks up from the last saved checkpoint instead of reprocessing the prompt. Paging is automatic and bounded: unused conversations expire after 24 hours and can use up to 10% of the filesystem, while Ollama keeps at least 5% of the disk free. To change the size, expiration, or loc",
+    "published": "2026-12-11T15:53:01Z",
+    "source": "Ollama Releases"
+  },
+  {
+    "title": "v0.40.22-rc2: mlx: expire unused disk caches and clarify disk limits (#20323)",
+    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc2",
+    "description": "mlx: expire unused disk caches and clarify disk limits Expire unused disk checkpoints after 24 hours by default, configurable with OLLAMA_KV_CACHE_DISK_TTL. Clean up at startup, on model loads and unloads, and every five minutes. Stop cleanup during server shutdown. Refine the size setting to OLLAMA_KV_CACHE_DISK_SIZE and accept byte counts or human-readable units. address comments address comments address comments",
+    "published": "2026-12-10T23:47:56Z",
+    "source": "Ollama Releases"
+  },
+  {
+    "title": "v0.40.22-rc1: openai: keep assistant text in responses with tool calls (#20182)",
+    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1",
+    "description": "openai: keep assistant text in responses with tool calls /v1/responses left out the text of any turn with tool calls. ToResponse built a message item only when there were no tool calls, and the stream converter handled text only until the first tool call, and never from a chunk that also had tool calls. Clients lost what the model said around the calls, and the streamed and non-streamed responses disagreed. Handle a chunk's text before its tool calls, which close the message item, and start a ne",
+    "published": "2026-12-08T04:56:11Z",
+    "source": "Ollama Releases"
+  },
+  {
+    "title": "v0.40.22-rc0",
+    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0",
+    "description": "llm: give EmbeddingGemma 2 images the reference 280-token budget ( #20 …",
+    "published": "2026-12-04T23:15:13Z",
+    "source": "Ollama Releases"
+  }
+]

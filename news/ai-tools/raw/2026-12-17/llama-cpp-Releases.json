@@ -1,0 +1,72 @@
+[
+  {
+    "title": "b13409",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13409",
+    "description": "sycl: bring scalar transpose to SYCL ( #34236 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/82663457 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libr",
+    "published": "2026-12-17T05:28:33Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13408",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13408",
+    "description": "sycl: support ggml_internal_top_k_rows ( #34569 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/82653791 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 li",
+    "published": "2026-12-17T04:52:14Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13407",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13407",
+    "description": "opencl: turn on the X2E-only defaults that also help Adreno A8X ( #34528 ) opencl: allow the cooperative-k dp4a GEMM on the Adreno 850 The cooperative-k dp4a small-batch GEMM was disabled for the E17 compiler (Adreno 850) with no override. With the current 850 driver (0891.17.1, compiler E17.52.10.18) MUL_MAT passes 2581/2581 with it enabled, and llama-bench on Llama-3.2-3B Q4_0 / Q4_K_M is unchanged (within 0.3%). GGML_OPENCL_COOPK_DP4A=0 still turns it off. opencl: default the dense dp4a prefi",
+    "published": "2026-12-17T03:59:34Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13406",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13406",
+    "description": "server : prefer localhost in the printed URL for 127.0.0.1 ( #34847 ) server : prefer localhost in the printed URL for 127.0.0.1 server : prefer localhost for ::1, log each URL once Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/82633308 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s",
+    "published": "2026-12-17T03:41:09Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "v1.2.0",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0",
+    "description": "Overview llama.cpp v1.2.0 adds clef-2, Cohere Transcribe 2.0, NVIDIA Nemotron 3.5 Decision 8B BF16 and DSpark drafts for Spark 2.5, renames Kolibri to Bienenelfe, and extends the MoE cache with in-graph expert lookup, pipelined direct I/O and reuse of the prefill scratch space during decode. It shares a draft context's compute buffers with its target, adds llama-server service mode with a .sock control endpoint and llama service , adds --no-chat-input-special and /models/unload?wait=1 , moves mu",
+    "published": "2026-12-16T10:53:20Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13405",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13405",
+    "description": "opencl : fix divergent barriers in MoE GEMV kernels ( #34773 ) keep work-items for padded rows in the reduction so the entire work-group reaches the barrier skip their input reads and output stores. Assisted-by: Codex Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/82627671 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubu",
+    "published": "2026-12-17T03:23:00Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13404",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13404",
+    "description": "mtmd : fix reallocs on very thin images (minicpm-v, nemotron omni, lfm2) ( #34952 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/82622333 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries U",
+    "published": "2026-12-17T03:04:59Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13403",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13403",
+    "description": "opencl: release events ( #34781 ) these events are created but never released Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/82617733 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu ",
+    "published": "2026-12-17T02:50:00Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13401",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13401",
+    "description": "mtmd : fix remaining reallocs (kimi k2.5/k3.1, granite4 vision, deepseek-ocr) ( #34947 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/82610533 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 librar",
+    "published": "2026-12-17T02:29:26Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13400",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13400",
+    "description": "opencl: fetch the Adreno binary kernel library for Android on ARM64 ( #34530 ) opencl: fetch the Adreno binary kernel library for Android on ARM64 too The configure-time fetch of the Adreno binary kernel library only covered Windows on ARM64. Qualcomm now publishes an Android ARM64 build (libadreno-opencl-kernels.so, Adreno 840 and 850), so pick the package per platform: same SHA256-checked download, the library and its license are copied next to the executables, and installed to lib on Android.",
+    "published": "2026-12-17T02:09:44Z",
+    "source": "llama.cpp Releases"
+  }
+]
