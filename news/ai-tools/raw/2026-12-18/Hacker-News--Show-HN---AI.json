@@ -1,0 +1,142 @@
+[
+  {
+    "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+    "link": "https://github.com/web-casa/divemakeup",
+    "description": "Article URL: https://github.com/web-casa/divemakeup Comments URL: https://news.ycombinator.com/item?id=50947359 Points: 13 # Comments: 1",
+    "published": "Fri, 18 Dec 2026 05:30:04 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "The Hacker News community in your city",
+    "link": "https://meet.hn",
+    "description": "Previously: Show HN: Meet.hn – Meet the Hacker News community in your city - https://news.ycombinator.com/item?id=41539125 - Sept 2024 (372 comments) Comments URL: https://news.ycombinator.com/item?id=50947153 Points: 81 # Comments: 25",
+    "published": "Fri, 18 Dec 2026 04:55:30 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+    "link": "https://www.gr.inc/releases/relic",
+    "description": "Article URL: https://www.gr.inc/releases/relic Comments URL: https://news.ycombinator.com/item?id=50946994 Points: 14 # Comments: 5",
+    "published": "Fri, 18 Dec 2026 04:32:10 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+    "link": "https://arxiv.org/abs/2612.26424",
+    "description": "Article URL: https://arxiv.org/abs/2612.26424 Comments URL: https://news.ycombinator.com/item?id=50946331 Points: 42 # Comments: 9",
+    "published": "Fri, 18 Dec 2026 02:53:49 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "GCC, Clang and Rust string sorting is quadratically slow",
+    "link": "https://github.com/tczajka/slow-sort",
+    "description": "Article URL: https://github.com/tczajka/slow-sort Comments URL: https://news.ycombinator.com/item?id=50946046 Points: 26 # Comments: 8",
+    "published": "Fri, 18 Dec 2026 02:14:33 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Mathocalypse Tracker",
+    "link": "https://defensesindepth.bio/mathocalypse-tracker/",
+    "description": "Article URL: https://defensesindepth.bio/mathocalypse-tracker/ Comments URL: https://news.ycombinator.com/item?id=50945279 Points: 118 # Comments: 87",
+    "published": "Fri, 18 Dec 2026 00:33:39 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Π1: Expanding the Horizon of Physical Autonomy",
+    "link": "https://www.pi.website/blog/pi1",
+    "description": "Article URL: https://www.pi.website/blog/pi1 Comments URL: https://news.ycombinator.com/item?id=50945268 Points: 85 # Comments: 21",
+    "published": "Fri, 18 Dec 2026 00:32:18 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+    "link": "https://github.com/FedNazar/KittenRed",
+    "description": "Article URL: https://github.com/FedNazar/KittenRed Comments URL: https://news.ycombinator.com/item?id=50944081 Points: 65 # Comments: 17",
+    "published": "Thu, 17 Dec 2026 22:46:15 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
+    "link": "https://www.workatastartup.com/jobs/131519",
+    "description": "Article URL: https://www.workatastartup.com/jobs/131519 Comments URL: https://news.ycombinator.com/item?id=50942629 Points: 0 # Comments: 0",
+    "published": "Thu, 17 Dec 2026 21:00:10 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Keycloak authentication bypass/account takeover vulnerability",
+    "link": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+    "description": "https://cert.europa.eu/publications/security-advisories/2026... Comments URL: https://news.ycombinator.com/item?id=50942394 Points: 328 # Comments: 98",
+    "published": "Thu, 17 Dec 2026 20:44:55 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Magnolia, a free post-quantum CA operated in Europe",
+    "link": "https://blog.magnolia-ca.eu/hello/",
+    "description": "Article URL: https://blog.magnolia-ca.eu/hello/ Comments URL: https://news.ycombinator.com/item?id=50942178 Points: 234 # Comments: 35",
+    "published": "Thu, 17 Dec 2026 20:30:57 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+    "link": "https://whiteboard.build/",
+    "description": "Hello, we're the co-founders of Whiteboard, a tool which turns pull requests into visually rich, interactive RFCs. It's similar to internal code review tools at Anthropic [1]. Each Whiteboard starts with videos and diagrams focusing on software architecture. You can click each diagram to zoom down to the actual line-by-line diff, like you might do on a map. Since it's quite a visual tool, our website has a bunch of examples you can peruse: https://whiteboard.build . We built Whiteboard for ourse",
+    "published": "Thu, 17 Dec 2026 19:35:30 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Mojo v1.3.0",
+    "link": "https://mojolang.org/releases/v1.3.0/",
+    "description": "Article URL: https://mojolang.org/releases/v1.3.0/ Comments URL: https://news.ycombinator.com/item?id=50940786 Points: 127 # Comments: 44",
+    "published": "Thu, 17 Dec 2026 19:02:31 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Mistral 5 Nano and Flash",
+    "link": "https://mistral.ai/news/mistral-5/",
+    "description": "Article URL: https://mistral.ai/news/mistral-5/ Comments URL: https://news.ycombinator.com/item?id=50940325 Points: 1182 # Comments: 315",
+    "published": "Thu, 17 Dec 2026 18:33:57 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "1Password autofill leaked name, email and partial card numbers",
+    "link": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+    "description": "Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak Comments URL: https://news.ycombinator.com/item?id=50939439 Points: 409 # Comments: 200",
+    "published": "Thu, 17 Dec 2026 17:43:42 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Claude Conjectures",
+    "link": "https://www.anthropic.com/conjectures",
+    "description": "Article URL: https://www.anthropic.com/conjectures Comments URL: https://news.ycombinator.com/item?id=50938868 Points: 553 # Comments: 325",
+    "published": "Thu, 17 Dec 2026 17:05:34 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Goodbye Electron: Native desktop and web on Rune",
+    "link": "https://opencode.ai/changelog/v2.6.0",
+    "description": "Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 887 # Comments: 516",
+    "published": "Thu, 17 Dec 2026 15:01:06 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Bill C-22's passage is a generational mistake",
+    "link": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+    "description": "See also https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-s... Related ongoing threads: Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving - https://news.ycombinator.com/item?id=50927980 Windscribe Is Leaving Canada - https://news.ycombinator.com/item?id=50926931 Comments URL: https://news.ycombinator.com/item?id=50936183 Points: 1409 # Comments: 391",
+    "published": "Thu, 17 Dec 2026 14:24:52 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+    "link": "https://news.ycombinator.com/item?id=50936177",
+    "description": "Hey, Long time lurker here. I simply don't know where to ask for advice. My company's billing email, where ALL subscriptions and bills land, got disabled out of the blue by google. I can't login because of the broken SMS loop so I can't appeal. Called google one from my recovery email and it didn't work. Already filed a BBB complaint but they give me copy paste answers to use the recovery tool. I cannot access multiple accounts that I accessed through oauth (foolish, I know, but I never expected",
+    "published": "Thu, 17 Dec 2026 14:24:41 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+    "link": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+    "description": "Article URL: https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp Comments URL: https://news.ycombinator.com/item?id=50936130 Points: 235 # Comments: 100",
+    "published": "Thu, 17 Dec 2026 14:22:02 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  }
+]

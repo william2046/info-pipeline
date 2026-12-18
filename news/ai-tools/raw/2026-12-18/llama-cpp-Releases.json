@@ -1,0 +1,72 @@
+[
+  {
+    "title": "b13451: opencl : add CONV_3D support (#32210)",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13451",
+    "description": "ggml-opencl : add generic CONV_3D Assisted-by: OpenCode ggml-opencl : use 64-bit CONV_3D indices Assisted-by: OpenCode ggml-opencl : clarify CONV_3D index casts Make conversions explicit for static analysis. No functional change. Assisted-by: OpenCode opencl: respect CONV_3D tensor strides and signed padding Assisted-by: Codex opencl: format Assisted-by: Codex Co-authored-by: Li He lih@qti.qualcomm.com",
+    "published": "2026-12-18T06:00:03Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13450",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13450",
+    "description": "CUDA: split gate and up weight reads for small-k MMVQ ( #33019 )",
+    "published": "2026-12-18T05:16:32Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13449: sycl: Delay recording graph until it is likely to pay off (#34145)",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13449",
+    "description": "Signed-off-by: Todd Malsbary todd.malsbary@intel.com",
+    "published": "2026-12-18T02:12:44Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13448",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13448",
+    "description": "model : support built-in MTP for NemoChonk ( #35052 )",
+    "published": "2026-12-18T00:21:20Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13447: qwen4exp : reject PLE metadata with overlapping head ranges (#34916)",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13447",
+    "description": "A GGUF with PLE integers rounded during conversion (e.g. through bf16) passes the row-count check but makes heads read each other's rows. Fail at load time instead of running with degraded quality. Assisted-by: Claude Opus 5.5",
+    "published": "2026-12-17T23:58:35Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13446: app: llama serve now uses service mode (#34350)",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13446",
+    "description": "app: llama serve now uses service mode nits from 34328 nits: shorter msg app: llama serve waits for the unload on Ctrl+C app, server: llama serve holds its model through the log stream Proposal on top of the service mode, to discuss; revert if it does not fit. A terminal now holds its model through the log stream it follows (GET /service/logs?follow=1&lease=1). When the last stream of a model closes, whatever the reason (Ctrl+C, SIGHUP, kill -9, lost SSH session), the service unloads it, so a mo",
+    "published": "2026-12-17T23:34:08Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13445: server: allow shared-prefix prompt across slots (#32358)",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13445",
+    "description": "server: allow shared-prefix prompt across slots ability to \"mark split point\" for shared-prefix prompts server : reuse checkpoints from slots past the shared prefix server : test prompt sharing with multi-turn conversations llama : read KV rows in position order for single-sequence slices server : require KV rows and an active donor task for prompt sharing server : require a gain of 256 tokens for prompt sharing server : check prompt sharing logs after the first request",
+    "published": "2026-12-17T23:19:45Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13442: mtmd : use BF16 accumulation in the pixtral graph (#34436)",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13442",
+    "description": "Assisted-by: Claude",
+    "published": "2026-12-17T20:29:46Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13441: chat : respect string tool arguments in the autoparser analysis (#34927)",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13441",
+    "description": "chat : respect string tool arguments in the autoparser Assisted-by: Codex chat : move string arguments conversion to the autoparser probes Co-authored-by: Alde Rojas hello@alde.dev",
+    "published": "2026-12-17T19:55:35Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13438",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13438",
+    "description": "server: realtime text deltas hold back an incomplete UTF-8 character …",
+    "published": "2026-12-17T16:16:24Z",
+    "source": "llama.cpp Releases"
+  }
+]
