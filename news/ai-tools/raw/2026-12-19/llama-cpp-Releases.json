@@ -1,0 +1,72 @@
+[
+  {
+    "title": "b13499",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13499",
+    "description": "models : apply the attention output gate to the strided view, drop th…",
+    "published": "2026-12-19T02:58:51Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13496: mtmd : write the video buffer to ffmpeg in chunks (#34199)",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13496",
+    "description": "mtmd : write the video buffer to ffmpeg in chunks A single fwrite of 4 GiB or more fails on Windows without writing anything, so ffprobe got an empty stream and videos over 4 GiB sent as a buffer could not be loaded. Write the buffer in 16 MiB chunks and stop on a short write, which also covers the reader exiting early. Fixes #34006 Assisted-by: Claude Opus 5.5 mtmd : write the video in chunks only on Windows Only the Windows C runtime fails on a single fwrite of 4 GiB or more. Keep the single f",
+    "published": "2026-12-18T22:46:02Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13495",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13495",
+    "description": "vocab : replace std::regex with a dedicated pre-tokenizer regex engin…",
+    "published": "2026-12-18T22:27:55Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13494",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13494",
+    "description": "webgpu : enable tuning wg_size for MMVQ path ( #33423 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/83779821 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 1",
+    "published": "2026-12-19T02:33:53Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13493: sycl : support add() ut for f16_fp32 to fix the ut crash (#34567)",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13493",
+    "description": "Co-authored-by: Neo na@example.com",
+    "published": "2026-12-18T22:20:40Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13492",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13492",
+    "description": "sycl : add to support bf16 in GEMV and support permuted tensors of fp16 and bf16 ( #34671 ) Co-authored-by: Neo na@example.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/83771194 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) U",
+    "published": "2026-12-19T01:53:47Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13491",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13491",
+    "description": "add debug var GGML_SYCL_ENABLE_COMMU_FAST to disable commu_fast method in -sm tensor case ( #33609 ) Co-authored-by: Neo na@example.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/83768044 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (",
+    "published": "2026-12-19T01:39:00Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13490",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13490",
+    "description": "opencl: optimization and enhancement on dp4a MoE GEMMs, MoE on the Ad…",
+    "published": "2026-12-18T21:53:51Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13489",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13489",
+    "description": "model : support Glimmer 1.5 vision and video (mtmd + converter) ( #35153 ) Adds the muse-glimmer-1.5 projector type: row-major ij position encoding for images, and video support with exact pt=2 temporal patch embedding (v.patch_embd.weight and v.patch_embd.weight.1) plus pre-shuffle average pooling for video_compression_ratio, along with the matching GGUF converter updates. Requires an mmproj GGUF with clip.vision.projector_type = muse-glimmer-1.5. Co-authored-by: Ali Sol alisol@meta.com Website",
+    "published": "2026-12-19T01:08:15Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13487: release : disable Ubuntu ROCm and revert HIP compression (#35140)",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13487",
+    "description": "Assisted-by: dsh:llama.cpp/ggml-org/NemoChonk-Nano-95B-A7B-Preview-GGUF (MacBook, M5 Max, 128GB)",
+    "published": "2026-12-18T20:21:40Z",
+    "source": "llama.cpp Releases"
+  }
+]
