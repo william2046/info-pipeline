@@ -1,0 +1,72 @@
+[
+  {
+    "title": "b13537",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13537",
+    "description": "sycl: add pragma to suppress compiler warning ( #35186 )",
+    "published": "2026-12-20T01:31:52Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13527",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13527",
+    "description": "vulkan: avoid 8-bit vector pack/unpack, which miscompiles on multiple…",
+    "published": "2026-12-19T17:16:01Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13526",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13526",
+    "description": "CUDA: group the Q heads for the indexed bias in the mma FA kernel on Turing and newer ( #33995 ) CUDA: group the Q heads for the indexed bias in the mma FA kernel on Turing and newer CUDA: wrap padded Q heads with fastmodulo instead of copying the bias and sinks CUDA: pass ne12 and gqa_ratio to all FA kernels Revert \"CUDA: pass ne12 and gqa_ratio to all FA kernels\" CUDA: group the Q heads for the indexed bias on Volta and AMD too CUDA: compile only the 64-column bias tiles on Volta CUDA: wrap th",
+    "published": "2026-12-19T22:45:35Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13525",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13525",
+    "description": "ggml : fix 1 + erf cancellation in the exact GELU ( #35117 ) ggml : fix 1 + erf cancellation in the exact GELU Assisted-by: Claude Opus 5 ggml : take erfcf only in the cancelling tail erfcf costs 1.27x erff in this loop, which makes a FFN layer 10-13% slower on CPU. The cancellation only happens below x = -5.54, so take erfcf under a threshold and keep the current expression above it: same corrections, no measurable cost, since the branch is taken for fewer than one input in 10^7. Also factors t",
+    "published": "2026-12-19T19:37:59Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13524",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13524",
+    "description": "CUDA: MMQ re-quant of q2_k to q8_0 on load ( #35103 ) cuda: convert Q2_K to Q8_0 on load for MMQ MMA path hip: use ggml_hip_perm for Q2_K MMQ tile load to avoid scratch spills hip: always prefer MMQ for Q2_K on MFMA and WMMA cuda: optimize Q2_K to Q8_0 tile load with Q8.8 fixed-point, pow2 scale, and byte_perm cuda: document Q2_K to Q8_0 MMQ MMA tile load hip: use hipBLAS for Q2_K on CDNA when ne11 > 256 Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/",
+    "published": "2026-12-19T19:18:02Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13523",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13523",
+    "description": "vulkan: support MUL_MAT/MUL_MAT_ID with bfloat16 activations/dst and bfloat16 SET_ROWS ( #34878 ) vulkan: add mat-vec bfloat16 activation + output support support bfloat16 output for MUL_MAT and MUL_MAT_ID support bfloat16 activations in mmq support scaled matmul with bfloat16 output support BF16 activations for non-MMQ MUL_MAT_ID allow bfloat16 path without hardware support allow native bf16 conversions support BF16 SET_ROWS Website: https://llama.app Attestations: https://github.com/ggml-org/l",
+    "published": "2026-12-19T17:47:35Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13522",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13522",
+    "description": "vulkan: fused MoE expert kernels (gate+up, down + expert sum) ( #33745 ) vulkan: fused MoE expert kernels (gate+up, down + expert sum) New shader mul_mat_vec_moe.comp for MoE decode, for any weight type with dequantize4, with its own block layouts for q4_K, q5_K and q6_K: MOE_GATE_UP: the gate and up MUL_MAT_IDs and their GLU (optional ADD_ID biases) for up to 2 tokens, and the same for a dense FFN with n_ff <= n_embd, such as a shared expert. Not used where the regular mat-vec uses the int8 pat",
+    "published": "2026-12-19T17:23:30Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13521",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13521",
+    "description": "vulkan: capture and reuse command buffers ( #34011 ) vulkan: reuse recorded command buffers for repeated graphs Port of PR 24720 (command buffer reuse) onto current master. The second graph_compute of a graph is captured into reusable command buffers, and later calls with the same graph replay them. The graph is identified by its first node, with its uid as a fast path and a comparison of all node properties otherwise. Work recorded into the compute context before the graph (async input copies) ",
+    "published": "2026-12-19T17:02:04Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13520",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13520",
+    "description": "Vulkan : Fails the graph when device is lost instead of aborting ( #27183 ) Vulkan : Fails the graph when device is lost instead of aborting Assisted-by: Fable 5.2 on OpenCode vulkan : log the device loss only once Assisted-by: Fable 5.2 on OpenCode vulkan : handle device loss in the tensor-parallel all-reduce Assisted-by: Opus 5.5 on OpenCode Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/83946084 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Si",
+    "published": "2026-12-19T16:48:26Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13519",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13519",
+    "description": "model: avoid redundant SWA ggml_cont copies in inkling2 ( #35177 ) Signed-off-by: (っ◔◡◔)っ ♥ VARIEN ♥ webmaster@antimeme.io Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/83942362 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubunt",
+    "published": "2026-12-19T16:31:20Z",
+    "source": "llama.cpp Releases"
+  }
+]

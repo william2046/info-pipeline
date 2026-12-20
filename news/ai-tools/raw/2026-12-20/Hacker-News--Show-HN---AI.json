@@ -1,0 +1,142 @@
+[
+  {
+    "title": "AMD's Venice SoC: Navigating the Data Canals",
+    "link": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+    "description": "Article URL: https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data Comments URL: https://news.ycombinator.com/item?id=50973175 Points: 28 # Comments: 0",
+    "published": "Sun, 20 Dec 2026 03:36:13 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+    "link": "https://compute.cheap/models/deepseek-v4-1-flash",
+    "description": "Article URL: https://compute.cheap/models/deepseek-v4-1-flash Comments URL: https://news.ycombinator.com/item?id=50972876 Points: 152 # Comments: 63",
+    "published": "Sun, 20 Dec 2026 02:44:21 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+    "link": "https://github.com/gianklug/esp-dect",
+    "description": "Article URL: https://github.com/gianklug/esp-dect Comments URL: https://news.ycombinator.com/item?id=50972864 Points: 33 # Comments: 2",
+    "published": "Sun, 20 Dec 2026 02:43:03 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Claudnt: A chatbot that refuses every request",
+    "link": "https://www.daniellitt.com/research-preview/",
+    "description": "Article URL: https://www.daniellitt.com/research-preview/ Comments URL: https://news.ycombinator.com/item?id=50972693 Points: 208 # Comments: 41",
+    "published": "Sun, 20 Dec 2026 02:16:33 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+    "link": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+    "description": "https://github.com/openai/math/tree/82134501e62799757b9ca899... Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 173 # Comments: 140",
+    "published": "Sun, 20 Dec 2026 00:59:15 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Don't pay Claude API rates",
+    "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+    "description": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 617 # Comments: 285",
+    "published": "Sat, 19 Dec 2026 22:47:07 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "SSHush – a policy-aware SSH agent",
+    "link": "https://sshu.sh/",
+    "description": "Article URL: https://sshu.sh/ Comments URL: https://news.ycombinator.com/item?id=50970919 Points: 52 # Comments: 16",
+    "published": "Sat, 19 Dec 2026 22:27:57 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
+    "link": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
+    "description": "Article URL: https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/ Comments URL: https://news.ycombinator.com/item?id=50969998 Points: 66 # Comments: 25",
+    "published": "Sat, 19 Dec 2026 20:49:45 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+    "link": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+    "description": "Article URL: https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html Comments URL: https://news.ycombinator.com/item?id=50969462 Points: 90 # Comments: 7",
+    "published": "Sat, 19 Dec 2026 20:02:01 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+    "link": "https://news.ycombinator.com/item?id=50968901",
+    "description": "I offer \"services\" - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It's arbitrary. You can have multiple service offerings. And for each of these, people can \"request\" services. This goes into a request queue that you can view. Previously, you could see who requested which service in this queue. Recently, LinkedIn made this list available for only premium users. However, you still get notificat",
+    "published": "Sat, 19 Dec 2026 19:18:21 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+    "link": "https://news.ycombinator.com/item?id=50968353",
+    "description": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well. The quality deteri",
+    "published": "Sat, 19 Dec 2026 18:29:30 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Brilliant computer chip Diné weaving",
+    "link": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+    "description": "Article URL: http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html Comments URL: https://news.ycombinator.com/item?id=50967977 Points: 159 # Comments: 19",
+    "published": "Sat, 19 Dec 2026 17:58:06 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Precision Clock XL",
+    "link": "https://mitxela.com/projects/precision_clock_xl",
+    "description": "Article URL: https://mitxela.com/projects/precision_clock_xl Comments URL: https://news.ycombinator.com/item?id=50967415 Points: 77 # Comments: 7",
+    "published": "Sat, 19 Dec 2026 17:15:26 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+    "link": "https://github.com/the-shop/mitnc",
+    "description": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1788 # Comments: 427",
+    "published": "Sat, 19 Dec 2026 16:14:51 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "1Password to stop using Linux devices after fake job interview led to breach",
+    "link": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+    "description": "Article URL: https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662 Comments URL: https://news.ycombinator.com/item?id=50965782 Points: 328 # Comments: 294",
+    "published": "Sat, 19 Dec 2026 15:15:45 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "What code looks like when you're blind",
+    "link": "https://quin.fyi/posts/what-code-looks-like.html",
+    "description": "Article URL: https://quin.fyi/posts/what-code-looks-like.html Comments URL: https://news.ycombinator.com/item?id=50965110 Points: 288 # Comments: 38",
+    "published": "Sat, 19 Dec 2026 14:10:05 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+    "link": "https://twitter.com/mark_k/status/2134189805395120497",
+    "description": "See also https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 2227 # Comments: 761",
+    "published": "Sat, 19 Dec 2026 14:06:24 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+    "link": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+    "description": "Article URL: https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter Comments URL: https://news.ycombinator.com/item?id=50961166 Points: 259 # Comments: 128",
+    "published": "Sat, 19 Dec 2026 03:48:35 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Digital Watercolors Postcards",
+    "link": "https://postcards.olup.me/windward-point",
+    "description": "Article URL: https://postcards.olup.me/windward-point Comments URL: https://news.ycombinator.com/item?id=50958165 Points: 95 # Comments: 10",
+    "published": "Fri, 18 Dec 2026 22:19:41 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs",
+    "link": "https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133",
+    "description": "Article URL: https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133 Comments URL: https://news.ycombinator.com/item?id=50958100 Points: 30 # Comments: 14",
+    "published": "Fri, 18 Dec 2026 22:15:24 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  }
+]
