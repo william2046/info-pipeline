@@ -1,0 +1,72 @@
+[
+  {
+    "title": "b13562",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13562",
+    "description": "opencl: spread the decode GEMV workgroups over the resident slots ( #3 …",
+    "published": "2026-12-21T05:50:40Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13561",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13561",
+    "description": "opencl: add MUL_MAT_ID support for IQ experts, with an int8 dot prefill GEMM for iq4_xs ( #34622 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84434418 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 1",
+    "published": "2026-12-21T06:44:52Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13560",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13560",
+    "description": "opencl : use output offset for Q5 noshuffle GEMM for Adreno ( #35278 ) Pass the destination buffer and byte offset to the Q5_0 and Q5_1 GEMMs. This lets each broadcast batch write to its own view, even when the view starts between valid OpenCL sub-buffer origins. Assisted-by: Codex Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84427964 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux:",
+    "published": "2026-12-21T06:23:43Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13559",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13559",
+    "description": "model : add Quark (QuarkForCausalLM) ( #34041 ) model : add Quark (QuarkForCausalLM) Quark is a 16-layer hybrid: 12 local layers that blend sliding-window attention (window 256, per-head sinks) with a gated short convolution, and 4 global GQA layers. Values of every layer get a gated residual from the values of layer 0. The global layers of the 1M-context checkpoints use YaRN, stored as rope_freqs by the converter. Uses the hybrid iSWA memory (SWA KV + conv state for the local layers, full KV fo",
+    "published": "2026-12-20T22:24:03Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13558",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13558",
+    "description": "opencl: perf optimization, int8 attention scores for head 512, shared score work at head 256 on Adreno 850 ( #35324 ) opencl: int8 attention scores for head 512 in the coopmat flash-attention prefill Head 512 with f16 K/V (the global layers of gemma-4 E4B) stayed on the generic flash-attention kernels on the Adreno 850, because the f16 coopmat build is slower there. Add an int8 score build for DK 512. The four waves of a work group take the same 64 query rows and 128 KV rows per step. Each wave ",
+    "published": "2026-12-20T21:51:45Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13557",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13557",
+    "description": "opencl: gated delta net chunked prefill and recurrent-cache fusions, mamba2 ssm_scan row fold ( #30183 ) opencl: chunkwise gated delta net prefill and mamba2 ssm_scan row fold opencl: write the gated_delta_net state snapshots straight into the recurrent cache opencl: read the gated_delta_net input state straight from the recurrent cache Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84296628 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (",
+    "published": "2026-12-20T21:35:54Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13556",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13556",
+    "description": "opencl : use 32-bit transpose when restoring Q4_0 bin-kernel weights ( #35298 ) Assisted-by: Antigravity Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84291863 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - ",
+    "published": "2026-12-20T21:15:58Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13555",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13555",
+    "description": "opencl: treat Adreno 850 with an unparsed compiler version as E17 ( #30555 ) Newer Adreno 850 drivers report the compiler as a changelist (\"OpenCL 3.0 QUALCOMM build: 900.0 Compiler 7327125/3\") instead of \"E17.51.xx\". get_adreno_cl_compiler_version() cannot parse that, so the device falls back to E031 with an unknown version and every E17 code path is skipped. One consequence is that kernel_mul_mat_q4_0_f32_1d_8x_flat is never built but is still dispatched, aborting q4_0 MUL_MAT with n > 2 (clSe",
+    "published": "2026-12-20T20:55:11Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13554",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13554",
+    "description": "opencl: fuse the residual add into the following rms_norm * w ( #30184 ) Every pre-norm in a transformer block is add(residual) -> rms_norm -> mul(w), and the add ran as its own dispatch. Fold it into the norm: one kernel writes s = a + b (still the residual stream) and y = rmsnorm(s) * w. The matcher requires the norm to feed only the mul and all operands contiguous f32 rows of one shape. GGML_OPENCL_FUSE_ADD_RMS=0 opts out; GGML_OPENCL_FUSE_DEBUG=1 logs it firing. Removes two dispatches per la",
+    "published": "2026-12-20T20:37:26Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13552",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13552",
+    "description": "hexagon: utilize a ggml toolchain manifest ( #34965 ) feat(hexagon): consume the ggml toolchain manifest Keep Hexagon SDK and Android container selection with the integrated ggml backend. Share metadata discovery and actual compiler validation between setup tooling, build scripts, and direct CMake builds. Android release build/install and shared manifest checks passed; HTP ADD correctness passed 31/31 filtered cases against CPU. Native Windows validation is pending. Assisted-by: OpenCode (gpt-6.",
+    "published": "2026-12-20T20:19:07Z",
+    "source": "llama.cpp Releases"
+  }
+]
