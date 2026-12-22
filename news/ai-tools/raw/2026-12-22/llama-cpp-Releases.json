@@ -1,0 +1,72 @@
+[
+  {
+    "title": "b13598",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13598",
+    "description": "metal : remove MetalKit framework from ggml-metal ( #34287 ) This commit removes the MetalKit framework from the ggml-metal backend. The motivation for this is that nothing from MetalKit is used in the backend as far as I can tell. Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/85004263 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s",
+    "published": "2026-12-22T06:03:17Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13597",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13597",
+    "description": "cuda : tile ssm_conv_state fusion along tokens for prompt batches ( #34386 ) Assisted-by: YouCoded Assistant Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84975031 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12",
+    "published": "2026-12-22T04:29:44Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13595",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13595",
+    "description": "opencl : route Q4_0 and Q8_0 views through dequant-to-f16 in MUL_MAT ( #35441 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84938442 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubunt",
+    "published": "2026-12-22T02:43:26Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13594",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13594",
+    "description": "opencl : follow view_src in Q4_0 and Q8_0 get_tensor ( #35439 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84932885 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) ",
+    "published": "2026-12-22T02:31:17Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13593",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13593",
+    "description": "opencl: add MoE q4_1/q5_0/q5_1/q5_k dp4a bin kernels' host side changes ( #33640 ) The bin kernels will be added in the coming QPM releases. Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84926668 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu ar",
+    "published": "2026-12-22T02:15:27Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13591",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13591",
+    "description": "opencl : cache flash-attention programs on disk ( #31484 ) opencl : cache flash-attention programs on disk opencl : remember flash-attention work-group rejections A kernel that compiles and then fails its work-group check (\"will fall back\") was rebuilt on every launch. Record that outcome next to the program cache and skip the rebuild when an optional program registered nothing. The per-kernel marker also suppresses the repeated log for a kernel that shares its program with one that did register",
+    "published": "2026-12-22T01:58:02Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13590",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13590",
+    "description": "opencl: support contiguous f32 leaky relu ( #34465 ) Refs #14909 Assisted-by: ChatGPT Co-authored-by: huadeng408 172122604+huadeng408@users.noreply.github.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84911064 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 ",
+    "published": "2026-12-22T01:32:57Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13589",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13589",
+    "description": "webgpu : expose all compatible adapters as separate devices ( #34298 ) Assisted-by: Antigravity Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84903041 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8",
+    "published": "2026-12-22T01:11:44Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13588",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13588",
+    "description": "common : keep user config in ~/.config/llama and llama's own files in ~/.llama ( #35229 ) common : keep user config in ~/.config/llama and llama's own files in ~/.llama config.ini moves out of ~/.config/llama.cpp the first time a tool starts. The service writes its files to ~/.llama (or $LLAMA_HOME), and keeps using the old folder while a service of an older build still holds its lock there. common, server : fix config migration, service fallback, and tests Assisted-by: Antigravity service : mak",
+    "published": "2026-12-22T00:46:49Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13586",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13586",
+    "description": "chat : refactor chat parsers into common_chat_dialect with reasoning effort caps ( #35332 ) chat : allow dialects to define supported reasoning effort levels chat : hoist static dialect structs and clean up caps ordering chat : convert common_chat_dialect to OOP base class chat : set reasoning effort levels for gpt-oss, llm-jp-harmony, and olala chat : set reasoning effort levels unconditionally in dialect adjust_caps tests : cover muse-glimmer-1.5 and muse-spark reasoning effort caps chat : com",
+    "published": "2026-12-22T00:10:31Z",
+    "source": "llama.cpp Releases"
+  }
+]
