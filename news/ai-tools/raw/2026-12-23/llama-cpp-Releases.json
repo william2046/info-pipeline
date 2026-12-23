@@ -1,0 +1,72 @@
+[
+  {
+    "title": "b13643: server : reject out-of-range id_slot in slot actions (#34510) (#34531)",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13643",
+    "description": "server : reject out-of-range id_slot in slot actions ( #34510 ) Assisted-by: Claude Opus 5.5 server : fold invalid slot id check into test_slot_erase Assisted-by: Claude Opus 5.5",
+    "published": "2026-12-23T06:46:16Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13642",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13642",
+    "description": "opencl: add CPY f32 -> q8_0/q4_0 for the KV cache shift, and 32-bit row index math in kernel_fwht ( #35030 ) opencl: add CPY f32 -> q8_0/q4_0 for the KV cache shift Assisted-by: Claude Code opencl: use 32-bit row index math in kernel_fwht Assisted-by: Claude Code Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/85603800 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) U",
+    "published": "2026-12-23T04:29:40Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13641",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13641",
+    "description": "opencl : make build_program_from_source_ex internal and cache remaining ops ( #35535 ) opencl : cache leftover flash-attention programs on disk Assisted-by: Grok 4.7 opencl : make build_program_from_source_ex internal and cache remaining ops Assisted-by: Antigravity Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/85598391 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU",
+    "published": "2026-12-23T04:15:10Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13640",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13640",
+    "description": "opencl: support COL2IM_1D ( #35542 ) Assisted-by: ChatGPT Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/85592019 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA",
+    "published": "2026-12-23T03:55:09Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13639",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13639",
+    "description": "CUDA: optimize software UE4M3 and F8_E4M3 to fp32 decode on HIP ( #33149 ) CUDA: decode UE4M3 and F8_E4M3 to fp32 without ldexpf The software fallback in ggml_cuda_ue4m3_to_fp32 and ggml_cuda_f8_e4m3_to_fp32 calls ldexpf with branches per value. Building the fp32 bits directly matches the CPU helpers bit-for-bit on all 256 inputs and speeds up MUL_MAT on RX 7800 XT by 11-22% for NVFP4 and 20-93% for F8_E4M3 (n=1..8). HIP: use v_ldexp_f32 for F8_E4M3 and CDNA UE4M3 decode On AMDGPU, ldexpf lowers",
+    "published": "2026-12-23T03:40:16Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13638",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13638",
+    "description": "inkling: use OUT_PROD for depth mix ( #35255 ) ggml-cuda, ggml-sycl : out_prod with a transposed src1 of one column A transposed src1 with one column (k = 1) has nb0 == nb1, so ggml_is_transposed() is false and the leading dimension of src1 comes from nb1, which is 1. cuBLAS and oneMKL reject an ldb below the number of rows. With one column or one row the stride in that dimension is never used, so ldb is raised to the smallest valid value. test-backend-ops: OUT_PROD cases with a transposed b of ",
+    "published": "2026-12-22T21:14:29Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13637",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13637",
+    "description": "vulkan: add a mul_mat path for very small K ( #35102 ) vulkan: add a mul_mat path for very small K Assisted-by: Claude Opus 5.5 vulkan: small-K review fixes Keep shapes with at most mul_mat_vec_max_cols columns on their current path on every device, require aligned tensors (supports_op already rejects misaligned src0/src1, so the offset push constants were dead), pass MAX_K as a specialization constant, and add a test with more output elements than 65535 workgroups cover. Assisted-by: Claude Opu",
+    "published": "2026-12-22T20:57:51Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13636",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13636",
+    "description": "vulkan: Add support for FP8 KV Flash Attention, including native fp8 matrix acceleration if supported ( #35377 ) vulkan: support fp8 kv code improvements and fixes support native fp8 FA support native fp8 in FA flip shader enable flip generally on fp8 AMD, relax precision for FP8 native in test-backend-ops add kv_rows support for fp8 FA add cm2 support adapt test-fp8 kv error threshold for native fp8 clean up fix Intel Xe1 condition add direct fp8->fp16 conversion path use copy transpose for fp8",
+    "published": "2026-12-22T20:04:42Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13633",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13633",
+    "description": "CUDA: group MMVQ mat-vecs that share src1 ( #34307 ) Co-authored-by: praneshgo 227579474+praneshgo@users.noreply.github.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/85360742 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubun",
+    "published": "2026-12-22T19:02:13Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13630",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13630",
+    "description": "ui: keep Llama Chat's settings in ~/.config/llama/ui.json ( #34711 ) ui: keep Llama Chat's settings in ~/.config/llama/ui.json llama-server reads and writes the settings file at /storage/settings, only behind the CSRF guard and on a loopback address or with an API key. The settings store reads it at start and on focus, and writes it shortly after a setting changes; the first time, the file starts with this browser's settings. It holds the settings that differ from their defaults, never the API k",
+    "published": "2026-12-22T18:50:13Z",
+    "source": "llama.cpp Releases"
+  }
+]

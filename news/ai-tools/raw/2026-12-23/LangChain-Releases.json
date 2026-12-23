@@ -1,0 +1,72 @@
+[
+  {
+    "title": "langchain-anthropic==1.9.3",
+    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.3",
+    "description": "Changes since langchain-anthropic==1.9.2 release(anthropic): 1.9.3 ( #42594 ) fix(anthropic,langchain): parse structured output from the last text block ( #42593 ) feat(anthropic): support Claude Opus 5.6 and Sonnet 5.6 ( #42592 )",
+    "published": "2026-12-22T16:07:05Z",
+    "source": "LangChain Releases"
+  },
+  {
+    "title": "langchain-openrouter==0.3.1",
+    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openrouter%3D%3D0.3.1",
+    "description": "Changes since langchain-openrouter==0.3.0 test(openrouter): replace retired audio test model ( #42579 ) release(openrouter): 0.3.1 ( #42576 ) chore(model-profiles): refresh model profile data ( #42559 ) feat: support Python 3.15 in partner packages ( #42531 ) chore(model-profiles): refresh model profile data ( #42529 ) chore(model-profiles): refresh model profile data ( #42484 ) chore(model-profiles): refresh model profile data ( #42479 ) chore(model-profiles): refresh model profile data ( #4244",
+    "published": "2026-12-21T06:57:58Z",
+    "source": "LangChain Releases"
+  },
+  {
+    "title": "langchain-fireworks==1.8.3",
+    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.3",
+    "description": "Changes since langchain-fireworks==1.8.2 release(fireworks): 1.8.3 ( #42577 ) chore(model-profiles): refresh model profile data ( #42559 ) feat: support Python 3.15 in partner packages ( #42531 ) chore(model-profiles): refresh model profile data ( #42529 )",
+    "published": "2026-12-21T06:56:26Z",
+    "source": "LangChain Releases"
+  },
+  {
+    "title": "langchain-core==1.9.6",
+    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.6",
+    "description": "Changes since langchain-core==1.9.5 release(core): 1.9.6 ( #42572 ) perf(core): stop re-sending run inputs when a traced run ends ( #42570 ) perf(core): cache data content block types ( #42568 ) feat(core): support Python 3.15 ( #42344 ) perf(core): find merge_lists targets by index instead of scanning ( #42504 )",
+    "published": "2026-12-21T06:45:47Z",
+    "source": "LangChain Releases"
+  },
+  {
+    "title": "langchain-anthropic==1.9.2",
+    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.2",
+    "description": "Changes since langchain-anthropic==1.9.1 release(anthropic): 1.9.2 ( #42575 ) feat: support Python 3.15 in partner packages ( #42531 ) chore(model-profiles): refresh model profile data ( #42479 ) fix(model-profiles,openai,anthropic,fireworks): drop profiles for models removed from models.dev ( #42467 ) fix(model-profiles): preserve reasoning effort levels from models.dev ( #42476 )",
+    "published": "2026-12-21T06:51:37Z",
+    "source": "LangChain Releases"
+  },
+  {
+    "title": "langchain==1.7.1",
+    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.1",
+    "description": "Changes since langchain==1.7.0 release(langchain): 1.7.1 ( #42573 ) fix(langchain): apply the default trace policy to the model node ( #42569 ) fix(langchain): detect IPv6 in PIIMiddleware ( #42521 ) fix(langchain): check new and edited user messages in PIIMiddleware ( #42519 ) feat: support Python 3.15 in model-profiles standard-tests, text-splitters and langchain_v1 ( #42385 )",
+    "published": "2026-12-21T06:50:05Z",
+    "source": "LangChain Releases"
+  },
+  {
+    "title": "langchain-fireworks==1.8.2",
+    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.2",
+    "description": "Changes since langchain-fireworks==1.8.1 release(fireworks): 1.8.2 ( #42533 ) chore(model-profiles): refresh model profile data ( #42484 ) chore(model-profiles): refresh model profile data ( #42479 ) fix(model-profiles,openai,anthropic,fireworks): drop profiles for models removed from models.dev ( #42467 ) fix(fireworks): send langsmith gateway identity headers ( #42468 )",
+    "published": "2026-12-18T14:50:42Z",
+    "source": "LangChain Releases"
+  },
+  {
+    "title": "langchain-openai==1.8.11",
+    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.11",
+    "description": "Changes since langchain-openai==1.8.10 release(openai): 1.8.11 ( #42522 ) feat(openai): stream Responses API custom tool call input deltas ( #42388 ) feat(openai): support persistent reasoning output items ( #42490 ) chore(model-profiles): refresh model profile data ( #42479 ) fix(model-profiles,openai,anthropic,fireworks): drop profiles for models removed from models.dev ( #42467 ) fix(model-profiles): preserve reasoning effort levels from models.dev ( #42476 ) fix(openai): add reasoning effort",
+    "published": "2026-12-17T23:52:10Z",
+    "source": "LangChain Releases"
+  },
+  {
+    "title": "langchain-openai==1.8.10",
+    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.10",
+    "description": "Changes since langchain-openai==1.8.9 release(openai): 1.8.10 ( #42470 ) feat(openai): add OpenAIPromptCachingMiddleware ( #42415 ) chore(model-profiles): refresh model profile data ( #42440 )",
+    "published": "2026-12-14T16:37:36Z",
+    "source": "LangChain Releases"
+  },
+  {
+    "title": "langchain-core==1.9.5",
+    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.5",
+    "description": "Changes since langchain-core==1.9.4 release(core): 1.9.5 ( #42478 ) revert(core): undo the v3 stream_events deprecation on chat models ( #42475 ) feat(core): deprecate v3 stream_events on chat models ( #42404 ) fix(core): end failed runs with an error event in astream_events v2 ( #41820 )",
+    "published": "2026-12-14T21:09:53Z",
+    "source": "LangChain Releases"
+  }
+]
