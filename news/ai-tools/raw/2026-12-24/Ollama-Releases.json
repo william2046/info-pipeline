@@ -1,0 +1,72 @@
+[
+  {
+    "title": "v0.40.26",
+    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1",
+    "description": "What's Changed mlxrunner: isolate the scoring scratch cache test from host memory pressure by @jmorganca in #20734 openai: buffer streamed Responses API text and reasoning by item by @jmorganca in #20733 parsers: preserve explicit Glimmer calls to undeclared tools by @jmorganca in #20728 openai: accept blank tool call arguments by @milennalim in #20595 docs: clarify cloud model authentication by @ParthSareen in #20763 nemochonk: address review follow-ups by @jaingaurav in #20663 integration: reu",
+    "published": "2026-12-24T05:32:16Z",
+    "source": "Ollama Releases"
+  },
+  {
+    "title": "v0.40.26-rc0",
+    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc0",
+    "description": "parsers: new improved version of Muse Glimmer tool calling ( #20855 )",
+    "published": "2026-12-24T01:23:21Z",
+    "source": "Ollama Releases"
+  },
+  {
+    "title": "v0.40.25",
+    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
+    "description": "What's Changed mlxrunner: draft the next block behind a lone verification by @jaingaurav in #20590 mlxrunner: add NemoChonk (Mistral 5) with quantized trunk import by @jaingaurav in #20649 cmd: skip opening a browser for signin on headless Linux by @BruceMacD in #20662 mlxrunner: tokenize message text that spells a control token as text by @jaingaurav in #20661 llama.cpp: version bump b13494 by @pdevine in #20676 Add muse-glimmer-1.5 by @pdevine in #20680 Full Changelog : v0.40.24...v0.40.25-rc0",
+    "published": "2026-12-19T21:04:12Z",
+    "source": "Ollama Releases"
+  },
+  {
+    "title": "v0.40.25-rc0: Add muse-glimmer-1.5 (#20680)",
+    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0",
+    "description": "mlxrunner: support Muse Glimmer 1.5 Normalize Hugging Face embeddings after lookup and use split-half RoPE for text and vision. Respect the vision position indexing flag while retaining the original flat checkpoint layout. Select the Glimmer 1.5 renderer for numeric reasoning budgets and tool history. Cover both layouts and compare rendered prompts with the publisher template.",
+    "published": "2026-12-19T07:55:59Z",
+    "source": "Ollama Releases"
+  },
+  {
+    "title": "v0.40.24",
+    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.24",
+    "description": "MolmoWeb2 Ai2's molmoweb2 is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots. ollama pull molmoweb2:9b Note: MolmoWeb2 is a browser agent and runs through Ai2's Chrome extension. Setup steps are on the model page. What's Changed Clef 2 now runs on Windows and Linux by @dhiltgen in #20602 ollama launch pi now sets up Pi through the Ollama plugin by @hoyyeva in #19798 More reliable tool call",
+    "published": "2026-12-18T06:35:52Z",
+    "source": "Ollama Releases"
+  },
+  {
+    "title": "v0.40.24-rc2",
+    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc2",
+    "description": "llama.cpp: version bump b13448 ( #20648 )",
+    "published": "2026-12-18T01:35:11Z",
+    "source": "Ollama Releases"
+  },
+  {
+    "title": "v0.40.24-rc1: server: abort interrupted cloud responses after gin recovery (#20566)",
+    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc1",
+    "description": "server: abort interrupted cloud responses after gin recovery server: combine early cloud response failure tests Co-authored-by: milennalim 6766266+milennalim@users.noreply.github.com",
+    "published": "2026-12-18T00:39:27Z",
+    "source": "Ollama Releases"
+  },
+  {
+    "title": "v0.40.24-rc0: model/renderers: support MolmoWeb2 browser actions (#20604)",
+    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0",
+    "description": "Render MolmoWeb2 prompts with thinking disabled and preserve browser actions as assistant text so the agent can replay them verbatim. Keep literal markup in typed text and avoid advertising generic tools or thinking inherited from Qwen3.5.",
+    "published": "2026-12-17T20:00:19Z",
+    "source": "Ollama Releases"
+  },
+  {
+    "title": "v0.40.23",
+    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.23",
+    "description": "Nemotron 3.5 Decision 8B NVIDIA's nemotron-3.5-decision is now supported locally in Ollama. It is NVIDIA's first open decision model. It takes text and returns choices, yes/no probabilities and scores for the questions you supply. It is a 7.2 GB download. ollama run nemotron-3.5-decision \"Our checkout is down.\" --ask \"Is this urgent?\" Clef 2 Cloudflare's clef-2 is now supported locally in Ollama. It is a multimodal decision model built on Qwen4-35B-A3B. It reads text, JSON and images, and return",
+    "published": "2026-12-17T04:25:36Z",
+    "source": "Ollama Releases"
+  },
+  {
+    "title": "v0.40.23-rc4: mlxrunner: bypass the file cache for near-capacity Metal loads (#20593)",
+    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc4",
+    "description": "Loading weights can retain the same data in the filesystem cache and in MLX buffers. Near capacity, the extra copy can drive macOS into memory compression before inference starts. Use the Metal working-set limit and host memory headroom to select aligned uncached reads for large weight blobs. Use buffered reads when the estimated budget can cover both copies.",
+    "published": "2026-12-16T20:31:46Z",
+    "source": "Ollama Releases"
+  }
+]

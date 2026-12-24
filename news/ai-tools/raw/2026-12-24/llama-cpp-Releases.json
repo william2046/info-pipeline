@@ -1,0 +1,72 @@
+[
+  {
+    "title": "b13683",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13683",
+    "description": "opencl : fix remaining warm program cache misses ( #35699 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86206556 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CU",
+    "published": "2026-12-24T05:35:12Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13682",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13682",
+    "description": "opencl : fix Adreno 830 invalid work-group size in q6_K tiled GEMM ( #31485 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86202110 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu ",
+    "published": "2026-12-24T05:19:40Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13681",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13681",
+    "description": "llama : gather DFlash target features on the target device ( #35642 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86154304 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUD",
+    "published": "2026-12-24T02:41:05Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13680",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13680",
+    "description": "hex-gdn: use widening multiply on qf16 add result in f16 output path ( #34902 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86146902 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubunt",
+    "published": "2026-12-24T02:19:40Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13679",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13679",
+    "description": "CUDA: trim unused ncols2 FA instantiations ( #35697 ) Skip compiling unused ncols2 variants for niche head sizes: DKQ=40, 72, 112: keep ncols2=1 only (MHA/vision/audio towers) DKQ=80: keep ncols2=1, 4, 8 (Pythia/vision/wav2vec2, EXAONE/Danube2, Borealis) DKQ=96: keep ncols2=1, 2 (Phi-3/GPT-NeoX/vision, Danube3) Reduces generated fattn-mma-f16 instantiations by 48 and guards ggml_cuda_flash_attn_ext_mma_f16_switch_ncols2 with if constexpr plus ncols2_max/fallback handling in get_ncols2. Website: ",
+    "published": "2026-12-24T02:02:03Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13678",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13678",
+    "description": "opencl: support PAD_REFLECT_1D ( #35692 ) Keep contiguous F32 reflection padding on OpenCL. Preserve regular PAD when an older external pad.cl lacks the reflection kernel. Assisted-by: Dot Assisted-by: OpenAI Codex Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86098722 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu",
+    "published": "2026-12-23T23:51:52Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13677",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13677",
+    "description": "opencl : fix startup with older Android drivers ( #35515 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86091290 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUD",
+    "published": "2026-12-23T23:35:00Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13676",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13676",
+    "description": "vulkan: keep unused FA shared arrays 16-byte aligned ( #35717 ) kvsh and Qf shrink to a single 8-byte element when they are unused, which can leave the shared arrays declared after them misaligned for coopmat loads and stores. Keep two elements, as the flip shader does. Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86084082 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 ",
+    "published": "2026-12-23T23:15:00Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13675",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13675",
+    "description": "jinja : support count argument in string replace ( #35652 ) jinja : support count argument in string replace Assisted-by: Claude Opus 5.6 jinja : keep negative replace count and reserve exact length Assisted-by: Claude Opus 5.6 Co-authored-by: Arnav123-s 215541657+Arnav123-s@users.noreply.github.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86077046 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS ",
+    "published": "2026-12-23T22:55:33Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13673",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13673",
+    "description": "webgpu: destroy every device at exit ( #35703 ) There is one device per GPU, but only the first one was destroyed before the driver cleans up at exit. Register one exit handler per device. Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86069486 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu ",
+    "published": "2026-12-23T22:38:16Z",
+    "source": "llama.cpp Releases"
+  }
+]
