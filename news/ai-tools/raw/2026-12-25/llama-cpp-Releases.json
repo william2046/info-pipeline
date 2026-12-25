@@ -1,0 +1,72 @@
+[
+  {
+    "title": "b13710",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13710",
+    "description": "opencl : add CONV_3D GMEM bin kernel ( #32269 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86638805 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libr",
+    "published": "2026-12-25T05:53:15Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13709",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13709",
+    "description": "sycl: fix local memory size in SOFT_MAX ( #35708 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86621013 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 l",
+    "published": "2026-12-25T04:25:29Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13708",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13708",
+    "description": "sycl: F16-KV and re-tiled Q8_0 decode arms for fattn-dpas on Xe2 ( #32486 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86567685 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x6",
+    "published": "2026-12-25T00:54:35Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13707",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13707",
+    "description": "server : read videos with vllm-d3 in /v1/systemone ( #35240 ) server : read videos with vllm-d3 in /v1/systemone Assisted-by: Claude Opus 5.5 mtmd : hard-code the vllm-d3 video limits, no new gguf metadata Co-authored-by: Xuan Son Nguyen son@huggingface.co Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86546841 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu a",
+    "published": "2026-12-24T23:26:43Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13706",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13706",
+    "description": "opencl: support q8_0 get rows ( #32204 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86536058 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries U",
+    "published": "2026-12-24T22:41:12Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13705",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13705",
+    "description": "opencl : add F32 POOL_2D support ( #35763 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86512364 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 librarie",
+    "published": "2026-12-24T21:09:31Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13704",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13704",
+    "description": "ggml-cpu : use fused multiply-add in q4_K_q8_K NEON i8mm path to match SVE ( #33543 ) The NEON nrc == 2 path used vmlsq_f32/vmlaq_f32. GCC keeps them as separate fmul + fadd/fsub, Clang fuses them, so NEON results depended on the compiler and did not match the fused SVE path. Use explicit vfmaq_f32/vfmsq_f32 in the same order as the SVE path (isum * scale first, then bias * dmin). NEON now gives the same q4_K result as SVE VL128 and VL256 with both GCC and Clang, and the fused form is more accur",
+    "published": "2026-12-24T20:35:20Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13703",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13703",
+    "description": "ggml-cpu(riscv): use explicit RMM rounding in quantize_row_q8_0 and quantize_row_q8_1 ( #35399 ) Switch __riscv_vfncvt_x_f_w_i16m4 to __riscv_vfncvt_x_f_w_i16m4_rm(..., __RISCV_FRM_RMM, vl) so both kernels match the scalar roundf reference regardless of the caller's frm CSR. Assisted-by: Antigravity Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86499305 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS ",
+    "published": "2026-12-24T20:18:07Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13702",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13702",
+    "description": "Build: add Haiku support ( #33168 ) Fix compilation to enable Haiku support. Assisted-by: Claude and GLM Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86491999 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - ",
+    "published": "2026-12-24T19:49:39Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13701",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13701",
+    "description": "mtmd: phonon - space Japanese text, split long text on CJK, Devanagari and Arabic sentence ends ( #35380 ) mtmd: phonon - space Japanese text, split long text on CJK, Devanagari and Arabic sentence ends Assisted-by: Claude Opus 5.5 mtmd: phonon - split long text on \"...\" again, test the sentence splitting The list of sentence ends dropped \"...\", which master splits on: a text whose sentences end in \"...\" became one oversized chunk. The splitting moves out of the pipeline class into mtmd_helper_p",
+    "published": "2026-12-24T19:34:48Z",
+    "source": "llama.cpp Releases"
+  }
+]
