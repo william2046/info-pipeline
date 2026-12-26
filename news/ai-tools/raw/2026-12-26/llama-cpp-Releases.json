@@ -1,0 +1,72 @@
+[
+  {
+    "title": "b13719",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13719",
+    "description": "sycl: wrap the sequence index in the FA mask scan for shared masks (#…",
+    "published": "2026-12-26T02:19:39Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13718",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13718",
+    "description": "sycl: Add kv_rows support for GGML_OP_FLASH_ATTN_EXT on SYCL ( #33487 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86956238 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (C",
+    "published": "2026-12-26T02:04:56Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13717",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13717",
+    "description": "sycl: XMX enablement 4/4 - Dense enablement for on-line dequant ( #32750 ) Co-authored-by: cwriter cwriter@localhost Co-authored-by: Titaniumtown titaniumtown@proton.me Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86951599 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) U",
+    "published": "2026-12-26T01:42:56Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13716",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13716",
+    "description": "sycl: pack short rows into one work-group for contiguous CONCAT along dimension 0 ( #35253 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86935069 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 li",
+    "published": "2026-12-26T00:26:01Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13715",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13715",
+    "description": "opencl : add F32 POOL_1D support ( #35878 )",
+    "published": "2026-12-25T23:39:04Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13714",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13714",
+    "description": "opencl: optimization of Qwen4 prefill and narrow-batch matmuls on Adreno GPUs ( #35464 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86897117 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 librar",
+    "published": "2026-12-25T21:49:59Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13713",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13713",
+    "description": "vulkan: cast bfloat16_t to float in flash_attn_cm1.comp ( #35710 ) Fixes #35680 Assisted-by: Antigravity Co-authored-by: mikejinhua mikejinhua@hotmail.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86880566 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vul",
+    "published": "2026-12-25T20:45:57Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13712",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13712",
+    "description": "opencl : use subgroups for 128-wide max pooling ( #35794 ) Assisted-by: OpenAI Dot (Rui) Signed-off-by: huadeng408 ieeepyc@163.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86815079 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulka",
+    "published": "2026-12-25T16:09:59Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13711",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13711",
+    "description": "gemma4: keep per-layer input embeddings contiguous for multi-device s…",
+    "published": "2026-12-25T14:47:07Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13710",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13710",
+    "description": "opencl : add CONV_3D GMEM bin kernel ( #32269 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86638805 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libr",
+    "published": "2026-12-25T05:53:15Z",
+    "source": "llama.cpp Releases"
+  }
+]
