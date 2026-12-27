@@ -1,0 +1,72 @@
+[
+  {
+    "title": "b13729",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13729",
+    "description": "vulkan: implement mmvq for iq2_xxs, iq2_xs, iq2_s, iq3_xxs, iq3_s and iq4_nl ( #34121 ) vulkan: implement mmvq for iq2_xxs, iq2_xs, iq2_s, iq3_xxs, iq3_s and iq4_nl Assisted-by: Claude Opus 5.5 Assisted-by: OpenAI Codex (GPT-6) vulkan: keep single-token IQ2 and IQ3 mat-vec on the dequant path on AMD The IQ2/IQ3 mix in Qwen3.8-27B UD-IQ3_XXS regressed on an RX 6800 XT (RDNA2, RADV). Losses on ffn_down and attn_output outweighed gains on larger matrices. Keep MMVQ for batches and let IQ4_NL use th",
+    "published": "2026-12-27T06:18:44Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13728",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13728",
+    "description": "SYCL: copy same-device tensors with a plain memcpy ( #35865 ) Co-authored-by: cwriter cwriter@localhost Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/87325233 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - C",
+    "published": "2026-12-27T04:21:38Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13727",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13727",
+    "description": "sycl: decode IQ4_NL/IQ4_XS codes with bit logic instead of a table ( #35201 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/87315222 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu ",
+    "published": "2026-12-27T03:41:37Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13726",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13726",
+    "description": "opencl : avoid direct clCreateBufferWithProperties call in Conv3D_GMEM ( #35899 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/87285375 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubu",
+    "published": "2026-12-27T01:39:03Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13725",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13725",
+    "description": "common : fix --moe-cache-fit giving up early ( #35961 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/87263682 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 1",
+    "published": "2026-12-27T00:08:02Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13724",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13724",
+    "description": "sycl: use DPAS for F16 KV decode on Xe2 at head size 128 ( #35447 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/87256625 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA ",
+    "published": "2026-12-26T23:39:22Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13723",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13723",
+    "description": "vulkan: use one subgroup reduction per token in GATED_DELTA_NET ( #35618 ) The state update of a token is s' = g s + k delta, where delta needs sum(g s k), and the attention output is sum(q s'). The shader reduced the two sums one after the other. Since sum(q s') = sum(g s q) + delta sum(k q), all sums can go through one vec3 reduction before delta is known. This also avoids a perf issue in the NVIDIA compiler. The coopmat shaders are not changed. They do not support KDA, so Kimi-Linear uses thi",
+    "published": "2026-12-26T18:55:49Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13722",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13722",
+    "description": "models(granite): skip residual scale = 1.0f ( #35790 ) models(granite): skip residual scale = 1.0f Signed-off-by: Aaron Teo aaron.teo1@ibm.com models(granite-switch): skip residual scale = 1.0f Signed-off-by: Aaron Teo aaron.teo1@ibm.com models(granite): skip embedding scale = 1.0f Signed-off-by: Aaron Teo aaron.teo1@ibm.com Signed-off-by: Aaron Teo aaron.teo1@ibm.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/87160834 macOS/iOS: macOS Apple Silic",
+    "published": "2026-12-26T17:32:42Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13721",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13721",
+    "description": "sycl: enable XMX ESIMD kernels on Panther Lake and Wildcat Lake ( #35073 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/87056632 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64",
+    "published": "2026-12-26T10:05:56Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13720",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13720",
+    "description": "sycl: remove the buffer reset hook ( #35122 )",
+    "published": "2026-12-26T08:51:51Z",
+    "source": "llama.cpp Releases"
+  }
+]
