@@ -1,0 +1,72 @@
+[
+  {
+    "title": "b13743",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13743",
+    "description": "CUDA: BF16 for the Inkling 2 SiTU and depth mix fusions ( #35361 ) CUDA: BF16 for the Inkling 2 SiTU and depth mix fusions model : BF16 activations for Inkling 2 Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/87726085 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x",
+    "published": "2026-12-28T06:38:25Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13742",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13742",
+    "description": "sycl: fix TIMESTEP_EMBEDDING padding for an odd dim ( #35998 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/87707365 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) -",
+    "published": "2026-12-28T05:39:01Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13741",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13741",
+    "description": "opencl : fix build with GGML_OPENCL_USE_ADRENO_KERNELS=OFF ( #36000 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/87671453 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUD",
+    "published": "2026-12-28T03:29:47Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13740",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13740",
+    "description": "sycl: add GGML_SYCL_DNN_DETERMINISTIC to request oneDNN deterministic matmul ( #35259 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/87667178 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 librari",
+    "published": "2026-12-28T03:13:20Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13739",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13739",
+    "description": "sycl: gdn fused prefill optimization ( #35005 ) Co-authored-by: cwriter cwriter@localhost Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/87662872 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libra",
+    "published": "2026-12-28T02:58:15Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13738",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13738",
+    "description": "sycl: zero tensors without GGML_TENSOR_FLAG_COMPUTE in comm_allreduce_tensor ( #35716 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/87651125 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 librari",
+    "published": "2026-12-28T02:18:46Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13737",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13737",
+    "description": "sycl: fuse the conv window when the state is read from the cache ( #35866 ) Co-authored-by: cwriter cwriter@localhost Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/87646213 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64",
+    "published": "2026-12-28T02:00:41Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13736",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13736",
+    "description": "sycl: support non-contiguous inputs in ARGMAX, CROSS_ENTROPY_LOSS and unary ops ( #35770 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/87641249 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libr",
+    "published": "2026-12-28T01:41:19Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13735",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13735",
+    "description": "sampling: take top-k candidates straight from the logits when possible ( #32458 ) sampling: take top-k candidates straight from the logits when possible sampling: pass k to set_logits at both call sites sampling: keep tied logits on the top-k fast path gemma-3-270m logits rounded to f16, k = 40: 486 -> 105 us per position, 283 us without the fast path Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/87526550 macOS/iOS: macOS Apple Silicon (arm64) macOS ",
+    "published": "2026-12-27T18:07:07Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13734",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13734",
+    "description": "CUDA: workaround for unroll bug in nvcc <= 12.6 ( #36042 ) On CUDA <= 12.6 (fixed in CUDA 12.8), cudafe++ drops #pragma unroll on a loop when it immediately follows a discarded last branch of an if constexpr. Insert a no-op (void) 0; statement between if constexpr and #pragma unroll at all affected sites in ggml-cuda. Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/87522801 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI ena",
+    "published": "2026-12-27T17:45:11Z",
+    "source": "llama.cpp Releases"
+  }
+]
