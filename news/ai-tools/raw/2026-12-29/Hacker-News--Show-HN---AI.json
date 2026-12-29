@@ -1,0 +1,142 @@
+[
+  {
+    "title": "AI Is Making Everything Sound the Same",
+    "link": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+    "description": "Article URL: https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/ Comments URL: https://news.ycombinator.com/item?id=51099528 Points: 105 # Comments: 49",
+    "published": "Tue, 29 Dec 2026 05:47:47 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "rm -rf /usr (2011)",
+    "link": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+    "description": "Article URL: https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123 Comments URL: https://news.ycombinator.com/item?id=51099356 Points: 52 # Comments: 10",
+    "published": "Tue, 29 Dec 2026 05:28:12 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta",
+    "link": "https://github.com/JacksonDam/32Silicon",
+    "description": "Article URL: https://github.com/JacksonDam/32Silicon Comments URL: https://news.ycombinator.com/item?id=51099304 Points: 6 # Comments: 0",
+    "published": "Tue, 29 Dec 2026 05:21:30 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Every \"rogue AI\" incident was prompted to go rogue",
+    "link": "https://emeraldbook.org/news/dec-2526-2/",
+    "description": "Article URL: https://emeraldbook.org/news/dec-2526-2/ Comments URL: https://news.ycombinator.com/item?id=51098769 Points: 275 # Comments: 139",
+    "published": "Tue, 29 Dec 2026 04:13:21 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Gratitude in the Time of Private Equity",
+    "link": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
+    "description": "Article URL: https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/ Comments URL: https://news.ycombinator.com/item?id=51098599 Points: 47 # Comments: 9",
+    "published": "Tue, 29 Dec 2026 03:48:08 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+    "link": "https://facebookresearch.github.io/DeFormer/",
+    "description": "Article URL: https://facebookresearch.github.io/DeFormer/ Comments URL: https://news.ycombinator.com/item?id=51098063 Points: 35 # Comments: 11",
+    "published": "Tue, 29 Dec 2026 02:34:20 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "OpenRouter for Uncensored Models",
+    "link": "https://openuncensored.com",
+    "description": "Article URL: https://openuncensored.com Comments URL: https://news.ycombinator.com/item?id=51097527 Points: 169 # Comments: 77",
+    "published": "Tue, 29 Dec 2026 01:30:04 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Removing a fraud prevention test from Claude",
+    "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "description": "Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude Comments URL: https://news.ycombinator.com/item?id=51097445 Points: 442 # Comments: 303",
+    "published": "Tue, 29 Dec 2026 01:18:53 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Humane",
+    "link": "https://www.yanirnulman.com/humane",
+    "description": "Article URL: https://www.yanirnulman.com/humane Comments URL: https://news.ycombinator.com/item?id=51097400 Points: 181 # Comments: 71",
+    "published": "Tue, 29 Dec 2026 01:13:50 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Inference Cooperative",
+    "link": "https://inference.coop/",
+    "description": "Article URL: https://inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51096845 Points: 75 # Comments: 11",
+    "published": "Tue, 29 Dec 2026 00:18:46 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Progress in the slow removal of high memory",
+    "link": "https://lwn.net/Articles/1111617/",
+    "description": "Article URL: https://lwn.net/Articles/1111617/ Comments URL: https://news.ycombinator.com/item?id=51096046 Points: 59 # Comments: 9",
+    "published": "Mon, 28 Dec 2026 23:09:32 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "The recovery of the Morris Worm's original source code, after 38 years",
+    "link": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+    "description": "Article URL: https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm Comments URL: https://news.ycombinator.com/item?id=51095312 Points: 192 # Comments: 39",
+    "published": "Mon, 28 Dec 2026 22:13:22 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Show HN: Stem Fission, a new music source separation model",
+    "link": "https://github.com/facebookresearch/stem-fission",
+    "description": "Hello all! I’m Reuben, and I lead the team that made Stem Fission, a new music source separation model. It takes a song and separates out the vocals/drums/bass/other instruments inside of it. Some of you might remember Demucs, a previous separation model published by Meta (although that was made by a different team). The field has advanced a lot since that was published, and we worked hard to see how far we could push the quality boundary now. Stem Fission achieves a new state-of-the-art result ",
+    "published": "Mon, 28 Dec 2026 21:28:47 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Check if Claude Desktop's hidden device check ran on your computer",
+    "link": "https://github.com/LayoutXML/Umber-Finch-check",
+    "description": "Article URL: https://github.com/LayoutXML/Umber-Finch-check Comments URL: https://news.ycombinator.com/item?id=51093851 Points: 909 # Comments: 316",
+    "published": "Mon, 28 Dec 2026 20:36:56 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Time to DeClaude",
+    "link": "https://de-claude.net/",
+    "description": "Article URL: https://de-claude.net/ Comments URL: https://news.ycombinator.com/item?id=51093837 Points: 1605 # Comments: 360",
+    "published": "Mon, 28 Dec 2026 20:36:07 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Linux man-pages are no longer maintained due to lack of funding",
+    "link": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+    "description": "Article URL: https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/ Comments URL: https://news.ycombinator.com/item?id=51093501 Points: 756 # Comments: 359",
+    "published": "Mon, 28 Dec 2026 20:16:25 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "The Mind of a DeepSeek Engineer",
+    "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+    "description": "Article URL: https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer Comments URL: https://news.ycombinator.com/item?id=51093131 Points: 510 # Comments: 260",
+    "published": "Mon, 28 Dec 2026 19:51:59 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Old cRPGs on a Cheap Plastic Handheld",
+    "link": "https://max.engineer/miyoo-flip-crpgs",
+    "description": "Article URL: https://max.engineer/miyoo-flip-crpgs Comments URL: https://news.ycombinator.com/item?id=51093092 Points: 121 # Comments: 38",
+    "published": "Mon, 28 Dec 2026 19:48:43 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "What will enter the public domain in 2027?",
+    "link": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+    "description": "Article URL: https://publicdomainreview.org/features/entering-the-public-domain/2027/ Comments URL: https://news.ycombinator.com/item?id=51092981 Points: 425 # Comments: 122",
+    "published": "Mon, 28 Dec 2026 19:39:32 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Mosquito biting preferences at a large music festival",
+    "link": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
+    "description": "Article URL: https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875 Comments URL: https://news.ycombinator.com/item?id=51092939 Points: 176 # Comments: 99",
+    "published": "Mon, 28 Dec 2026 19:36:56 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  }
+]

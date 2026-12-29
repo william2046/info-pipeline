@@ -1,0 +1,72 @@
+[
+  {
+    "title": "b13793",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13793",
+    "description": "CUDA: 16-byte vector paths for the DSV4_HC_PRE and DSV4_HC_POST prompt kernels ( #36036 ) The scalar kernels give each thread one element, with 64-bit index math per element. For BF16 streams that is a 2-byte load per thread. Add vector kernels in which each thread handles 16 bytes of a row: 8 BF16 or 4 F32 values. They cover the identity comb of DSV4_HC_POST and the plain and gated DSV4_HC_PRE, when dim 0 is contiguous, n_embd and the row strides are multiples of the vector width and the pointe",
+    "published": "2026-12-29T07:33:43Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13792",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13792",
+    "description": "opencl : fix flash attention on Intel GPUs with a context of 2048 or more ( #36129 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/88114481 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries ",
+    "published": "2026-12-29T00:17:38Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13791",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13791",
+    "description": "kv-cache : keep all SWA cells with --swa-full for slot save/restore ( #34469 ) With --swa-full the SWA cache is full-size, but find_slot still recycles cells outside the window and state_write skips them, so a restored slot that diverges deeper than the window is fully re-processed. Add swa_keep_all, set by llama_kv_cache_iswa when swa_full is on, and check it in both recycling paths of find_slot and in state_write. The attention mask is unchanged. Add a server test: with --swa-full and a 64-tok",
+    "published": "2026-12-29T00:01:10Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13789",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13789",
+    "description": "llama : do not re-apply the RoPE magnitude factor on K-shift ( #36012 ) The cached K already carries attn_factor (and the YaRN mscale) from its first RoPE. build_rope_shift passed the same attn_factor/ext_factor again, so every shift scaled the kept keys once more (mscale^(N+1) after N shifts). Pass a factor that makes the shift a pure rotation instead. The --kv-shift test now also runs with YaRN and sets rope.scaling.attn_factor, which fails 242/246 cases without the fix. Fixes #35930 Assisted-",
+    "published": "2026-12-28T23:32:09Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13782",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13782",
+    "description": "metal : rebuild and score the fa-vec table from archived sweep logs (…",
+    "published": "2026-12-28T22:08:45Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13774",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13774",
+    "description": "hexagon: support permuted src0/dst in binary ops ( #35758 ) hexagon: support permuted src0/dst in binary ops opencl : use the general kernel for a non-contiguous src0 in mul/sub/div tests : derive the in-place op in test_bin_perm0 and add more permuted cases hex-kparams: fix dim2 contiguity check in binary op solver hex-fusion: reject permuted and mismatched-layout tensors in op fusion Co-authored-by: Todor Boinovski tboinovski@gmail.com Website: https://llama.app Attestations: https://github.co",
+    "published": "2026-12-28T23:09:11Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13773",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13773",
+    "description": "vulkan: run ARGMAX as TOP_K with k = 1 ( #35992 ) vulkan: run ARGMAX as TOP_K with k = 1 when there are few rows The argmax shader uses one workgroup per row, so a few long rows leave most of the GPU idle. The TOP_K tournament spreads each row over many workgroups. Use it when there are at most as many rows as shader cores. test-backend-ops perf -o ARGMAX, us: | size | RTX 5090 | RTX 4070 | | 1024x10 | 5.61 -> 1.52 | 2.41 -> 1.68 | | 32000x1 | 141 -> 2.39 | 31.8 -> 2.76 | | 200000x1 | 877 -> 2.9",
+    "published": "2026-12-28T22:49:05Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13762",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13762",
+    "description": "model: Support MiniCPM-o 5.5 (text and vision) ( #35686 ) gguf-py : add MiniCPM-o 5.5 tensor names and projector type Signed-off-by: geo-ghost geo_ghost@icloud.com conversion : add MiniCPM-o 5.5 text and vision converters Signed-off-by: geo-ghost geo_ghost@icloud.com mtmd : add MiniCPM-o 5.5 vision support Signed-off-by: geo-ghost geo_ghost@icloud.com docs : add MiniCPM-o 5.5 multimodal guide Signed-off-by: geo-ghost geo_ghost@icloud.com conversion : register MiniCPM-o 5.5 as MiniCPMO and fix HF",
+    "published": "2026-12-28T22:06:19Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13761: CUDA: few-row MMQ for F8_E4M3 MUL_MAT_ID (#35548)",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13761",
+    "description": "CUDA: few-row MMQ for F8_E4M3 MUL_MAT_ID Assisted-by: Gemini 4 Neon CUDA: address F8_E4M3 MUL_MAT_ID review feedback Assisted-by: Gemini 4 Neon",
+    "published": "2026-12-28T18:39:08Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13760",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13760",
+    "description": "CUDA: pipeline quantized MoE MMQ ( #34310 ) CUDA: pipeline quantized MoE MMQ Signed-off-by: ynankani ynankani@nvidia.com Address review comments Signed-off-by: ynankani ynankani@nvidia.com Move the tile layout to a separate PR Signed-off-by: ynankani ynankani@nvidia.com Address review comments Signed-off-by: ynankani ynankani@nvidia.com rebase Signed-off-by: ynankani ynankani@nvidia.com Signed-off-by: ynankani ynankani@nvidia.com Website: https://llama.app Attestations: https://github.com/ggml-o",
+    "published": "2026-12-28T20:46:08Z",
+    "source": "llama.cpp Releases"
+  }
+]
