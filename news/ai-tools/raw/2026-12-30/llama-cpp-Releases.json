@@ -1,0 +1,72 @@
+[
+  {
+    "title": "b13810",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13810",
+    "description": "mtmd : use direct depthwise conv in mobilenetv5 ( #36115 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/88640176 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUD",
+    "published": "2026-12-29T23:56:31Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13809",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13809",
+    "description": "server : use the /completion media marker in /apply-template prompts ( #36133 ) Assisted-by: Codex Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/88633231 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 1",
+    "published": "2026-12-29T23:53:48Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13808",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13808",
+    "description": "server : create the disk prompt cache files with mode 0600 ( #35700 ) server : create the disk prompt cache files with mode 0600 Assisted-by: Claude Code server : write the disk prompt cache through a unique temporary file Assisted-by: Claude Code Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/88611896 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU",
+    "published": "2026-12-29T22:40:18Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13807",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13807",
+    "description": "ggml-hrx : enable Windows CI on Strix Halo and Radeon R9700 ( #35735 ) Overview This PR enables Windows self hosted CI for hrx backend. A few fixes were required for the hrx windows build: The kernel inventory generator failed linking due to a symbol visibility issue -> rearranged the build so that the docs generator pulls in object files built when creating hrx library created with ggml_add_backend_library . Doing it this way also allows us to hide the kernel registry getter that would previous",
+    "published": "2026-12-29T22:04:40Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13806",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13806",
+    "description": "HIP: improve the wmma mmq-few kernel and port it to CDNA mfma ( #33411 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/88588904 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (",
+    "published": "2026-12-29T21:36:46Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13805",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13805",
+    "description": "jinja : add loop.changed ( #36206 ) add tests add loop.changed address review cleanup Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/88470457 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries",
+    "published": "2026-12-29T17:00:04Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13804",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13804",
+    "description": "ci, tests, backends : fix recurring CI failures (HRX, Metal, OpenVINO, test-backend-ops) ( #36186 ) tests : fix flaky POOL_2D sentinel NaN and ill-conditioned SOLVE_TRI in test-backend-ops ci : retry HuggingFace wget downloads on transient HTTP errors ci : disable GGML_NATIVE in build-cmake-pkg for portable ccache hrx : reject scaled MUL_MAT in supports_op metal : do not skip overlapping fusion patterns in add_alloc_deps openvino : reject unsupported POOL_2D variants in supports_op Website: http",
+    "published": "2026-12-29T16:38:57Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13802",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13802",
+    "description": "cuda: avoid unnecessary loop overhead in small-K MMVQ ( #36163 ) hip : limit GCN small-K MMVQ to one iteration when the block covers the row The host selects small K using the default configuration. If the small block covers at least as many quant blocks, each thread can contribute at most once to each of the up and gate projections. Assisted-by: ChatGPT cuda : generalize single-iteration small-K MMVQ to all architectures The host selects small K only when the default block covers the row in one",
+    "published": "2026-12-29T15:59:24Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13801",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13801",
+    "description": "spark : add Spark2.6 chat template and 4B type label ( #35863 ) Spark-X2.6 shares the spark2_5 architecture but ships an updated chat template with reasoning_effort (high/low) instructions and compact tool JSON. Add the X2.6 template with PEG parser, effort caps and generation prompt tests, and label the 36-layer 4B checkpoints instead of unknown. Assisted-by: Claude Code Signed-off-by: dongjiang1989 dongjiang1989@126.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama",
+    "published": "2026-12-29T13:43:46Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13800",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13800",
+    "description": "ggml-cpu : free AMX buffer with ggml_aligned_free ( #34909 ) Co-authored-by: Pascal admin@serveurperso.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/88357097 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) ",
+    "published": "2026-12-29T12:27:15Z",
+    "source": "llama.cpp Releases"
+  }
+]
