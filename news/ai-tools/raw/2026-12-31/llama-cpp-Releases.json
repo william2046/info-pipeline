@@ -1,0 +1,72 @@
+[
+  {
+    "title": "b13852",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13852",
+    "description": "openvino: resolve view inputs in SSM_CONV ( #36373 ) SSM_CONV now handles inputs that are views Assisted-by: Antigravity Co-authored-by: Mostafa Faheem mostafaaafaheem@gmail.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89273361 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x",
+    "published": "2026-12-31T07:00:21Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13851",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13851",
+    "description": "vulkan: optimize matrix-vector multiplications for Intel Xe2 ( #35859 ) vulkan: optimize matrix-vector MUL_MAT/MUL_MAT_ID for Intel B70 further optimizations and tuning correct comment fix spec var fix MUL_MAT_ID bf16 path choice and tune crossover from matvec to matmat update tuning vulkan : use large MMVQ workgroups for IQ2/IQ3/IQ4_NL on Intel Assisted-by: Claude Opus 5.6 Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89269480 macOS/iOS: macOS Apple",
+    "published": "2026-12-31T06:44:33Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13850",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13850",
+    "description": "vulkan : use radix select for more TOP_K shapes ( #36316 ) Assisted-by: Claude Opus 5.6 Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89264147 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 librari",
+    "published": "2026-12-31T06:24:44Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13849",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13849",
+    "description": "sycl: Fix alignment of bf16 in MAT_MUL m=1,k=1 oneDNN path ( #36010 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89240603 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUD",
+    "published": "2026-12-31T04:49:57Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13848",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13848",
+    "description": "sycl: replace deprecated barrier with group_barrier, & tidy warnings ( #35472 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89231250 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubunt",
+    "published": "2026-12-31T04:17:23Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13847",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13847",
+    "description": "sycl: fix SSM_CONV for non-contiguous inputs ( #36144 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89226621 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 1",
+    "published": "2026-12-31T03:59:45Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13846",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13846",
+    "description": "sycl: rank each top_k_rows pick in its own sub-group ( #35256 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89222591 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) ",
+    "published": "2026-12-31T03:43:37Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13845",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13845",
+    "description": "sycl: remove pragmas used to suppress compiler warnings ( #35830 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89218999 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 1",
+    "published": "2026-12-31T03:29:26Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13844",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13844",
+    "description": "mtmd: add core support for Granite Docling V2 (part 1) ( #33607 ) Feature Request: Add Support for Granite Docling V2 2B in llama.cpp Assisted-by: GPT-6 Luna fix structure Assisted-by: GPT-6 Luna granite-docling-v2: add 500M coarse/fine support and address review feedback conversion/granite.py: read deepstack indexes from vision_config, add a forward-compat set_vocab for the transformers 4.57 pin, filter the density router, map the coarse/fine projections and deepstack mergers, assert crop_to_pa",
+    "published": "2026-12-31T00:18:19Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13843",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13843",
+    "description": "server : fix Anthropic /v1/messages streaming content block lifecycle ( #35853 ) server : fix Anthropic /v1/messages streaming content block lifecycle server : cover gpt-oss text-before-thinking and held-back final flushes Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89138074 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU",
+    "published": "2026-12-30T23:01:13Z",
+    "source": "llama.cpp Releases"
+  }
+]
