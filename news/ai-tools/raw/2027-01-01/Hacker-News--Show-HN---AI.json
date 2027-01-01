@@ -1,0 +1,142 @@
+[
+  {
+    "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+    "link": "https://henrygetz.github.io/PhotoBomb3D/",
+    "description": "Hey Hacker News community, I just thought I'd share a fun project with you guys that I made for myself. Try me here: https://henrygetz.github.io/PhotoBomb3D/ I've always loved making origami water bombs, and so for Christmas this year at a white elephant gift exchange, I used AI to turn a friend of mine's head into a cube map, and then an origami water bomb. Since nothing online had a high-quality, easy way to do this, I applied agentic engineering to create a solution. I also made this project ",
+    "published": "Fri, 01 Jan 2027 06:00:27 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+    "link": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+    "description": "Article URL: https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/ Comments URL: https://news.ycombinator.com/item?id=51143406 Points: 34 # Comments: 0",
+    "published": "Fri, 01 Jan 2027 05:54:22 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "The Joy of Kintsugi",
+    "link": "https://www.autodidacts.io/the-joy-of-kintsugi/",
+    "description": "Article URL: https://www.autodidacts.io/the-joy-of-kintsugi/ Comments URL: https://news.ycombinator.com/item?id=51142878 Points: 49 # Comments: 8",
+    "published": "Fri, 01 Jan 2027 04:28:53 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "The Rest Is Noise",
+    "link": "https://blog.coredump.cx/p/the-rest-is-noise",
+    "description": "Article URL: https://blog.coredump.cx/p/the-rest-is-noise Comments URL: https://news.ycombinator.com/item?id=51141353 Points: 25 # Comments: 3",
+    "published": "Fri, 01 Jan 2027 01:23:40 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Keeping SSH keys off my laptop",
+    "link": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+    "description": "Article URL: https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/ Comments URL: https://news.ycombinator.com/item?id=51141224 Points: 76 # Comments: 22",
+    "published": "Fri, 01 Jan 2027 01:13:03 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "The $25B Eigenvector (2006) [pdf]",
+    "link": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+    "description": "Article URL: https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf Comments URL: https://news.ycombinator.com/item?id=51140829 Points: 87 # Comments: 31",
+    "published": "Fri, 01 Jan 2027 00:33:49 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+    "link": "https://news.ycombinator.com/item?id=51139671",
+    "description": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md / CLAUDE.md) is being written that causes other agents to enforce this. I didn't ask for these updates to steering or code but it aggressively makes them. I use Kiro and I have it set to opus-5.5 NOT o",
+    "published": "Thu, 31 Dec 2026 22:33:02 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Open Problems in History",
+    "link": "https://historyproblems.com/about",
+    "description": "The list is at https://historyproblems.com/ Comments URL: https://news.ycombinator.com/item?id=51139625 Points: 151 # Comments: 45",
+    "published": "Thu, 31 Dec 2026 22:28:34 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+    "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+    "description": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 183 # Comments: 128",
+    "published": "Thu, 31 Dec 2026 22:05:10 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Ask HN: Good alternatives to Claude?",
+    "link": "https://news.ycombinator.com/item?id=51139409",
+    "description": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just for the sake of what it considers improvement or whatever, without telling me about it or telling me very little. And that's without getting into the recent privacy breaches. Astra is currently ... OK , but not as good as Opus 5.5, I guess. Neon seems to be the",
+    "published": "Thu, 31 Dec 2026 22:05:00 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Squid reveal a different evolutionary route to complex nervous systems",
+    "link": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+    "description": "Article URL: https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/ Comments URL: https://news.ycombinator.com/item?id=51139122 Points: 71 # Comments: 3",
+    "published": "Thu, 31 Dec 2026 21:37:17 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Grok 5",
+    "link": "https://spacexsi.com/news/grok-5",
+    "description": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 915 # Comments: 651",
+    "published": "Thu, 31 Dec 2026 20:43:39 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Humans will walk on the moon again before HS2 is finished",
+    "link": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+    "description": "Article URL: https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished Comments URL: https://news.ycombinator.com/item?id=51137603 Points: 84 # Comments: 101",
+    "published": "Thu, 31 Dec 2026 19:26:24 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+    "link": "https://thelastshelf.org/",
+    "description": "Article URL: https://thelastshelf.org/ Comments URL: https://news.ycombinator.com/item?id=51137492 Points: 315 # Comments: 64",
+    "published": "Thu, 31 Dec 2026 19:19:02 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Optimus Gen 3 plays soccer [video]",
+    "link": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+    "description": "https://x.com/Tesla/status/2138675713834365309 Comments URL: https://news.ycombinator.com/item?id=51137210 Points: 89 # Comments: 70",
+    "published": "Thu, 31 Dec 2026 19:00:02 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Bliss lies on the other side of boredom",
+    "link": "https://www.henrikkarlsson.xyz/p/boredom",
+    "description": "Article URL: https://www.henrikkarlsson.xyz/p/boredom Comments URL: https://news.ycombinator.com/item?id=51136895 Points: 80 # Comments: 6",
+    "published": "Thu, 31 Dec 2026 18:36:08 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "River-1-Base: 2.66T-parameter open-weight model",
+    "link": "https://river.ai/river-1-base",
+    "description": "https://x.com/river_ai_inc/status/2138699338805301254 Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 790 # Comments: 192",
+    "published": "Thu, 31 Dec 2026 18:35:42 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Claude Sift Beacon Evidence",
+    "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+    "description": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain : https://www.tomshardware.com/tech-industry/cyber-security/cl... Chat titles and location data erroneously shared with fraud prevention provider : https://support.claude.com/en/articles/19350237-chat-titles-... Comments URL: https://news.ycombinator.com/item?id=51134890 Points: 848 # Comments: 602",
+    "published": "Thu, 31 Dec 2026 16:22:24 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Home Assistant, beyond the light switch",
+    "link": "https://dr-knz.net/ha/",
+    "description": "Article URL: https://dr-knz.net/ha/ Comments URL: https://news.ycombinator.com/item?id=51133521 Points: 156 # Comments: 83",
+    "published": "Thu, 31 Dec 2026 14:51:14 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  },
+  {
+    "title": "Brain scans show children with ADHD fall into 2 opposite neurological profiles",
+    "link": "https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles",
+    "description": "Article URL: https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles Comments URL: https://news.ycombinator.com/item?id=51133319 Points: 73 # Comments: 29",
+    "published": "Thu, 31 Dec 2026 14:36:05 +0000",
+    "source": "Hacker News (Show HN + AI)"
+  }
+]

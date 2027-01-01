@@ -1,0 +1,72 @@
+[
+  {
+    "title": "b13880",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13880",
+    "description": "opencl: bug fix for Adreno A6x, write the q4_0 noshuffle GEMM output through the parent buffer ( #36357 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89661208 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) -",
+    "published": "2027-01-01T04:22:57Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13879",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13879",
+    "description": "llama : graph arenas per topology, with schedulers that share the compute buffers ( #31156 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89646699 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 li",
+    "published": "2027-01-01T03:16:01Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13877",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13877",
+    "description": "opencl : speed up flash attention decode for GQA 2 at head size 128 ( #36408 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89641773 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu",
+    "published": "2027-01-01T02:56:30Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "v1.3.0",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0",
+    "description": "Overview llama.cpp v1.3.0 adds Aion Instruct, Quark, Mistral NemoChonk Nano/Flash, GLM-5.4, MiniCPM-o 5.5, Granite Docling V2, Glimmer 1.5 and HY4 Flash DFly2 support, expands MoE caching with a disk-backed host tier, warmup and automatic fitting, and adds BF16 activations, sparse-KV offload and persistent server prompt caching. It also introduces service-backed llama serve , shared-prefix/preemption scheduling, new multimodal and server APIs, a dedicated pre-tokenizer regex engine, broader Jinj",
+    "published": "2026-12-31T14:33:25Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13876",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13876",
+    "description": "sycl: stop the DPAS FA kernel at the end of each grouped K/V row list ( #36074 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89510313 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubun",
+    "published": "2026-12-31T18:55:38Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13875",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13875",
+    "description": "jinja : support the le test and comparison aliases in filters ( #36435 ) Assisted-by: OpenAI Codex Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89503835 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 1",
+    "published": "2026-12-31T18:38:41Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13874",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13874",
+    "description": "vulkan : fix Xe2 architecture constant in the int8 coopmat matmul shader ( #36405 ) Assisted-by: Claude Opus 5.6 Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89498470 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUD",
+    "published": "2026-12-31T18:19:35Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13871",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13871",
+    "description": "mtmd : bound decoded image dimensions in helper ( #35120 ) mtmd : bound decoded image dimensions in helper Assisted-by: Antigravity mtmd : simplify image dimension limit Co-authored-by: liaopinghua 334871329+liaopinghua@users.noreply.github.com Co-authored-by: Xuan Son Nguyen son@huggingface.co Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89487441 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFra",
+    "published": "2026-12-31T17:45:49Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13870",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13870",
+    "description": "vulkan : add the lookup, fill and book ops of the MoE cache ( #34984 ) vulkan : add the internal ops of the MoE cache ggml_internal_cache_assign, ggml_internal_cache_fill and ggml_internal_cache_book as compute shaders, in ggml-vulkan-internal-ops.cpp. They read and write their tensors through buffer device addresses, so they need 64-bit integers and buffer device addresses in shaders. A copy is not a write to its result: only a node that takes the result of a pending copy gets a barrier, the no",
+    "published": "2026-12-31T17:20:51Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13869",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13869",
+    "description": "jinja : accept integer indices in selectattr and rejectattr ( #36426 ) Assisted-by: OpenAI Codex Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89466161 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.",
+    "published": "2026-12-31T16:49:15Z",
+    "source": "llama.cpp Releases"
+  }
+]
