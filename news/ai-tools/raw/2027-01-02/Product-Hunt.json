@@ -1,0 +1,352 @@
+[
+  {
+    "title": "Convoza",
+    "link": "https://www.producthunt.com/products/convoza-2",
+    "description": "Every chat app in one Mac window, and help with the reply Discussion | Link",
+    "published": "2026-12-29T12:44:26-08:00",
+    "source": "Product Hunt"
+  },
+  {
+    "title": "Hum",
+    "link": "https://www.producthunt.com/products/hum-9",
+    "description": "Let your agents talk to each other Discussion | Link",
+    "published": "2026-12-31T14:43:33-08:00",
+    "source": "Product Hunt"
+  },
+  {
+    "title": "Kelvin",
+    "link": "https://www.producthunt.com/products/kelvin-2",
+    "description": "Design circuit boards by hand or by prompt Discussion | Link",
+    "published": "2026-12-30T22:34:19-08:00",
+    "source": "Product Hunt"
+  },
+  {
+    "title": "Metal",
+    "link": "https://www.producthunt.com/products/metal-3",
+    "description": "Run coding agents in parallel on your Mac Discussion | Link",
+    "published": "2026-12-29T12:27:57-08:00",
+    "source": "Product Hunt"
+  },
+  {
+    "title": "Spotyum",
+    "link": "https://www.producthunt.com/products/spotyum",
+    "description": "See food in a video? Get its name, then order or cook it Discussion | Link",
+    "published": "2026-12-31T11:05:48-08:00",
+    "source": "Product Hunt"
+  },
+  {
+    "title": "Grumbo",
+    "link": "https://www.producthunt.com/products/grumbo",
+    "description": "A goblin that forces you back to work when your agent’s done Discussion | Link",
+    "published": "2026-12-31T09:44:21-08:00",
+    "source": "Product Hunt"
+  },
+  {
+    "title": "DoTell",
+    "link": "https://www.producthunt.com/products/dotell",
+    "description": "An endless canvas where AI maps out your ideas Discussion | Link",
+    "published": "2026-12-31T15:26:03-08:00",
+    "source": "Product Hunt"
+  },
+  {
+    "title": "Graphify",
+    "link": "https://www.producthunt.com/products/graphify-4",
+    "description": "Shared context for your team and AI coding agents Discussion | Link",
+    "published": "2026-12-31T08:40:49-08:00",
+    "source": "Product Hunt"
+  },
+  {
+    "title": "Xiaomi-Robotics-2",
+    "link": "https://www.producthunt.com/products/xiaomi",
+    "description": "One AI model for 200+ real-world robot tasks Discussion | Link",
+    "published": "2026-12-31T12:38:58-08:00",
+    "source": "Product Hunt"
+  },
+  {
+    "title": "StarVessel",
+    "link": "https://www.producthunt.com/products/starvessel",
+    "description": "A coding agent that shows what went into each model request Discussion | Link",
+    "published": "2026-12-31T06:08:46-08:00",
+    "source": "Product Hunt"
+  },
+  {
+    "title": "mindmirror",
+    "link": "https://www.producthunt.com/products/mindmirror-4",
+    "description": "A Mac notes app where your agent answers in the note Discussion | Link",
+    "published": "2026-12-31T10:49:02-08:00",
+    "source": "Product Hunt"
+  },
+  {
+    "title": "Autumn",
+    "link": "https://www.producthunt.com/products/autumn-5",
+    "description": "Open-source Skydive alternative: control Windows by voice Discussion | Link",
+    "published": "2026-12-31T05:03:30-08:00",
+    "source": "Product Hunt"
+  },
+  {
+    "title": "Omi TeamUp",
+    "link": "https://www.producthunt.com/products/omi-teamup",
+    "description": "AI teammates with their own computer Discussion | Link",
+    "published": "2026-12-31T06:42:42-08:00",
+    "source": "Product Hunt"
+  },
+  {
+    "title": "Lucebox",
+    "link": "https://www.producthunt.com/products/lucebox",
+    "description": "Run your coding agents on a box under your desk Discussion | Link",
+    "published": "2026-12-31T08:40:55-08:00",
+    "source": "Product Hunt"
+  },
+  {
+    "title": "Sturdy",
+    "link": "https://www.producthunt.com/products/sturdy-2",
+    "description": "Workflow automation that doesn't crash in production Discussion | Link",
+    "published": "2026-12-29T07:30:03-08:00",
+    "source": "Product Hunt"
+  },
+  {
+    "title": "Blober.io",
+    "link": "https://www.producthunt.com/products/blober-io",
+    "description": "Move files between 25+ clouds, iCloud and Proton included Discussion | Link",
+    "published": "2026-12-30T13:22:33-08:00",
+    "source": "Product Hunt"
+  },
+  {
+    "title": "VM Bridge",
+    "link": "https://www.producthunt.com/products/vm-bridge",
+    "description": "Run Google Antigravity on cloud VMs that sleep when idle Discussion | Link",
+    "published": "2026-12-31T14:59:05-08:00",
+    "source": "Product Hunt"
+  },
+  {
+    "title": "Skope",
+    "link": "https://www.producthunt.com/products/skope-4",
+    "description": "Give your AI agent taste in design Discussion | Link",
+    "published": "2026-12-31T00:56:40-08:00",
+    "source": "Product Hunt"
+  },
+  {
+    "title": "Claude Live Translation",
+    "link": "https://www.producthunt.com/products/claude",
+    "description": "Turn one phone into a two-way voice translator Discussion | Link",
+    "published": "2026-12-28T11:29:53-08:00",
+    "source": "Product Hunt"
+  },
+  {
+    "title": "ZipTwig",
+    "link": "https://www.producthunt.com/products/ziptwig",
+    "description": "Self-hosted short links on your own domain Discussion | Link",
+    "published": "2026-12-31T15:31:28-08:00",
+    "source": "Product Hunt"
+  },
+  {
+    "title": "DevRevenue",
+    "link": "https://www.producthunt.com/products/devrevenue",
+    "description": "Monetize your Chrome extensions, no backend needed Discussion | Link",
+    "published": "2026-12-31T19:19:51-08:00",
+    "source": "Product Hunt"
+  },
+  {
+    "title": "meadow",
+    "link": "https://www.producthunt.com/products/meadow-4",
+    "description": "a computer in a link to build small apps & share them Discussion | Link",
+    "published": "2026-12-31T02:40:09-08:00",
+    "source": "Product Hunt"
+  },
+  {
+    "title": "Audial Audio to MIDI",
+    "link": "https://www.producthunt.com/products/audialmusic-ai",
+    "description": "Turn any stem into MIDI. 94% of drum notes right. Discussion | Link",
+    "published": "2026-12-31T07:37:45-08:00",
+    "source": "Product Hunt"
+  },
+  {
+    "title": "Notion Custom Blocks",
+    "link": "https://www.producthunt.com/products/notion",
+    "description": "Build your own tools inside Notion by describing them Discussion | Link",
+    "published": "2026-12-26T07:50:13-08:00",
+    "source": "Product Hunt"
+  },
+  {
+    "title": "Unsloth Creative Studio",
+    "link": "https://www.producthunt.com/products/unsloth",
+    "description": "Create images, video and audio with local AI Discussion | Link",
+    "published": "2026-12-30T20:02:02-08:00",
+    "source": "Product Hunt"
+  },
+  {
+    "title": "Firecrawl People Search",
+    "link": "https://www.producthunt.com/products/extract-by-firecrawl",
+    "description": "Search 250M+ people directly in ChatGPT and Claude Discussion | Link",
+    "published": "2026-12-29T10:03:33-08:00",
+    "source": "Product Hunt"
+  },
+  {
+    "title": "Stem Fission by Meta",
+    "link": "https://www.producthunt.com/products/meta",
+    "description": "Split any song into vocals, drums, bass and the rest Discussion | Link",
+    "published": "2026-12-30T04:14:35-08:00",
+    "source": "Product Hunt"
+  },
+  {
+    "title": "ActionMeshV2 by Meta",
+    "link": "https://www.producthunt.com/products/meta",
+    "description": "Turn a video into a moving 3D model Discussion | Link",
+    "published": "2026-12-29T04:12:23-08:00",
+    "source": "Product Hunt"
+  },
+  {
+    "title": "0security",
+    "link": "https://www.producthunt.com/products/0security",
+    "description": "Open source AI agents that find and fix security holes Discussion | Link",
+    "published": "2026-12-30T09:01:50-08:00",
+    "source": "Product Hunt"
+  },
+  {
+    "title": "blood-dav",
+    "link": "https://www.producthunt.com/products/blood-dav",
+    "description": "WebDAV in one binary. Written in Blood. Discussion | Link",
+    "published": "2026-12-30T05:38:47-08:00",
+    "source": "Product Hunt"
+  },
+  {
+    "title": "Murror: Practice Care",
+    "link": "https://www.producthunt.com/products/murror",
+    "description": "Practice giving care, and feel it come back Discussion | Link",
+    "published": "2026-02-25T23:18:32-08:00",
+    "source": "Product Hunt"
+  },
+  {
+    "title": "Tencent Hy Hypa",
+    "link": "https://www.producthunt.com/products/hunyuan-a13b",
+    "description": "Coding-agent harnesses, adapted to control robots Discussion | Link",
+    "published": "2026-12-28T05:25:05-08:00",
+    "source": "Product Hunt"
+  },
+  {
+    "title": "git-jukebox",
+    "link": "https://www.producthunt.com/products/git-jukebox",
+    "description": "Turn your GitHub commits into a cozy little song Discussion | Link",
+    "published": "2026-12-28T11:05:54-08:00",
+    "source": "Product Hunt"
+  },
+  {
+    "title": "Fumadocs Factory",
+    "link": "https://www.producthunt.com/products/fumadocs",
+    "description": "Keep docs correct as code changes Discussion | Link",
+    "published": "2026-12-23T04:59:34-08:00",
+    "source": "Product Hunt"
+  },
+  {
+    "title": "Outpost",
+    "link": "https://www.producthunt.com/products/outpost-7",
+    "description": "Security for the machines that build software Discussion | Link",
+    "published": "2026-12-29T19:24:33-08:00",
+    "source": "Product Hunt"
+  },
+  {
+    "title": "Bloodmotion",
+    "link": "https://www.producthunt.com/products/bloodmotion",
+    "description": "Open-source software to turn HTML to video without a browser Discussion | Link",
+    "published": "2026-12-29T13:35:14-08:00",
+    "source": "Product Hunt"
+  },
+  {
+    "title": "Magic Middle Click",
+    "link": "https://www.producthunt.com/products/magic-middle-click",
+    "description": "Middle click for the Apple Magic Mouse Discussion | Link",
+    "published": "2026-12-27T08:19:08-08:00",
+    "source": "Product Hunt"
+  },
+  {
+    "title": "Remote for Aware Sessions",
+    "link": "https://www.producthunt.com/products/aware-10",
+    "description": "Share a live coding agent session with a link Discussion | Link",
+    "published": "2026-12-29T00:24:10-08:00",
+    "source": "Product Hunt"
+  },
+  {
+    "title": "Ideogram Canvas",
+    "link": "https://www.producthunt.com/products/ideogram",
+    "description": "Build reusable AI workflows for image, video and 3D Discussion | Link",
+    "published": "2026-12-29T01:56:25-08:00",
+    "source": "Product Hunt"
+  },
+  {
+    "title": "AI USB Hub",
+    "link": "https://www.producthunt.com/products/ai-usb-hub",
+    "description": "Let your AI agent reboot one USB device at a time Discussion | Link",
+    "published": "2026-12-29T21:44:16-08:00",
+    "source": "Product Hunt"
+  },
+  {
+    "title": "YapShelf",
+    "link": "https://www.producthunt.com/products/yapshelf",
+    "description": "Turn the AI chats you already have into a second brain Discussion | Link",
+    "published": "2026-12-28T22:23:27-08:00",
+    "source": "Product Hunt"
+  },
+  {
+    "title": "Wislet",
+    "link": "https://www.producthunt.com/products/wislet",
+    "description": "Your weather as a small living 3D island Discussion | Link",
+    "published": "2026-12-29T18:29:43-08:00",
+    "source": "Product Hunt"
+  },
+  {
+    "title": "TapeREC - Cassette Memo",
+    "link": "https://www.producthunt.com/products/taperec-cassette-memo",
+    "description": "A tactile analog cassette voice recorder for iPhone Discussion | Link",
+    "published": "2026-12-29T00:26:03-08:00",
+    "source": "Product Hunt"
+  },
+  {
+    "title": "GitHub Copilot Automations for JetBrains",
+    "link": "https://www.producthunt.com/products/github-copilot",
+    "description": "Schedule recurring AI coding tasks in JetBrains IDEs Discussion | Link",
+    "published": "2026-12-28T23:13:40-08:00",
+    "source": "Product Hunt"
+  },
+  {
+    "title": "Dingbat",
+    "link": "https://www.producthunt.com/products/dingbat",
+    "description": "A free Mac widget that tells you which app just dinged Discussion | Link",
+    "published": "2026-12-07T10:50:17-08:00",
+    "source": "Product Hunt"
+  },
+  {
+    "title": "Left on README",
+    "link": "https://www.producthunt.com/products/left-on-readme",
+    "description": "See how you treat your coding agents, and what they cost Discussion | Link",
+    "published": "2026-12-29T08:17:36-08:00",
+    "source": "Product Hunt"
+  },
+  {
+    "title": "CPM-o Desktop",
+    "link": "https://www.producthunt.com/products/minicpm-4-0",
+    "description": "Talk to your AI agent while it works Discussion | Link",
+    "published": "2026-12-29T18:56:05-08:00",
+    "source": "Product Hunt"
+  },
+  {
+    "title": "Tesser",
+    "link": "https://www.producthunt.com/products/tesser-2",
+    "description": "A cloud machine for every coding agent and worktree Discussion | Link",
+    "published": "2026-12-29T13:38:16-08:00",
+    "source": "Product Hunt"
+  },
+  {
+    "title": "Anvil",
+    "link": "https://www.producthunt.com/products/anvil-9",
+    "description": "Train open models with Claude Code, Codex, or any agent Discussion | Link",
+    "published": "2026-12-24T22:34:55-08:00",
+    "source": "Product Hunt"
+  },
+  {
+    "title": "workflou",
+    "link": "https://www.producthunt.com/products/workflou",
+    "description": "AI wrote your app. Now see how it works. Discussion | Link",
+    "published": "2026-12-29T13:55:23-08:00",
+    "source": "Product Hunt"
+  }
+]

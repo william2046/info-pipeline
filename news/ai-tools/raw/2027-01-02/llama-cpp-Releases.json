@@ -1,0 +1,72 @@
+[
+  {
+    "title": "b13897",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13897",
+    "description": "gguf-py : check all four tensor dimensions in the PTQ1_0 CLI round tr…",
+    "published": "2027-01-01T22:43:51Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13895",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13895",
+    "description": "chat : pass add_generation_prompt to Jinja when false ( #36520 ) chat : pass add_generation_prompt to Jinja when false Assisted-by: OpenAI Codex tests : remove Co-authored-by: Alde Rojas hello@alde.dev Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89904142 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x ",
+    "published": "2027-01-01T21:57:01Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13894",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13894",
+    "description": "CUDA: use aligned 32-bit loads for MXFP4 in MMVQ and MMQ ( #36172 ) CUDA: use aligned 32-bit loads for MXFP4 in MMVQ and MMQ Assisted-by: Gemini 4 Neon cuda : keep AMD MXFP4 MMVQ configs at vdr=2 Per review: restore AMD/HIP MMVQ configs for MXFP4 back to vdr=2 add in-bounds comment in ggml_cuda_load_mxfp4_block use __ldg for the five aligned 32-bit weight loads Assisted-by: Gemini 4 Neon cuda : restore master MXFP4 MMQ tile loader on HIP The aligned 32-bit MXFP4 tile loader is meant for CUDA onl",
+    "published": "2027-01-01T21:34:51Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13893",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13893",
+    "description": "jinja : unify string default filter with default_value ( #36493 ) Replace the duplicate string default handler with default_value so keyword arguments and undefined fallbacks work on strings too, and validate kwargs. Assisted-by: Gemini Hydrogen Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89864473 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) ",
+    "published": "2027-01-01T19:04:22Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13888",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13888",
+    "description": "jinja : count characters instead of bytes in string length, index, slice and loops ( #36396 ) jinja : count characters instead of bytes in string length, index, slice and loops Assisted-by: Claude Opus 5.6 jinja : simplify UTF-8 character helpers Assisted-by: Claude Opus 5.6 jinja : move the comment on UTF-8 characters to the functions it describes Assisted-by: Claude Opus 5.6 Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89860159 macOS/iOS: macOS Ap",
+    "published": "2027-01-01T18:45:19Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13887",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13887",
+    "description": "HIP/CUDA: get_rows with one thread per value for rows of up to 32 values ( #36253 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89850158 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries U",
+    "published": "2027-01-01T18:07:53Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13886",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13886",
+    "description": "CUDA: add an MMQ kernel for Q4_K and Q5_K MoE experts ( #36297 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89845290 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13)",
+    "published": "2027-01-01T17:49:17Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13885",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13885",
+    "description": "mtmd : limit audio duration in helper decode ( #36168 ) mtmd : limit audio duration in helper decode Reject audio longer than audio_max_seconds (default 600) before allocating the PCM buffer. Assisted-by: deepseek-v4.1-flash mtmd : raise default audio duration limit Assisted-by: GPT-6.3 Astra mtmd : keep audio duration limit internal Co-authored-by: Xuan Son Nguyen son@huggingface.co Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89803487 macOS/iOS: m",
+    "published": "2027-01-01T15:03:41Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13884",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13884",
+    "description": "vulkan: remove hand fusion logic for rms_norm ( #35720 ) vulkan: remove the rms_norm hand fusions Codegen now covers the hand-written fusions of RMS_NORM with MUL, ADD, ROPE and SET_ROWS, so their shader variants, pipelines, matchers and graph_optimize rules are gone. ADD + RMS_NORM with partial sums stays, and codegen fuses what follows it. RMS_NORM no longer uses the push constants of the binary ops. Its own are 40 bytes, down from 116, which leaves room for more fusions on devices with 128 by",
+    "published": "2027-01-01T14:48:20Z",
+    "source": "llama.cpp Releases"
+  },
+  {
+    "title": "b13883",
+    "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13883",
+    "description": "vulkan : use more matmul split-k on Intel ( #36411 ) Assisted-by: Claude Opus 5.6 Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89796071 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubu",
+    "published": "2027-01-01T14:31:45Z",
+    "source": "llama.cpp Releases"
+  }
+]
